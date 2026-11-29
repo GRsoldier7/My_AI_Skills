@@ -1,0 +1,11 @@
+{
+  "idea_id": "example-sdvosb-automation-addon",
+  "idea_title": "Example SDVOSB Automation Add-on",
+  "price": 4000,
+  "cogs_or_delivery_cost": 1200,
+  "monthly_fixed_cost": 500,
+  "cac": 800,
+  "expected_units_per_month": 2,
+  "average_retention_months": 6,
+  "time_to_first_revenue_days": 45
+}
