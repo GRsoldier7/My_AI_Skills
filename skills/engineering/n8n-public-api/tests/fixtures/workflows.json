@@ -1,0 +1,88 @@
+{
+  "data": [
+    {
+      "id": "wf-daily",
+      "name": "Daily digest",
+      "active": true,
+      "settings": {
+        "errorWorkflow": "wf-error"
+      },
+      "nodes": [
+        {
+          "name": "Schedule",
+          "type": "n8n-nodes-base.scheduleTrigger",
+          "parameters": {
+            "cronExpression": "0 7 * * *"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf-quarter",
+      "name": "Quarter-hour ping",
+      "active": true,
+      "settings": {
+        "errorWorkflow": "wf-error"
+      },
+      "nodes": [
+        {
+          "name": "Schedule",
+          "type": "n8n-nodes-base.scheduleTrigger",
+          "parameters": {
+            "cronExpression": "*/15 * * * *"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf-never",
+      "name": "Hourly never ran",
+      "active": true,
+      "settings": {},
+      "nodes": [
+        {
+          "name": "Schedule",
+          "type": "n8n-nodes-base.scheduleTrigger",
+          "parameters": {
+            "rule": {
+              "interval": [
+                {
+                  "field": "hours",
+                  "hoursInterval": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf-inactive",
+      "name": "Inactive scheduled",
+      "active": false,
+      "settings": {},
+      "nodes": [
+        {
+          "name": "Schedule",
+          "type": "n8n-nodes-base.scheduleTrigger",
+          "parameters": {
+            "cronExpression": "0 7 * * *"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wf-error",
+      "name": "Global error handler",
+      "active": true,
+      "settings": {},
+      "nodes": [
+        {
+          "name": "Error Trigger",
+          "type": "n8n-nodes-base.errorTrigger",
+          "parameters": {}
+        }
+      ]
+    }
+  ]
+}
