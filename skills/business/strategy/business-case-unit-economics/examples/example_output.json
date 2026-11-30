@@ -1,0 +1,163 @@
+{
+  "data_label": "example-computed",
+  "idea_id": "example-sdvosb-automation-addon",
+  "idea_title": "Example SDVOSB Automation Add-on",
+  "unit_economics": {
+    "contribution_per_unit": "2800",
+    "contribution_margin_pct": "70.00",
+    "ltv": "16800",
+    "ltv_cac": "21.0000",
+    "payback_months": "0.2857",
+    "break_even_units_per_month": "0.1786",
+    "time_to_first_revenue_days": 45
+  },
+  "assumptions": [
+    "ltv computed as contribution_per_unit * average_retention_months = 2800 * 6"
+  ],
+  "sensitivity": [
+    {
+      "assumption": "price",
+      "multiplier": "0.8",
+      "price": "3200.0",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "800",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "2000.0",
+      "contribution_margin_pct": "62.50",
+      "payback_months": "0.4000",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "price",
+      "multiplier": "1.0",
+      "price": "4000.0",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "800",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "2800.0",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.2857",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "price",
+      "multiplier": "1.2",
+      "price": "4800.0",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "800",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "3600.0",
+      "contribution_margin_pct": "75.00",
+      "payback_months": "0.2222",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "cogs_or_delivery_cost",
+      "multiplier": "0.8",
+      "price": "4000",
+      "cogs_or_delivery_cost": "960.0",
+      "cac": "800",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "3040.0",
+      "contribution_margin_pct": "76.00",
+      "payback_months": "0.2632",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "cogs_or_delivery_cost",
+      "multiplier": "1.0",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1200.0",
+      "cac": "800",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "2800.0",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.2857",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "cogs_or_delivery_cost",
+      "multiplier": "1.2",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1440.0",
+      "cac": "800",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "2560.0",
+      "contribution_margin_pct": "64.00",
+      "payback_months": "0.3125",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "cac",
+      "multiplier": "0.8",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "640.0",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "2800",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.2286",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "cac",
+      "multiplier": "1.0",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "800.0",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "2800",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.2857",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "cac",
+      "multiplier": "1.2",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "960.0",
+      "expected_units_per_month": "2",
+      "contribution_per_unit": "2800",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.3429",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "expected_units_per_month",
+      "multiplier": "0.8",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "800",
+      "expected_units_per_month": "1.6",
+      "contribution_per_unit": "2800",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.2857",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "expected_units_per_month",
+      "multiplier": "1.0",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "800",
+      "expected_units_per_month": "2.0",
+      "contribution_per_unit": "2800",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.2857",
+      "time_to_first_revenue_days": 45
+    },
+    {
+      "assumption": "expected_units_per_month",
+      "multiplier": "1.2",
+      "price": "4000",
+      "cogs_or_delivery_cost": "1200",
+      "cac": "800",
+      "expected_units_per_month": "2.4",
+      "contribution_per_unit": "2800",
+      "contribution_margin_pct": "70.00",
+      "payback_months": "0.2857",
+      "time_to_first_revenue_days": 45
+    }
+  ]
+}
