@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "id": "ex-daily-old",
+      "workflowId": "wf-daily",
+      "status": "success",
+      "startedAt": "2026-11-27T07:00:00-06:00",
+      "stoppedAt": "2026-11-27T07:01:00-06:00"
+    },
+    {
+      "id": "ex-quarter-recent",
+      "workflowId": "wf-quarter",
+      "status": "success",
+      "startedAt": "2026-11-30T06:50:00-06:00",
+      "stoppedAt": "2026-11-30T06:50:05-06:00"
+    },
+    {
+      "id": "ex-fail",
+      "workflowId": "wf-error",
+      "status": "error",
+      "startedAt": "2026-11-29T14:00:00-06:00",
+      "stoppedAt": "2026-11-29T14:00:10-06:00",
+      "error": {
+        "message": "S3 connection refused"
+      }
+    },
+    {
+      "id": "ex-wait",
+      "workflowId": "wf-error",
+      "status": "waiting",
+      "startedAt": "2026-11-30T06:00:00-06:00"
+    }
+  ]
+}

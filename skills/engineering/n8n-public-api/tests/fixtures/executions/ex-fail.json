@@ -1,0 +1,48 @@
+{
+  "id": "ex-fail",
+  "workflowId": "wf-daily",
+  "status": "error",
+  "startedAt": "2026-11-29T14:00:00-06:00",
+  "stoppedAt": "2026-11-29T14:00:10-06:00",
+  "credentials": {
+    "s3": {
+      "id": "cred-1",
+      "name": "S3"
+    }
+  },
+  "pinData": {
+    "HTTP": [
+      {
+        "json": {
+          "secret": "should-not-leak"
+        }
+      }
+    ]
+  },
+  "data": {
+    "resultData": {
+      "runData": {
+        "S3": [
+          {
+            "credentials": {
+              "s3": {
+                "id": "cred-1"
+              }
+            },
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "ok": false
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
