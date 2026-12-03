@@ -77,6 +77,9 @@
       "status": "optional",
       "platforms": [
         "grok-bot",
+        "venture-architect",
+        "venture-redteam",
+        "venture-scout",
         "watchdog"
       ],
       "origin": "box-mirror",
@@ -489,7 +492,9 @@
       "portable": true,
       "status": "optional",
       "platforms": [
-        "growth-architect"
+        "growth-architect",
+        "venture-redteam",
+        "venture-scout"
       ],
       "origin": "library",
       "license": "none",
@@ -521,7 +526,8 @@
       "portable": true,
       "status": "optional",
       "platforms": [
-        "growth-architect"
+        "growth-architect",
+        "venture-architect"
       ],
       "origin": "vendored",
       "license": "MIT",
@@ -824,7 +830,10 @@
       "declared_domain": "strategy",
       "portable": true,
       "status": "optional",
-      "platforms": [],
+      "platforms": [
+        "venture-architect",
+        "venture-redteam"
+      ],
       "origin": "library",
       "license": "none",
       "version": "1.0.0",
@@ -929,7 +938,9 @@
       "declared_domain": "strategy",
       "portable": true,
       "status": "optional",
-      "platforms": [],
+      "platforms": [
+        "venture-redteam"
+      ],
       "origin": "library",
       "license": "none",
       "version": "1.0.0",
@@ -944,7 +955,9 @@
       "declared_domain": "strategy",
       "portable": true,
       "status": "optional",
-      "platforms": [],
+      "platforms": [
+        "venture-scout"
+      ],
       "origin": "library",
       "license": "none",
       "version": "1.0.0",
@@ -959,7 +972,11 @@
       "declared_domain": "strategy",
       "portable": true,
       "status": "optional",
-      "platforms": [],
+      "platforms": [
+        "venture-architect",
+        "venture-redteam",
+        "venture-scout"
+      ],
       "origin": "library",
       "license": "none",
       "version": "1.0.0",
