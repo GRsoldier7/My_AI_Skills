@@ -247,6 +247,37 @@
         "claims-guardrail-check"
       ]
     },
+    "venture-scout": {
+      "title": "Venture Scout",
+      "purpose": "Grok Bot specialist for sector scans, evidence gathering, and one-page cited opportunity dossiers.",
+      "skills": [
+        "venture-opportunity-dossier",
+        "venture-pipeline",
+        "evidence-before-claims",
+        "claims-guardrail-check"
+      ]
+    },
+    "venture-architect": {
+      "title": "Venture Architect",
+      "purpose": "Grok Bot specialist for turning dossiers into business cases with unit economics, ICP, wedge, and ranking lists.",
+      "skills": [
+        "business-case-unit-economics",
+        "venture-pipeline",
+        "evidence-before-claims",
+        "competitor-value-prop-scan"
+      ]
+    },
+    "venture-redteam": {
+      "title": "Venture Red Team",
+      "purpose": "Grok Bot specialist for independent adversarial review of business cases before validation spend.",
+      "skills": [
+        "thesis-red-team",
+        "venture-pipeline",
+        "evidence-before-claims",
+        "business-case-unit-economics",
+        "claims-guardrail-check"
+      ]
+    },
     "dot": {
       "title": "Dot (OpenAI ChatGPT dots)",
       "purpose": "Work-facing: client communication, consulting deliverables, M365/Power Platform, PRDs, research; no personal or homelab skills.",
@@ -556,7 +587,10 @@
     "watchdog",
     "hermes-manager",
     "hermes-ux",
-    "growth-architect"
+    "growth-architect",
+    "venture-scout",
+    "venture-architect",
+    "venture-redteam"
   ],
   "custom": {
     "skills/business/growth/claims-guardrail-check": {
