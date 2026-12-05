@@ -110,10 +110,11 @@ Todoist webhook (task created)
 
 ### Write Note to Vault
 ```python
+import os
 from pathlib import Path
 from datetime import datetime
 
-VAULT_PATH = Path("C:/Users/Admin/Desktop/Desktop Folders/Obsidian/Homelab")
+VAULT_PATH = Path(os.environ["OBSIDIAN_VAULT_PATH"])
 
 def write_vault_note(
     folder: str,
@@ -190,7 +191,7 @@ Install `mcp-obsidian` to give Claude direct vault access:
       "command": "npx",
       "args": ["-y", "mcp-obsidian"],
       "env": {
-        "VAULT_PATH": "C:/Users/Admin/Desktop/Desktop Folders/Obsidian/Homelab"
+        "VAULT_PATH": "<set from OBSIDIAN_VAULT_PATH>"
       }
     }
   }

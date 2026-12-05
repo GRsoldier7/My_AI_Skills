@@ -25,7 +25,7 @@ A Life Operating System is a single coherent framework that:
 
 | Domain | Core Objective | Primary Tool | Weekly Time |
 |--------|---------------|--------------|-------------|
-| Work (Parallon BAM) | Excel in role, build reputation | Obsidian + Calendar | 40hrs |
+| Work | Excel in role, build reputation | Obsidian + Calendar | 40hrs |
 | Consulting | Revenue + deliver excellence | Obsidian Projects | 10hrs |
 | Business | Build long-term wealth vehicle | Obsidian Business | 5hrs |
 | Faith | Spiritual depth and practice | Faith dashboard | 3hrs |

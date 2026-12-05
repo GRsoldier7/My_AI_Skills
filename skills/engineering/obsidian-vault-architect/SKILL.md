@@ -33,7 +33,7 @@ A good template makes the right behavior automatic. A bad one makes it bureaucra
 Homelab/
 ├── 00_Inbox/              ← Uncategorized capture zone (process weekly)
 ├── 000_Master Dashboard/  ← Mission Control + per-area dashboards
-├── 01_Work/               ← Parallon BAM role notes + tasks
+├── 01_Work/               ← Role notes + tasks
 ├── 02_Consulting/         ← Client engagements, proposals, deliverables
 ├── 03_Business/           ← Startup ventures, product ideas, revenue tracking
 ├── 04_Personal/           ← Life admin, family, goals, finance
