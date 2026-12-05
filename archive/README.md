@@ -32,3 +32,21 @@ Each retired skill now lives under archive/<name>/ and is not in registry/curati
 | lfg | skills/engineering/lfg/ | Status review (overlaps ce-work/ce-plan); no history mentions. |
 
 To restore one, move its folder back under its original live path, put it back on the matching core, optional, or review list (and vendored_paths if it was vendored), and regenerate the registry.
+
+On 2026-12-04 Aaron approved ("Follow your recommendations") the usage-audit consolidation below, from the dual GPT and Claude review of 2026-12-04. Each merged-away skill lives under archive/<name>/ and its content survives in the target skill. A coverage diff for every merge is in the pull request body. Nothing was deleted.
+
+| Merged-away skill | Moved from | Merged into | Notes |
+|---|---|---|---|
+| mcp-builder | skills/engineering/mcp-builder/ | mcp-server-builder | Full guide, four reference docs, evaluation scripts and LICENSE.txt (Apache-2.0) now live under skills/engineering/mcp-server-builder/references/mcp-builder/. SKILL.md was renamed GUIDE.md there so it is not discovered as a nested skill. |
+| obsidian-automation-architect | skills/engineering/obsidian-automation-architect/ | obsidian-vault-architect | Appended as the Automation and Integrations part. The hard-coded Windows vault path became OBSIDIAN_VAULT_PATH. |
+| brainstorm-ideas-existing | skills/product/pm-brainstorm-ideas-existing/ | brainstorm-ideas (Mode A) | |
+| brainstorm-ideas-new | skills/product/pm-brainstorm-ideas-new/ | brainstorm-ideas (Mode B) | |
+| brainstorm-experiments-existing | skills/product/pm-brainstorm-experiments-existing/ | brainstorm-experiments (Mode A) | |
+| brainstorm-experiments-new | skills/product/pm-brainstorm-experiments-new/ | brainstorm-experiments (Mode B, pretotypes and XYZ hypotheses) | |
+| identify-assumptions-existing | skills/product/pm-identify-assumptions-existing/ | identify-assumptions (Mode A) | |
+| identify-assumptions-new | skills/product/pm-identify-assumptions-new/ | identify-assumptions (Mode B) | |
+| value-prop-statements | skills/product/pm-value-prop-statements/ | value-proposition (Mode 2, channel copy) | |
+
+The vendored path for mcp-builder was removed from scripts/lint-config.json, because that list requires a SKILL.md under a live library path. The dependabot pip directory now points at the moved evaluation scripts.
+
+To restore one, move its folder back under its original live path, put it back on any review or vendored list, and regenerate the registry.

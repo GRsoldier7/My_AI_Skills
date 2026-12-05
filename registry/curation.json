@@ -1,5 +1,6 @@
 {
   "_comment": "Hand-maintained curation. scripts/generate-skill-registry.py --registry reads this file plus every SKILL.md and writes registry/skills.json and the generated block in each agents/<agent>.md. --check enforces the caps. Rules: CONTRIBUTING.md.",
+  "_caps_note": "library_soft_cap is advisory: --check warns and never fails on it. See CONTRIBUTING.md, Retirement.",
   "caps": {
     "core_per_domain_max": 12,
     "agent_index_max": 12,

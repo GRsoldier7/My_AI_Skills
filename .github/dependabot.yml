@@ -3,7 +3,7 @@ version: 2
 updates:
   - package-ecosystem: "pip"
     directories:
-      - "/skills/engineering/mcp-builder/scripts"
+      - "/skills/engineering/mcp-server-builder/references/mcp-builder/scripts"
     schedule:
       interval: "weekly"
       day: "monday"

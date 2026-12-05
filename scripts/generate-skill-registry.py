@@ -633,7 +633,7 @@ def registry_checks(entries: list[dict[str, Any]], curation: dict[str, Any]) -> 
 
     soft = int(caps.get("library_soft_cap", 0) or 0)
     if soft and len(entries) > soft:
-        warns.append(f"library has {len(entries)} skills; soft cap is {soft}. Retire before adding.")
+        warns.append(f"library has {len(entries)} skills; the {soft}-skill soft cap is advisory only. Merge or retire a skill only when it has no owner, no index or install-set seat, no use evidence and a verified replacement.")
 
     pool = [e for e in entries if e["status"] != "deprecated"]
     toks = {e["path"]: _tokens(_FULL_DESC.get(e["path"], e["summary"]) + " " + e["dir"].replace("-", " ")) for e in pool}

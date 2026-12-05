@@ -28,7 +28,7 @@ All changes reach `main` through a pull request. Do not push directly or force-p
 | Core skills per domain | The domain's `core_cap` (max 12) |
 | Skills in an agent index | 12 |
 | Global install set | 5 (`platform-configs/skill-sets/global.txt`) |
-| Library soft cap | 240 (current totals in the generated registry) |
+| Library soft cap | 240, advisory only (a warning, never a failure; current totals in the generated registry) |
 | Intake adds per scout run | 3 |
 
 ## Add your own skill
@@ -52,6 +52,12 @@ A candidate must meet all of these:
 6. No more than 3 intake adds per scout run.
 
 ## Retirement
+
+The 240-skill library cap is advisory. It never blocks an add and never requires pairing an add with a retire. Judge a skill by use and ownership instead:
+
+- Propose a retire or merge only when the skill has no named owner, no agent-index or install-set seat, no credible use evidence, and a verified replacement or merge target.
+- Before any merge, record a coverage diff showing every section and capability of the source survives in the target. A missing log mention is not enough evidence on its own.
+- Move a merged-away or retired skill with `git mv` into `archive/<name>/` and add an entry to `archive/README.md`. Nothing is deleted.
 
 - Propose deprecation for a skill that has had status `review` for 60 days.
 - Propose deprecation for a skill with no agent index listing and no use evidence for 180 days.
@@ -87,6 +93,6 @@ The master selector reads the same registry and returns one owner. The generator
 - a third-party skill without a license file or a pinned 40-character commit
 - a global install set over 5
 
-`--check` warns on a library over the 240 soft cap and on likely overlaps (description word overlap).
+`--check` warns, and never fails, on a library over the 240 advisory soft cap and on likely overlaps (description word overlap).
 
 `lint-skills.py` and `validate-skills.sh` skip compatibility symlinks and include `agents/grok-bot/skills`. Use `--category grok-bot` to target that folder.
