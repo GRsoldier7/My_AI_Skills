@@ -423,8 +423,12 @@ SKILL_REF_ALLOWLIST = {
     "next-js", "create-react-app", "tailwind-css", "shadcn-ui",
     "fast-api", "react-server-components", "agent-skill",
     # ports/ids
-    "claude-3-5-sonnet", "claude-3-opus", "claude-opus-4-7",
-    "claude-sonnet-4", "claude-haiku-4",
+    "claude-3-5-sonnet", "claude-3-opus", "claude-3-7-sonnet",
+    "claude-opus-4-6", "claude-opus-4-7", "claude-opus-4-8",
+    "claude-opus-5", "claude-opus-5-5",
+    "claude-sonnet-4", "claude-sonnet-4-5", "claude-sonnet-4-6",
+    "claude-sonnet-5", "claude-sonnet-5-5",
+    "claude-haiku-4", "claude-haiku-5-5",
     # cli sub-commands / file names (kebab-cased in backticks)
     "docker-compose", "node-modules", "package-json", "tsconfig-json",
     "pre-commit", "venv-bin-activate",

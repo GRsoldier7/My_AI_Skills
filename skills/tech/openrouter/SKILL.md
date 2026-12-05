@@ -70,7 +70,7 @@ curl https://openrouter.ai/api/v1/chat/completions \
 completion = client.chat.completions.create(
     model="openai/gpt-4o",
     extra_body={
-        "models": ["anthropic/claude-3.5-sonnet", "gryphe/mythomax-l2-13b"],
+        "models": ["anthropic/claude-sonnet-5.5", "gryphe/mythomax-l2-13b"],
     },
     messages=[{"role": "user", "content": "Your prompt here"}]
 )
@@ -80,7 +80,7 @@ completion = client.chat.completions.create(
 ```typescript
 const completion = await client.chat.completions.create({
     model: 'openai/gpt-4o',
-    models: ['anthropic/claude-3.5-sonnet', 'gryphe/mythomax-l2-13b'],
+    models: ['anthropic/claude-sonnet-5.5', 'gryphe/mythomax-l2-13b'],
     messages: [{ role: 'user', content: 'Your prompt here' }],
 });
 ```
@@ -157,7 +157,7 @@ OpenRouter provides intelligent routing capabilities:
 ### Model Naming Convention
 Models use the format `provider/model-name`:
 - `openai/gpt-4o` - OpenAI's GPT-4 Optimized
-- `anthropic/claude-3.5-sonnet` - Anthropic's Claude 3.5 Sonnet
+- `anthropic/claude-sonnet-5.5` - Anthropic's Claude Sonnet 5.5
 - `google/gemini-2.0-flash-exp:free` - Google's free Gemini model
 - `openrouter/auto` - Auto-routing system
 
@@ -212,7 +212,7 @@ Use `view` to read specific reference files when detailed model information is n
 ### For Beginners
 1. Start with basic chat completion examples (Python/JavaScript/cURL above)
 2. Use the standard OpenAI SDK for easy integration
-3. Try simple model names like `openai/gpt-4o` or `anthropic/claude-3.5-sonnet`
+3. Try simple model names like `openai/gpt-4o` or `anthropic/claude-sonnet-5.5`
 4. Keep parameters simple initially (just model and messages)
 
 ### For Intermediate Users
@@ -240,7 +240,7 @@ try:
         model="openai/gpt-4o",
         extra_body={
             "models": [
-                "anthropic/claude-3.5-sonnet",
+                "anthropic/claude-sonnet-5.5",
                 "google/gemini-2.0-flash-exp:free"
             ]
         },
