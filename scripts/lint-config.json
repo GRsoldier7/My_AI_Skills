@@ -48,20 +48,20 @@
     {
       "token": "claude-opus-4-6",
       "severity": "FAIL",
-      "reason": "Stale model name. Current model is claude-opus-4-7.",
-      "fix": "s/claude-opus-4-6/claude-opus-4-7/g"
+      "reason": "Stale model name. Current model is claude-opus-5-5.",
+      "fix": "s/claude-opus-4-6/claude-opus-5-5/g"
     },
     {
       "token": "claude-3-5-sonnet",
       "severity": "WARN",
       "reason": "Older Sonnet model — confirm intentional.",
-      "fix": "Verify the model is intentional; latest is Sonnet 4.5+."
+      "fix": "Verify the model is intentional; current Sonnet is claude-sonnet-5-5 (also active: claude-sonnet-5, claude-sonnet-4-6)."
     },
     {
       "token": "claude-3-opus",
       "severity": "WARN",
       "reason": "Legacy Opus model — confirm intentional.",
-      "fix": "Update to claude-opus-4-7 unless legacy reference."
+      "fix": "Update to claude-opus-5-5 unless legacy reference (also active: claude-opus-5, claude-opus-4-8)."
     },
     {
       "token": "Cowork",
