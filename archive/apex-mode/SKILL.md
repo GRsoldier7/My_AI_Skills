@@ -106,7 +106,7 @@ Before responding, invoke applicable skills via the Skill tool. Pick ONE
 router: master-orchestrator (multi-domain) OR best-practice-router (general).
 Then chain relevant domain skills:
 - karpathy-guidelines for any code change
-- app-security-architect for auth/input/secrets/uploads/external APIs
+- app-security-architect for auth, input, secrets, uploads, and external APIs
 - superpowers:systematic-debugging for any bug or unexpected behavior
 - parallel-execution-strategist for 2+ independent sub-tasks
 - anti-hallucination as a HARD gate on every factual claim

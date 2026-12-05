@@ -173,7 +173,7 @@ GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=
 
 # Paths
-OBSIDIAN_VAULT_PATH=C:/Users/Admin/Desktop/Desktop Folders/Obsidian/Homelab
+OBSIDIAN_VAULT_PATH=/path/to/your/vault
 ```
 
 ## Service Addition Protocol
