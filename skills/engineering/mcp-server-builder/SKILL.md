@@ -1,12 +1,12 @@
 ---
 name: mcp-server-builder
-description: Design, build, debug, and deploy MCP servers (Python/TypeScript SDK): transport choice, tool schema, auth, testing. Trigger: MCP server, Model Context Protocol, give Claude access to X.
+description: "Design, build, debug, and deploy MCP servers (Python/TypeScript SDK): transport choice, tool schema, auth, testing, plus a four-phase build workflow and evaluation questions. Trigger: MCP server, Model Context Protocol, give Claude access to X, FastMCP, MCP Inspector, MCP evaluation questions."
 metadata:
   author: aaron-deyoung
-  version: "1.0"
+  version: "1.1"
   domain-category: engineering
   adjacent-skills: app-security-architect, n8n-workflow-architect, ai-agentic-specialist
-  last-reviewed: "2026-03-21"
+  last-reviewed: "2026-12-04"
   review-trigger: "MCP spec updates, new transport types, SDK version changes"
   capability-assumptions:
     - "TypeScript or Python SDK available for MCP server development"
@@ -262,6 +262,30 @@ server.tool("debug_tool", "...", {}, async () => {
 Use `stderr` for logs — `stdout` is the MCP transport channel in stdio mode.
 
 ---
+
+## Build Workflow and Evaluations (from mcp-builder)
+
+**Phase 1 Research and Planning**: Study MCP spec, framework docs, and API; choose transport (streamable HTTP for remote, stdio for local); prioritize comprehensive API coverage with clear tool naming and actionable errors.
+
+**Phase 2 Implementation**: Set up TypeScript or Python project structure; build shared API client, error handling, pagination, response formatting; implement tools with Zod or Pydantic schemas, outputSchema, structuredContent, and annotations (readOnlyHint, destructiveHint, idempotentHint, openWorldHint).
+
+**Phase 3 Review and Test**: Ensure DRY code, consistent errors, full types, and clear descriptions. TypeScript: run `npm run build`, then test with MCP Inspector (`npx @modelcontextprotocol/inspector`). Python: run `python -m py_compile your_server.py`, then test with MCP Inspector.
+
+**Phase 4 Create Evaluations**: Write 10 independent, read-only, complex, realistic, verifiable, stable questions; verify answers yourself; output as XML qa_pair elements.
+
+| Reference file | When to load |
+|----------------|--------------|
+| references/mcp-builder/GUIDE.md | Full four-phase workflow and planning details |
+| references/mcp-builder/reference/mcp_best_practices.md | Core design guidelines for tools, naming, context, errors |
+| references/mcp-builder/reference/python_mcp_server.md | Python patterns, FastMCP, project setup, testing |
+| references/mcp-builder/reference/node_mcp_server.md | TypeScript patterns, project setup, SDK usage, testing |
+| references/mcp-builder/reference/evaluation.md | Complete evaluation methodology and requirements |
+| references/mcp-builder/scripts/evaluation.py | Run (do not read as context) to execute an evaluation against an MCP server |
+| references/mcp-builder/scripts/connections.py | Helper imported by evaluation.py; read only when debugging connections |
+| references/mcp-builder/scripts/example_evaluation.xml | Sample evaluation format with qa_pair structure |
+| references/mcp-builder/scripts/requirements.txt | Install with pip before running evaluation.py |
+
+Source: anthropics/skills mcp-builder, Apache-2.0, license in references/mcp-builder/LICENSE.txt
 
 ## Self-Evaluation (run before presenting output)
 

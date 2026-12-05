@@ -36,7 +36,7 @@ The table below is generated from `registry/curation.json` by `python3 scripts/g
 | `ce-debug` | engineering | Systematically find root causes and fix bugs. | [skills/engineering/ce-debug/SKILL.md](../skills/engineering/ce-debug/SKILL.md) |
 | `ce-review` | engineering | Structured code review using tiered persona agents, confidence-gated findings, and a merge/dedup pipeline. | [skills/engineering/ce-review/SKILL.md](../skills/engineering/ce-review/SKILL.md) |
 | `git-commit` | engineering | Create a git commit with a clear, value-communicating message. | [skills/engineering/git-commit/SKILL.md](../skills/engineering/git-commit/SKILL.md) |
-| `mcp-server-builder` | engineering | Design, build, debug, and deploy MCP servers (Python/TypeScript SDK): transport choice, tool schema, auth, testing. | [skills/engineering/mcp-server-builder/SKILL.md](../skills/engineering/mcp-server-builder/SKILL.md) |
+| `mcp-server-builder` | engineering | Design, build, debug, and deploy MCP servers (Python/TypeScript SDK): transport choice, tool schema, auth, testing, plus a four-phase build workflow and evaluation questions. | [skills/engineering/mcp-server-builder/SKILL.md](../skills/engineering/mcp-server-builder/SKILL.md) |
 | `anti-hallucination` | core | Verification protocol for factual claims: confirm file paths, APIs, versions, and citations by Read/Grep in THIS session before stating them. | [skills/core/anti-hallucination/SKILL.md](../skills/core/anti-hallucination/SKILL.md) |
 
 <!-- agent-index:end -->

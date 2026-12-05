@@ -115,7 +115,7 @@ MCP (Model Context Protocol) is the connective tissue of the agentic ecosystem. 
 
 - Search for existing MCP servers before building custom ones
 - Evaluate community MCP servers for quality and maintenance
-- Design custom MCP servers following the mcp-builder skill
+- Design custom MCP servers following the mcp-server-builder skill
 - Prioritize MCP servers that unlock the most workflow value
 
 ### Where the Industry is Heading

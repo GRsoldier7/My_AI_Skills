@@ -6,7 +6,7 @@ metadata:
   author: aaron-deyoung
   version: "1.0"
   domain-category: engineering
-  adjacent-skills: obsidian-automation-architect, ai-business-optimizer, biohacking-data-pipeline
+  adjacent-skills: obsidian-vault-architect, ai-business-optimizer, biohacking-data-pipeline
   source-repo: GRsoldier7/My_AI_Skills
   last-reviewed: "2026-04-08"
 ---
