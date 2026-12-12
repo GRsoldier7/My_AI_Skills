@@ -1,6 +1,6 @@
 ---
 name: history-signal-check
-description: Use when running a daily or weekly read-only check of bot history.jsonl ledgers to detect silent failures: error rate, missed schedules, zero tokens, missing fields, vault loop gaps, usage spikes, and repeated corrections. Produces normalized findings with evidence, threshold, and done-criteria. Detects only; never diagnoses or fixes.
+description: "Use when running a daily or weekly read-only check of bot history.jsonl ledgers to detect silent failures: error rate, missed schedules, zero tokens, missing fields, vault loop gaps, usage spikes, and repeated corrections. Produces normalized findings with evidence, threshold, and done-criteria. Detects only; never diagnoses or fixes."
 metadata:
   version: "1.0.0"
   domain-category: grok-bot-team
