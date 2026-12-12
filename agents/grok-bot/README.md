@@ -1,6 +1,6 @@
 # Grok Bot fenced skills
 
-This folder holds 9 Grok Bot-only skills. They are not portable and work only on the Grok Bot team's box.
+This folder holds 12 Grok Bot-only skills. They are not portable and work only on the Grok Bot team's box.
 
 ## Skills
 
@@ -11,10 +11,13 @@ This folder holds 9 Grok Bot-only skills. They are not portable and work only on
 | `chief-of-staff-intake-routing` | Routes new requests to the right specialist bot and sequences multi-bot work. |
 | `evidence-before-claims` | Requires proof before claiming work is done, fixed, or sent. References the box's run ledgers. |
 | `govcon-sources-sought-response` | Builds a sources-sought or RFI response from the firm's verified facts file. |
+| `hermes-ui-ux` | Applies WCAG 2.2 AA, Core Web Vitals, complete UI states, and desktop security gates to Hermes console UI work. |
+| `idea-triage-fit-score` | Gives a batch of ideas a second deep look and scores which, if any, to implement, test, or learn from. |
 | `kaizen-evolution` | Runs a budgeted self-improvement loop over run histories and corrections. |
 | `outcome-effect-closeout` | Records a baseline before and the measured effect after, then closes with a Shipped/Verified/Effect line. |
 | `skill-and-prompt-evals` | Runs paired evals before applying a skill, prompt, or model change. |
 | `skill-scout` | Finds public skills, license-gates them, then adapts and tests them for the bot library. |
+| `top-level-output-loop` | Defines done, drafts on cheap APIs, runs a cross-model rubric review, verifies facts, and logs the score before delivery. |
 
 ## Why fenced
 

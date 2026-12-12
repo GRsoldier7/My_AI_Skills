@@ -4,7 +4,7 @@ Grok Bot is a team of specialist bots on one Linux box. Skills live in `/home/bo
 
 ## How it loads skills
 
-Skills load on demand from `/home/box/agent-data/workflows`. The 9 fenced skills in `agents/grok-bot/skills/` are not portable. They depend on the box roster and lanes, agent-os scripts such as `scripts/llm.sh`, `history.jsonl` ledgers, and approvals files.
+Skills load on demand from `/home/box/agent-data/workflows`. The 12 fenced skills in `agents/grok-bot/skills/` are not portable. They depend on the box roster and lanes, agent-os scripts such as `scripts/llm.sh`, `history.jsonl` ledgers, and approvals files.
 
 Restore a fenced skill by copying `agents/grok-bot/skills/<name>/` into `/home/box/agent-data/workflows/<name>/`. Do this only with Aaron's yes for that skill. Foundry applies the change and runs CI.
 
@@ -47,6 +47,9 @@ Fenced Grok Bot-only skills (not portable):
 |---|---|---|
 | `api-first-heavy-work` | Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: route that heavy work through the owner's own API keys, never through a Grok Ta... | [agents/grok-bot/skills/api-first-heavy-work/SKILL.md](../agents/grok-bot/skills/api-first-heavy-work/SKILL.md) |
 | `bot-team-review` | Use when asked to review, audit, or check in on a team of Grok Bots: inspect each bot's purpose and recent work, catch duplicate ownership or gaps, and propose changes for approval. | [agents/grok-bot/skills/bot-team-review/SKILL.md](../agents/grok-bot/skills/bot-team-review/SKILL.md) |
+| `hermes-ui-ux` | Reusable UI/UX skill for agent-os: WCAG 2.2 AA hard gates, Core Web Vitals via web-perf (LCP <=1.8s, INP <=100ms, CLS <=0.05, Lighthouse >=99 desktop), complete UI states, streaming/SSE resilience,... | [agents/grok-bot/skills/hermes-ui-ux/SKILL.md](../agents/grok-bot/skills/hermes-ui-ux/SKILL.md) |
+| `idea-triage-fit-score` | Use when the owner pastes or forwards a batch of ideas (e.g. a daily AI-generated ideas or productivity digest) and wants a second deep look at what, if anything, to implement in the lab, automatio... | [agents/grok-bot/skills/idea-triage-fit-score/SKILL.md](../agents/grok-bot/skills/idea-triage-fit-score/SKILL.md) |
 | `outcome-effect-closeout` | Use when any bot starts or finishes a job, or when Chief of Staff assembles the weekly Scoreboard: run the four-question preflight before the first action, record a baseline before the change, re-m... | [agents/grok-bot/skills/outcome-effect-closeout/SKILL.md](../agents/grok-bot/skills/outcome-effect-closeout/SKILL.md) |
+| `top-level-output-loop` | Use when producing any user-facing deliverable or consequential change (report, plan, code, proposal, contract edit): define done, draft on cheap APIs, get a cross-model rubric review, verify facts... | [agents/grok-bot/skills/top-level-output-loop/SKILL.md](../agents/grok-bot/skills/top-level-output-loop/SKILL.md) |
 
 <!-- agent-index:end -->
