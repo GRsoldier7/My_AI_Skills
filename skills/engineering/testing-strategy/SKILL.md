@@ -1,6 +1,6 @@
 ---
 name: testing-strategy
-description: pytest suite design that catches real bugs cheaply: fixtures, parametrize, mocking boundaries, async tests, coverage that means something. Trigger: write tests, test strategy, flaky test, pytest.
+description: "pytest suite design that catches real bugs cheaply: fixtures, parametrize, mocking boundaries, async tests, coverage that means something. Trigger: write tests, test strategy, flaky test, pytest."
 metadata:
   author: aaron-deyoung
   version: "1.0"

@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review Python/TypeScript/SQL for security holes, logic errors, performance problems, API contract breaks, and maintainability. Trigger: review this code, audit this diff, is this correct.
+description: "Review Python/TypeScript/SQL for security holes, logic errors, performance problems, API contract breaks, and maintainability. Trigger: review this code, audit this diff, is this correct."
 metadata:
   author: aaron-deyoung
   version: "1.0"

@@ -1,6 +1,6 @@
 ---
 name: parallel-execution-strategist
-description: Decompose work into independent workstreams and fan out subagents; decide when serial is actually cheaper. Trigger: parallelize, run these together, fan out, split this up, speed this up.
+description: "Decompose work into independent workstreams and fan out subagents; decide when serial is actually cheaper. Trigger: parallelize, run these together, fan out, split this up, speed this up."
 metadata:
   author: aaron-deyoung
   version: "1.0"

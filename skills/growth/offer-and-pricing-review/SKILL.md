@@ -2,7 +2,7 @@
 name: offer-and-pricing-review
 description: >-
   Use when reviewing an existing offer, price, and packaging (TempleProtocol.ai
-  primary; Echelon Seven experiments secondary) and producing a ranked
+  primary; consulting experiments secondary) and producing a ranked
   recommendation plus an experiment spec. Drafts only.
 metadata:
   version: "1.0.0"

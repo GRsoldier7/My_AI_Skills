@@ -1,6 +1,6 @@
 ---
 name: anti-hallucination
-description: Verification protocol for factual claims: confirm file paths, APIs, versions, and citations by Read/Grep in THIS session before stating them. Trigger: are you sure, verify this, double-check, citation needed — and on any long-context recall.
+description: "Verification protocol for factual claims: confirm file paths, APIs, versions, and citations by Read/Grep in THIS session before stating them. Trigger: are you sure, verify this, double-check, citation needed — and on any long-context recall."
 metadata:
   author: aaron-deyoung
   version: "1.0"

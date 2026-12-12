@@ -2545,7 +2545,7 @@
       "license": "MIT",
       "version": "1.0.0",
       "manual_only": false,
-      "summary": "Use when reviewing an existing offer, price, and packaging (TempleProtocol.ai primary; Echelon Seven experiments secondary) and producing a ranked recommendation plus an experiment spec.",
+      "summary": "Use when reviewing an existing offer, price, and packaging (TempleProtocol.ai primary; consulting experiments secondary) and producing a ranked recommendation plus an experiment spec.",
       "upstream": "https://github.com/coreyhaines31/marketingskills",
       "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
     },
