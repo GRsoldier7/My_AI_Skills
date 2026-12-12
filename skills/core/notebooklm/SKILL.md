@@ -1,6 +1,6 @@
 ---
 name: notebooklm
-description: Generate human artifacts via Google NotebookLM on EXPLICIT request only — podcast, briefing, quiz, flashcards, deck, mind map. Never a memory or recall backend. Trigger: /notebooklm, make a podcast of.
+description: "Generate human artifacts via Google NotebookLM on EXPLICIT request only — podcast, briefing, quiz, flashcards, deck, mind map. Never a memory or recall backend. Trigger: /notebooklm, make a podcast of."
 compatibility: notebooklm-py CLI in ~/.notebooklm-venv; Google auth captured per account
 metadata:
   author: aaron-deyoung

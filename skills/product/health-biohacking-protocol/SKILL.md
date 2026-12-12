@@ -1,6 +1,6 @@
 ---
 name: health-biohacking-protocol
-description: Design evidence-based health protocols: supplement evaluation, biomarker interpretation, tracking design, protocol sequencing. Trigger: supplement stack, bloodwork, biomarker, wellness protocol.
+description: "Design evidence-based health protocols: supplement evaluation, biomarker interpretation, tracking design, protocol sequencing. Trigger: supplement stack, bloodwork, biomarker, wellness protocol."
 metadata:
   author: aaron-deyoung
   version: "1.0"

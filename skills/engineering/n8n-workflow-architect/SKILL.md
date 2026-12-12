@@ -1,6 +1,6 @@
 ---
 name: n8n-workflow-architect
-description: Design, debug, and optimize n8n workflows, webhooks, and automation pipelines. n8n 2.x has no executeCommand node — shell work goes through the oho-runner sidecar. Trigger: n8n, workflow, webhook.
+description: "Design, debug, and optimize n8n workflows, webhooks, and automation pipelines. n8n 2.x has no executeCommand node — shell work goes through the oho-runner sidecar. Trigger: n8n, workflow, webhook."
 metadata:
   author: aaron-deyoung
   version: "1.0"

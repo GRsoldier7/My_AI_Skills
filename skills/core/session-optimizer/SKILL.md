@@ -1,6 +1,6 @@
 ---
 name: session-optimizer
-description: Shed stale context and restructure a long session: what to compact, what to carry forward, when to start a fresh thread. Trigger: context is full, /compact, optimize this session.
+description: "Shed stale context and restructure a long session: what to compact, what to carry forward, when to start a fresh thread. Trigger: context is full, /compact, optimize this session."
 metadata:
   author: aaron-deyoung
   version: "1.0"

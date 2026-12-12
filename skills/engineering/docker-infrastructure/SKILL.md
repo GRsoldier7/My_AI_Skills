@@ -1,6 +1,6 @@
 ---
 name: docker-infrastructure
-description: Docker and docker-compose for the self-hosted Proxmox homelab: container networking, volumes, reverse proxy, health checks, resource limits, backup strategy. Trigger: Docker, compose, container, self-hosted.
+description: "Docker and docker-compose for the self-hosted Proxmox homelab: container networking, volumes, reverse proxy, health checks, resource limits, backup strategy. Trigger: Docker, compose, container, self-hosted."
 metadata:
   author: aaron-deyoung
   version: "1.0"

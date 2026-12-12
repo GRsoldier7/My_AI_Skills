@@ -1,6 +1,6 @@
 ---
 name: biohacking-data-pipeline
-description: Build Python+PostgreSQL ingestion for health data: lab/biomarker APIs, supplement scraping, schema design, scheduled ETL, data-quality checks. Trigger: health data pipeline, biomarker ingest, supplement DB.
+description: "Build Python+PostgreSQL ingestion for health data: lab/biomarker APIs, supplement scraping, schema design, scheduled ETL, data-quality checks. Trigger: health data pipeline, biomarker ingest, supplement DB."
 metadata:
   author: aaron-deyoung
   version: "1.0"

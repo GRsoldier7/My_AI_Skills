@@ -16,7 +16,7 @@ metadata:
 
 # Lead magnet spec
 
-TempleProtocol.ai magnets stay with `growth-architect`. Echelon Seven consulting magnets stay with `e7-client-growth`. Do not cross lanes.
+TempleProtocol.ai magnets stay with `growth-architect`. Consulting magnets stay with `e7-client-growth`. Do not cross lanes.
 
 ## Guardrails
 

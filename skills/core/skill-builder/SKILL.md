@@ -1,6 +1,6 @@
 ---
 name: skill-builder
-description: Design, audit, and improve Agent Skills: SKILL.md structure, trigger wording, progressive disclosure, reference layout. Trigger: create a skill, improve this SKILL.md, why isn't my skill firing.
+description: "Design, audit, and improve Agent Skills: SKILL.md structure, trigger wording, progressive disclosure, reference layout. Trigger: create a skill, improve this SKILL.md, why isn't my skill firing."
 metadata:
   author: aaron-deyoung
   version: "1.0"
