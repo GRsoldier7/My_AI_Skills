@@ -11,7 +11,7 @@
     "skills/grok-bot-team/api-first-heavy-work": "agents/grok-bot/skills/api-first-heavy-work",
     "skills/grok-bot-team/bot-prompt-tuning": "skills/core/bot-prompt-tuning",
     "skills/grok-bot-team/bot-team-review": "agents/grok-bot/skills/bot-team-review",
-    "skills/grok-bot-team/bot-usage-cost-optimizer": "skills/core/bot-usage-cost-optimizer",
+    "skills/grok-bot-team/bot-usage-cost-optimizer": "skills/core/model-routing",
     "skills/grok-bot-team/chief-of-staff-intake-routing": "agents/grok-bot/skills/chief-of-staff-intake-routing",
     "skills/grok-bot-team/cmmc-nist-800-171-readiness": "skills/business/govcon/cmmc-nist-800-171-readiness",
     "skills/grok-bot-team/consulting-tiered-proposal-sow": "skills/business/strategy/consulting-tiered-proposal-sow",

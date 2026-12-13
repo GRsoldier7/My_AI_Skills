@@ -1,9 +1,4 @@
-This skill is a condensed adaptation, not a verbatim copy of the upstream skill.
-See SKILL.md footer and LICENSE in this directory.
-Upstream license: Apache-2.0.
-This skill is a condensed adaptation, not a verbatim copy of the upstream skill.
-See SKILL.md footer and LICENSE in this directory.
-Upstream license: Apache-2.0.
-This skill is a condensed adaptation, not a verbatim copy of the upstream skill.
+This skill consolidates three condensed adaptations (not verbatim copies) of upstream skills:
+n8n-error-handling-official, n8n-public-api, and n8n-workflow-lifecycle-official.
 See SKILL.md footer and LICENSE in this directory.
 Upstream license: Apache-2.0.
