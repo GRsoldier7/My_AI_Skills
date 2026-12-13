@@ -172,7 +172,7 @@
     "skills/core/knowledge-management": "Overlaps personal-productivity and obsidian architects",
     "skills/engineering/obsidian-vault-architect": "Three obsidian architect skills likely overlap",
     "skills/engineering/data-analytics-engine": "Review the reporting scope and external plugin dependencies before selecting it by default.",
-    "skills/strategy/business-genius": "Strategic diagnosis overlaps business-plan-architect. Check which workflow owns the decision."
+    "skills/business/strategy/business-genius": "Strategic diagnosis overlaps business-plan-architect. Check which workflow owns the decision."
   },
   "deprecated": {},
   "agents": {
@@ -430,7 +430,7 @@
       "imported": "2026-11-26",
       "files": "all files in the skill folder (byte-identical); LICENSE copied from the repo root"
     },
-    "skills/growth/offer-and-pricing-review": {
+    "skills/business/growth/offer-and-pricing-review": {
       "upstream": "https://github.com/coreyhaines31/marketingskills",
       "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
       "license": "MIT",
@@ -448,7 +448,7 @@
       "upstream_path": "skills/competitors/SKILL.md; skills/competitor-profiling/SKILL.md",
       "files": "rewritten SKILL.md (not byte-identical); LICENSE copied from the repo root; attribution and MIT notice in the skill file"
     },
-    "skills/growth/lead-magnet-spec": {
+    "skills/business/growth/lead-magnet-spec": {
       "upstream": "https://github.com/coreyhaines31/marketingskills",
       "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
       "license": "MIT",
@@ -466,7 +466,7 @@
       "upstream_path": "skills/marketing-loops/SKILL.md",
       "files": "rewritten SKILL.md (not byte-identical); LICENSE copied from the repo root; attribution and MIT notice in the skill file. churn-prevention and referrals consulted for loop mechanics only."
     },
-    "skills/strategy/case-study-draft": {
+    "skills/business/strategy/case-study-draft": {
       "upstream": "https://github.com/coreyhaines31/marketingskills",
       "commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64",
       "license": "MIT",

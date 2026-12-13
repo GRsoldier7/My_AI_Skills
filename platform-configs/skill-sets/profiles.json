@@ -346,8 +346,8 @@
     ],
     "skills/business/seo/seo-content-brief-aeo": [],
     "skills/business/seo/technical-seo-baseline": [],
-    "skills/strategy/consulting-tiered-proposal-sow": [],
-    "skills/strategy/discovery-call-prep": []
+    "skills/business/strategy/consulting-tiered-proposal-sow": [],
+    "skills/business/strategy/discovery-call-prep": []
   },
   "shared_documents": {
     "skills/CONNECTORS.md": [
@@ -358,8 +358,8 @@
       "skills/business/govcon/govcon-proposal-compliance-matrix",
       "skills/business/seo/seo-content-brief-aeo",
       "skills/business/seo/technical-seo-baseline",
-      "skills/strategy/consulting-tiered-proposal-sow",
-      "skills/strategy/discovery-call-prep"
+      "skills/business/strategy/consulting-tiered-proposal-sow",
+      "skills/business/strategy/discovery-call-prep"
     ]
   }
 }
