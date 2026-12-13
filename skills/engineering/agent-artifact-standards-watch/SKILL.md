@@ -6,7 +6,7 @@ metadata:
   version: "1.0.0"
   domain-category: engineering
   last-reviewed: "2026-11-29"
-  adjacent-skills: markdown-native-agent-files, html-artifact-craft, artifact-qa-checklist, seo-agentic
+  adjacent-skills: markdown-native-agent-files, html-artifact-craft, seo-agentic
   review-trigger: "A source publishes a new version, a tracker URL returns 404 or new content, a status label changes, or a calendar month has passed since last-reviewed."
   origin: custom
   origin-path: none
@@ -34,7 +34,7 @@ metadata:
    d. If status changes (e.g., proposal -> spec), update status column and document in notes.
    e. If URL is 404 or permanently redirects, mark notes with "[URL DEAD]" and add [VERIFY] item.
    f. If no changes, record same fetched_at_ct and add "No change" in notes.
-   g. Update the tracker file (do not push or merge). Flag markdown-native-agent-files, html-artifact-craft, artifact-qa-checklist, and seo-agentic when a status or threshold they cite has changed.
+   g. Update the tracker file (do not push or merge). Flag markdown-native-agent-files, html-artifact-craft, and seo-agentic when a status or threshold they cite has changed.
 3. **[VERIFY] item handling**: Document uncertain facts (e.g., "Client support for X unknown", "Adoption rate not public") in adjacent skill as [VERIFY] with a note to remove when source is confirmed.
 4. **Dependent-skill update**: If a tracker URL status or threshold changes, manually re-review and update the adjacent skill SKILL.md that cites it. Flag the skill for re-validation.
 5. **Tracker table compactness**: Keep under 80 lines total; use abbreviations (e.g., "W3C Rec" for W3C Recommendation) in notes to save space.
@@ -60,7 +60,7 @@ metadata:
 
 - **markdown-native-agent-files**: Cites SKILL.md spec, AGENTS.md Linux Foundation AAIF, llms.txt v2.1, auth.md WorkOS, portable-ai-instructions. Watch for spec version bumps and founding-member changes.
 - **html-artifact-craft**: Cites WCAG 2.2, Core Web Vitals (updated 2024-10-31), MCP Apps spec 2026-01-26. Watch for W3C Recommendation updates, Google Core Web Vitals thresholds, MCP stable release.
-- **artifact-qa-checklist**: Cites WCAG 2.2 and Core Web Vitals indirectly via html-artifact-craft. No direct tracker-row dependency; flag if html-artifact-craft standards change.
+- **html-artifact-craft** (QA step): its bundled checker tests for print CSS and dark mode only. Flag the skill if the WCAG 2.2 or Core Web Vitals rows change.
 - **seo-agentic**: Owns llms.txt indexing and agent discovery SEO; watch llms.txt v2.1 or later and linuxfoundation.org announcements.
 
 _Drafted new. Status-label idea from agentnative.build/reference (Updated 2026-10-24). All current-state rows cite URLs fetched 2026-11-29. No wording copied._

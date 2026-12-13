@@ -82,7 +82,7 @@ OAuth note: n8n auto-refreshes OAuth tokens. The user does not need to re-authen
 
 - Is a Merge `numberOfInputs` left at the default 2 when 3+ sources converge? → `n8n-node-configuration-official` `references/MERGE_NODE.md`
 - Is `useDataOfInput` set to a value that doesn't match the wire feeding that input? → `n8n-node-configuration-official` `references/MERGE_NODE.md`
-- Is `onError: 'continueErrorOutput'` set on the node but `main[1]` empty, or vice versa? → `n8n-error-handling-official` `references/NODE_ERROR_OUTPUTS.md`
+- Is `onError: 'continueErrorOutput'` set on the node but `main[1]` empty, or vice versa? → `n8n-operations` `references/error-handling.md`
 
 These don't surface as parameter errors. The node runs with bad input. Always inspect connections after a failed update.
 

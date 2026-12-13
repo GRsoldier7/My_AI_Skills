@@ -73,5 +73,10 @@
     "skills/legal-financial/renewals-and-alerts-tracker": "skills/business/legal-financial/renewals-and-alerts-tracker",
     "skills/growth/lead-magnet-spec": "skills/business/growth/lead-magnet-spec",
     "skills/growth/offer-and-pricing-review": "skills/business/growth/offer-and-pricing-review"
-  }
+  },
+  "skills/engineering/n8n-error-handling-official": "skills/engineering/n8n-operations",
+  "skills/engineering/n8n-public-api": "skills/engineering/n8n-operations",
+  "skills/engineering/n8n-workflow-lifecycle-official": "skills/engineering/n8n-operations",
+  "skills/engineering/artifact-qa-checklist": "skills/engineering/html-artifact-craft",
+  "skills/core/bot-usage-cost-optimizer": "skills/core/model-routing"
 }

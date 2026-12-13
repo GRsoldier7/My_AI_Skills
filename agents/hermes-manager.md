@@ -2,7 +2,7 @@
 
 Hermes Manager is a Grok Bot specialist that owns Hermes agent prompts, eval sets, routing policy, and cost per useful run.
 
-This index did not exist before 2026-11-26. The generated table is the starter set Aaron approved that day: `agent-regression-evals`, fenced `skill-and-prompt-evals`, and `bot-usage-cost-optimizer`. `obsidian-second-brain-wiki` is not on this index; the skill itself stays in the library.
+This index did not exist before 2026-11-26. The generated table is the starter set Aaron approved that day: `agent-regression-evals`, fenced `skill-and-prompt-evals`, and `model-routing`. `obsidian-second-brain-wiki` is not on this index; the skill itself stays in the library.
 
 ## How it loads skills
 
@@ -32,6 +32,6 @@ The table below is generated from `registry/curation.json` by `python3 scripts/g
 |---|---|---|---|
 | `agent-regression-evals` | core | Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. | [skills/core/agent-regression-evals/SKILL.md](../skills/core/agent-regression-evals/SKILL.md) |
 | `skill-and-prompt-evals` | grok-bot-only | Use when about to propose or apply a new or changed skill, prompt, routine, or model swap, or when asked "is the new version better?". | [agents/grok-bot/skills/skill-and-prompt-evals/SKILL.md](../agents/grok-bot/skills/skill-and-prompt-evals/SKILL.md) |
-| `bot-usage-cost-optimizer` | core | Use when reviewing bot or routine costs, credits are running low, bot sprawl is suspected, or designing new automation with cost controls. | [skills/core/bot-usage-cost-optimizer/SKILL.md](../skills/core/bot-usage-cost-optimizer/SKILL.md) |
+| `model-routing` | core | Use before starting any task that spends model tokens, and whenever a task stalls or a result fails review: pick the least-expensive model that reliably completes this kind of task, and escalate on... | [skills/core/model-routing/SKILL.md](../skills/core/model-routing/SKILL.md) |
 
 <!-- agent-index:end -->
