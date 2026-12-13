@@ -1,2 +1,2 @@
-skills/strategy/discovery-call-prep
-skills/strategy/consulting-tiered-proposal-sow
+skills/business/strategy/discovery-call-prep
+skills/business/strategy/consulting-tiered-proposal-sow

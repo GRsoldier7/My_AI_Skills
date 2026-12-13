@@ -78,3 +78,9 @@ Every old path is a relative compatibility symlink to its new path, under the sa
 | `skills/govcon/govcon-bid-no-bid-screening` | `skills/business/govcon/govcon-bid-no-bid-screening` |
 | `skills/govcon/govcon-proposal-compliance-matrix` | `skills/business/govcon/govcon-proposal-compliance-matrix` |
 | `skills/legal-financial/startup-tax-strategist` | `skills/business/legal-financial/startup-tax-strategist` |
+
+## 2026-12-13: domain folders consolidated under `skills/business/` (Aaron's yes)
+
+Eleven skills that still lived only in the top-level `strategy/`, `legal-financial/` and `growth/` folders moved to `skills/business/<domain>/<name>/`: ai-agentic-specialist, business-genius, case-study-draft, consulting-tiered-proposal-sow, decision-toolkit, discovery-call-prep, lead-research-brief, market-intelligence (strategy); renewals-and-alerts-tracker (legal-financial); lead-magnet-spec, offer-and-pricing-review (growth).
+
+Each old path is now a compatibility symlink to its new path, on the same 90-day schedule as the earlier moves (until 2027-02-16). `registry/moved.json` lists every old path. The five top-level domain folders now hold only these links.

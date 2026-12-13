@@ -634,6 +634,25 @@
       "summary": "Genius-level growth engineering covering product-led growth (PLG), viral loops, activation optimization, retention mechanics, A/B testing frameworks, referral programs, and the mathematical models..."
     },
     {
+      "name": "lead-magnet-spec",
+      "dir": "lead-magnet-spec",
+      "path": "skills/business/growth/lead-magnet-spec",
+      "domain": "growth",
+      "declared_domain": "growth",
+      "portable": true,
+      "status": "optional",
+      "platforms": [
+        "growth-architect"
+      ],
+      "origin": "vendored",
+      "license": "MIT",
+      "version": "1.0.0",
+      "manual_only": false,
+      "summary": "Use when specifying a single lead magnet (format, promise, audience, fulfillment, success metric, and build handoff) as a draft for Aaron.",
+      "upstream": "https://github.com/coreyhaines31/marketingskills",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
+    },
+    {
       "name": "marketing-strategist",
       "dir": "marketing-strategist",
       "path": "skills/business/growth/marketing-strategist",
@@ -647,6 +666,25 @@
       "version": "1.0",
       "manual_only": false,
       "summary": "Genius-level full-stack marketing strategy covering brand positioning (April Dunford framework), jobs-to-be-done messaging, channel mix optimization, ICP-driven demand generation, attribution model..."
+    },
+    {
+      "name": "offer-and-pricing-review",
+      "dir": "offer-and-pricing-review",
+      "path": "skills/business/growth/offer-and-pricing-review",
+      "domain": "growth",
+      "declared_domain": "growth",
+      "portable": true,
+      "status": "optional",
+      "platforms": [
+        "growth-architect"
+      ],
+      "origin": "vendored",
+      "license": "MIT",
+      "version": "1.0.0",
+      "manual_only": false,
+      "summary": "Use when reviewing an existing offer, price, and packaging (TempleProtocol.ai primary; consulting experiments secondary) and producing a ranked recommendation plus an experiment spec.",
+      "upstream": "https://github.com/coreyhaines31/marketingskills",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
     },
     {
       "name": "personal-brand-builder",
@@ -729,6 +767,23 @@
       "version": "1.0",
       "manual_only": false,
       "summary": "Genius-level platform-specific social media strategy for LinkedIn, X/Twitter, YouTube, TikTok, and Instagram covering content formats, growth velocity patterns, hook formulas, algorithm optimizatio..."
+    },
+    {
+      "name": "renewals-and-alerts-tracker",
+      "dir": "renewals-and-alerts-tracker",
+      "path": "skills/business/legal-financial/renewals-and-alerts-tracker",
+      "domain": "legal-financial",
+      "declared_domain": "grok-bot-team",
+      "portable": true,
+      "status": "core",
+      "platforms": [
+        "nod"
+      ],
+      "origin": "box-mirror",
+      "license": "none",
+      "version": "1.0.0",
+      "manual_only": false,
+      "summary": "Use when tracking subscription, domain, SSL, license, or certification renewals (including SAM.gov), asking what's renewing soon, or triaging account alerts like security notices, failed payments,..."
     },
     {
       "name": "startup-tax-strategist",
@@ -874,6 +929,21 @@
       "summary": "Use when making or reviewing any SEO change (page edits, schema, redirects, robots, sitemap, an SEO PR) or when asked for a technical SEO check: capture a public-signal baseline before and after, t..."
     },
     {
+      "name": "ai-agentic-specialist",
+      "dir": "ai-agentic-specialist",
+      "path": "skills/business/strategy/ai-agentic-specialist",
+      "domain": "strategy",
+      "declared_domain": "strategy",
+      "portable": true,
+      "status": "optional",
+      "platforms": [],
+      "origin": "library",
+      "license": "none",
+      "version": "1.0",
+      "manual_only": false,
+      "summary": "Bleeding-edge AI and agentic systems specialist who tracks, anticipates, and stays ahead of all developments in AI, LLMs, agentic frameworks, and developer tools."
+    },
+    {
       "name": "ai-business-optimizer",
       "dir": "ai-business-optimizer",
       "path": "skills/business/strategy/ai-business-optimizer",
@@ -922,6 +992,22 @@
       "summary": "Use when founding, designing, or scaling a high-profit defensible business: niche discovery, moat engineering, unit economics, AI-agentic execution systems, brand positioning, and values-aligned st..."
     },
     {
+      "name": "business-genius",
+      "dir": "business-genius",
+      "path": "skills/business/strategy/business-genius",
+      "domain": "strategy",
+      "declared_domain": "strategy",
+      "portable": true,
+      "status": "review",
+      "platforms": [],
+      "origin": "library",
+      "license": "none",
+      "version": "2.0",
+      "manual_only": false,
+      "summary": "Master orchestrator for the complete business-building skill suite.",
+      "review_reason": "Strategic diagnosis overlaps business-plan-architect. Check which workflow owns the decision."
+    },
+    {
       "name": "business-plan-architect",
       "dir": "business-plan-architect",
       "path": "skills/business/strategy/business-plan-architect",
@@ -937,6 +1023,23 @@
       "summary": "Genius-level business plan construction engine for founders, investors, and operators."
     },
     {
+      "name": "case-study-draft",
+      "dir": "case-study-draft",
+      "path": "skills/business/strategy/case-study-draft",
+      "domain": "strategy",
+      "declared_domain": "strategy",
+      "portable": true,
+      "status": "optional",
+      "platforms": [],
+      "origin": "vendored",
+      "license": "MIT",
+      "version": "1.0.0",
+      "manual_only": false,
+      "summary": "Use when drafting a one-page case study or proof asset from a real, approved client engagement for e7-client-growth.",
+      "upstream": "https://github.com/coreyhaines31/marketingskills",
+      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
+    },
+    {
       "name": "consulting-operations",
       "dir": "consulting-operations",
       "path": "skills/business/strategy/consulting-operations",
@@ -950,6 +1053,58 @@
       "version": "1.0",
       "manual_only": false,
       "summary": "Expert consulting business operations advisor."
+    },
+    {
+      "name": "consulting-tiered-proposal-sow",
+      "dir": "consulting-tiered-proposal-sow",
+      "path": "skills/business/strategy/consulting-tiered-proposal-sow",
+      "domain": "strategy",
+      "declared_domain": "grok-bot-team",
+      "portable": true,
+      "status": "core",
+      "platforms": [
+        "dot",
+        "grok-bot"
+      ],
+      "origin": "box-mirror",
+      "license": "none",
+      "version": "1.1.0",
+      "manual_only": false,
+      "summary": "Use when drafting a tiered consulting proposal or Statement of Work for automation work (Power Automate, Power BI, agents, dashboards), e.g. Recon/Architect/Commander tiers."
+    },
+    {
+      "name": "decision-toolkit",
+      "dir": "decision-toolkit",
+      "path": "skills/business/strategy/decision-toolkit",
+      "domain": "strategy",
+      "declared_domain": "",
+      "portable": true,
+      "status": "core",
+      "platforms": [
+        "dot"
+      ],
+      "origin": "vendored",
+      "license": "none",
+      "version": "",
+      "manual_only": false,
+      "summary": "Generate structured decision-making tools, step-by-step guides, bias checkers, scenario explorers, and interactive dashboards."
+    },
+    {
+      "name": "discovery-call-prep",
+      "dir": "discovery-call-prep",
+      "path": "skills/business/strategy/discovery-call-prep",
+      "domain": "strategy",
+      "declared_domain": "grok-bot-team",
+      "portable": true,
+      "status": "core",
+      "platforms": [
+        "dot"
+      ],
+      "origin": "box-mirror",
+      "license": "none",
+      "version": "1.0.0",
+      "manual_only": false,
+      "summary": "Use when preparing for, running, or following up on a consulting discovery call: research a prospect, build a call brief, qualify an opportunity, summarize a call or transcript, or draft a follow-up."
     },
     {
       "name": "entrepreneurial-os",
@@ -1010,6 +1165,38 @@
       "version": "1.0.0",
       "manual_only": false,
       "summary": "Use when multi-source research (email, docs, code, notes, spreadsheet) must be fused into a traceable decision brief."
+    },
+    {
+      "name": "lead-research-brief",
+      "dir": "lead-research-brief",
+      "path": "skills/business/strategy/lead-research-brief",
+      "domain": "strategy",
+      "declared_domain": "grok-bot-team",
+      "portable": true,
+      "status": "core",
+      "platforms": [
+        "dot"
+      ],
+      "origin": "box-mirror",
+      "license": "none",
+      "version": "1.0.0",
+      "manual_only": false,
+      "summary": "Use when prospecting for consulting clients (automation, Power Platform, AI agent buildouts): build and score a prospect list from public signals and draft first-touch emails, follow-ups, and warm-..."
+    },
+    {
+      "name": "market-intelligence",
+      "dir": "market-intelligence",
+      "path": "skills/business/strategy/market-intelligence",
+      "domain": "strategy",
+      "declared_domain": "strategy",
+      "portable": true,
+      "status": "optional",
+      "platforms": [],
+      "origin": "library",
+      "license": "none",
+      "version": "1.0",
+      "manual_only": false,
+      "summary": "Research and analyze business opportunities, market niches, and competitive landscapes to identify the highest-profit ventures."
     },
     {
       "name": "thesis-red-team",
@@ -2542,44 +2729,6 @@
       "summary": "Plan biblically grounded Sunday school lessons for all ages, children's and youth curriculum, object lessons, and family devotions from early childhood through the teen years."
     },
     {
-      "name": "lead-magnet-spec",
-      "dir": "lead-magnet-spec",
-      "path": "skills/growth/lead-magnet-spec",
-      "domain": "growth",
-      "declared_domain": "growth",
-      "portable": true,
-      "status": "optional",
-      "platforms": [
-        "growth-architect"
-      ],
-      "origin": "vendored",
-      "license": "MIT",
-      "version": "1.0.0",
-      "manual_only": false,
-      "summary": "Use when specifying a single lead magnet (format, promise, audience, fulfillment, success metric, and build handoff) as a draft for Aaron.",
-      "upstream": "https://github.com/coreyhaines31/marketingskills",
-      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
-    },
-    {
-      "name": "offer-and-pricing-review",
-      "dir": "offer-and-pricing-review",
-      "path": "skills/growth/offer-and-pricing-review",
-      "domain": "growth",
-      "declared_domain": "growth",
-      "portable": true,
-      "status": "optional",
-      "platforms": [
-        "growth-architect"
-      ],
-      "origin": "vendored",
-      "license": "MIT",
-      "version": "1.0.0",
-      "manual_only": false,
-      "summary": "Use when reviewing an existing offer, price, and packaging (TempleProtocol.ai primary; consulting experiments secondary) and producing a ranked recommendation plus an experiment spec.",
-      "upstream": "https://github.com/coreyhaines31/marketingskills",
-      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
-    },
-    {
       "name": "alerting-observability-design",
       "dir": "alerting-observability-design",
       "path": "skills/homelab-ops/alerting-observability-design",
@@ -2640,23 +2789,6 @@
       "version": "1.0",
       "manual_only": false,
       "summary": "Organization expert for Aaron's Proxmox homelab."
-    },
-    {
-      "name": "renewals-and-alerts-tracker",
-      "dir": "renewals-and-alerts-tracker",
-      "path": "skills/legal-financial/renewals-and-alerts-tracker",
-      "domain": "legal-financial",
-      "declared_domain": "grok-bot-team",
-      "portable": true,
-      "status": "core",
-      "platforms": [
-        "nod"
-      ],
-      "origin": "box-mirror",
-      "license": "none",
-      "version": "1.0.0",
-      "manual_only": false,
-      "summary": "Use when tracking subscription, domain, SSL, license, or certification renewals (including SAM.gov), asking what's renewing soon, or triaging account alerts like security notices, failed payments,..."
     },
     {
       "name": "copilot-studio",
@@ -3805,138 +3937,6 @@
       "version": "0.9",
       "manual_only": false,
       "summary": "Operate, debug, and re-run Aaron's lab YouTube pipeline, transcripts, entity extraction, embeddings, comments, evidence, dbt marts, schema governance, Temple Protocol export."
-    },
-    {
-      "name": "ai-agentic-specialist",
-      "dir": "ai-agentic-specialist",
-      "path": "skills/strategy/ai-agentic-specialist",
-      "domain": "strategy",
-      "declared_domain": "strategy",
-      "portable": true,
-      "status": "optional",
-      "platforms": [],
-      "origin": "library",
-      "license": "none",
-      "version": "1.0",
-      "manual_only": false,
-      "summary": "Bleeding-edge AI and agentic systems specialist who tracks, anticipates, and stays ahead of all developments in AI, LLMs, agentic frameworks, and developer tools."
-    },
-    {
-      "name": "business-genius",
-      "dir": "business-genius",
-      "path": "skills/strategy/business-genius",
-      "domain": "strategy",
-      "declared_domain": "strategy",
-      "portable": true,
-      "status": "review",
-      "platforms": [],
-      "origin": "library",
-      "license": "none",
-      "version": "2.0",
-      "manual_only": false,
-      "summary": "Master orchestrator for the complete business-building skill suite.",
-      "review_reason": "Strategic diagnosis overlaps business-plan-architect. Check which workflow owns the decision."
-    },
-    {
-      "name": "case-study-draft",
-      "dir": "case-study-draft",
-      "path": "skills/strategy/case-study-draft",
-      "domain": "strategy",
-      "declared_domain": "strategy",
-      "portable": true,
-      "status": "optional",
-      "platforms": [],
-      "origin": "vendored",
-      "license": "MIT",
-      "version": "1.0.0",
-      "manual_only": false,
-      "summary": "Use when drafting a one-page case study or proof asset from a real, approved client engagement for e7-client-growth.",
-      "upstream": "https://github.com/coreyhaines31/marketingskills",
-      "upstream_commit": "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
-    },
-    {
-      "name": "consulting-tiered-proposal-sow",
-      "dir": "consulting-tiered-proposal-sow",
-      "path": "skills/strategy/consulting-tiered-proposal-sow",
-      "domain": "strategy",
-      "declared_domain": "grok-bot-team",
-      "portable": true,
-      "status": "core",
-      "platforms": [
-        "dot",
-        "grok-bot"
-      ],
-      "origin": "box-mirror",
-      "license": "none",
-      "version": "1.1.0",
-      "manual_only": false,
-      "summary": "Use when drafting a tiered consulting proposal or Statement of Work for automation work (Power Automate, Power BI, agents, dashboards), e.g. Recon/Architect/Commander tiers."
-    },
-    {
-      "name": "decision-toolkit",
-      "dir": "decision-toolkit",
-      "path": "skills/strategy/decision-toolkit",
-      "domain": "strategy",
-      "declared_domain": "",
-      "portable": true,
-      "status": "core",
-      "platforms": [
-        "dot"
-      ],
-      "origin": "vendored",
-      "license": "none",
-      "version": "",
-      "manual_only": false,
-      "summary": "Generate structured decision-making tools, step-by-step guides, bias checkers, scenario explorers, and interactive dashboards."
-    },
-    {
-      "name": "discovery-call-prep",
-      "dir": "discovery-call-prep",
-      "path": "skills/strategy/discovery-call-prep",
-      "domain": "strategy",
-      "declared_domain": "grok-bot-team",
-      "portable": true,
-      "status": "core",
-      "platforms": [
-        "dot"
-      ],
-      "origin": "box-mirror",
-      "license": "none",
-      "version": "1.0.0",
-      "manual_only": false,
-      "summary": "Use when preparing for, running, or following up on a consulting discovery call: research a prospect, build a call brief, qualify an opportunity, summarize a call or transcript, or draft a follow-up."
-    },
-    {
-      "name": "lead-research-brief",
-      "dir": "lead-research-brief",
-      "path": "skills/strategy/lead-research-brief",
-      "domain": "strategy",
-      "declared_domain": "grok-bot-team",
-      "portable": true,
-      "status": "core",
-      "platforms": [
-        "dot"
-      ],
-      "origin": "box-mirror",
-      "license": "none",
-      "version": "1.0.0",
-      "manual_only": false,
-      "summary": "Use when prospecting for consulting clients (automation, Power Platform, AI agent buildouts): build and score a prospect list from public signals and draft first-touch emails, follow-ups, and warm-..."
-    },
-    {
-      "name": "market-intelligence",
-      "dir": "market-intelligence",
-      "path": "skills/strategy/market-intelligence",
-      "domain": "strategy",
-      "declared_domain": "strategy",
-      "portable": true,
-      "status": "optional",
-      "platforms": [],
-      "origin": "library",
-      "license": "none",
-      "version": "1.0",
-      "manual_only": false,
-      "summary": "Research and analyze business opportunities, market niches, and competitive landscapes to identify the highest-profit ventures."
     },
     {
       "name": "audio-transcriber",
