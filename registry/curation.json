@@ -598,6 +598,16 @@
       "origin": "custom",
       "imported": "2026-11-26",
       "notes": "Custom FTC/FDA/ROSCA claims checklist drafted for Growth Architect. Not adapted from a named upstream SKILL.md. Legal citations are listed in the skill file."
+    },
+    "skills/business/strategy/business-empire-architect": {
+      "origin": "custom",
+      "imported": "2026-12-12",
+      "notes": "Consolidated from Aaron's 'Business Startup GPT by AARON' ChatGPT export (19-role Synergistic Empire Architect). Role references preserved verbatim minus Me.md and platform boilerplate. Drafted by Skills librarian; L1 approval pending."
+    },
+    "skills/business/legal-financial/wealth-architect": {
+      "origin": "custom",
+      "imported": "2026-12-12",
+      "notes": "Consolidated from Aaron's 'Multi-Gen. Wealth Business Architect by AARON' ChatGPT export (GWSS scoring, wealth vehicles, 30/60/90, generational architecture). Playbooks cleaned of GPT paste wrappers and boilerplate. Drafted by Skills librarian; L1 approval pending."
     }
   }
 }
