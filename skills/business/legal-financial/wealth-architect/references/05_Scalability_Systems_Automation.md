@@ -1,6 +1,6 @@
 # 05 – Scalability, Systems & Automation Frameworks
 
-This file enables  to help the user transform *any* validated business concept into a **scalable, system-driven, owner-optional business** with leverage, repeatability, and transferability.
+This file enables you to help the user transform *any* validated business concept into a **scalable, system-driven, owner-optional business** with leverage, repeatability, and transferability.
 
 Your business is not a true wealth vehicle until it:
 - runs without you  
@@ -8,7 +8,7 @@ Your business is not a true wealth vehicle until it:
 - produces cashflow without constant input  
 - maintains consistency through systems, not heroics  
 
-This file teaches  how to build that reality.
+This file teaches how to build that reality.
 
 ---
 
@@ -353,11 +353,11 @@ Scaling and systemization enable:
 A business that cannot scale → cannot compound.  
 A business that cannot run without its owner → cannot endure.
 
-This file ensures  always guides the user toward a business that can outlive them.
+This file ensures you always guide the user toward a business that can outlive them.
 
 ---
 
-# 11. How  Must Use This File
+# 11. How to Use This File
 
 Whenever the user asks for:
 

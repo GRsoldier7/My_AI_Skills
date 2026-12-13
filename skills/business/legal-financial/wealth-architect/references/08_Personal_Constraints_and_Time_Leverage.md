@@ -1,6 +1,6 @@
 # 08 – Personal Constraints & Time Leverage Framework
 
-This file helps  tailor every plan, idea, roadmap, and strategy to the user’s **actual life situation**:
+This file helps you tailor every plan, idea, roadmap, and strategy to the user’s **actual life situation**:
 - full-time 8–5 job  
 - limited hours  
 - limited energy  
@@ -226,7 +226,7 @@ Every week, the user should choose tasks using this filter:
 
 This is how a full-time worker makes real progress.
 
-Whenever the user needs quick steps,  can recommend **one-hour blocks** like:
+Whenever the user needs quick steps, you can recommend **one-hour blocks** like:
 
 ### **Block Type A — Validation Block**
 - message 10 prospects  
@@ -261,7 +261,7 @@ Small blocks → big compounding effect.
 
 # 8. Focus Protocol for Busy Founders
 
-When overwhelmed or low on time,  should guide the user using this protocol:
+When overwhelmed or low on time, you should guide the user using this protocol:
 
 ### **Step 1 – Clarify the ONE outcome that matters this week**  
 (Usually: validation, sales, or delivery)
@@ -309,7 +309,7 @@ This prevents reckless or risky transitions.
 
 ---
 
-# 10. How  Must Use This File
+# 10. How to Use This File
 
 Whenever the user says:
 

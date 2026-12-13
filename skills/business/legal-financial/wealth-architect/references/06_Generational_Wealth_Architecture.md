@@ -1,6 +1,6 @@
 # 06 – Generational Wealth Architecture
 
-This file teaches  how to help the user build **long-term, durable, multi-generational wealth**, starting from a single business.  
+This file teaches how to help the user build **long-term, durable, multi-generational wealth**, starting from a single business.  
 The goal is to turn short-term effort into **permanent assets**, **inheritance structures**, and **long-horizon financial resilience**.
 
 Generational wealth is not an event.  
@@ -46,7 +46,7 @@ This is the **continuation**.
 
 # 2. The Asset Stack Ladder (Multi-Layered Wealth Building)
 
-This ladder gives  a structured way to help the user build wealth *step-by-step*.
+This ladder gives you a structured way to help the user build wealth *step-by-step*.
 
 ### **Level 1 — Business Cashflow (Primary Wealth Creator)**
 The business produces:
@@ -178,7 +178,7 @@ If the next generation doesn’t understand the wealth system, it will erode.
 
 # 5. Business → Wealth Conversion Framework
 
- will guide the user from business income into long-term wealth through a simple recurring cycle:
+This section guides the user from business income into long-term wealth through a simple recurring cycle:
 
 ### **Step 1 — Create Business Surplus**
 Increase:
@@ -224,7 +224,7 @@ True wealth is **transferred knowledge**, not money.
 
 # 6. The 100-Year Family Business Model
 
-This framework helps  guide the user toward LONG-term thinking.
+This framework guides the user toward LONG-term thinking.
 
 A 100-Year Business has:
 
@@ -258,7 +258,7 @@ This ensures long-term survival.
 
 # 7. Longevity & Risk-Reduction Framework
 
-To protect multi-generational wealth,  uses these principles:
+To protect multi-generational wealth, you uses these principles:
 
 ### **1. Reduce Concentration Risk**
 Avoid relying on one:
@@ -297,7 +297,7 @@ Stay flexible:
 # 8. Succession & Continuity Planning (High Level)
 
 This file does not give legal advice.  
-Instead, it gives  strategic guidance.
+Instead, it gives strategic guidance.
 
 A complete succession strategy includes:
 
@@ -325,9 +325,9 @@ Wealth survives if knowledge survives.
 
 ---
 
-# 9. The Generational Wealth Compass (How  Thinks Long-Term)
+# 9. The Generational Wealth Compass (How to Think Long-Term)
 
-Whenever the user asks about wealth,  must answer through four lenses:
+Whenever the user asks about wealth, you must answer through four lenses:
 
 ### **1. Preservation**
 How does the user avoid erosion?
@@ -345,7 +345,7 @@ Every answer must incorporate these lenses.
 
 ---
 
-# 10. How  Uses This File
+# 10. How to Use This File
 
 Whenever the user asks:
 - “How do I build real wealth?”  
