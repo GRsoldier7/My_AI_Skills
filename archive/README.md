@@ -50,3 +50,15 @@ On 2026-12-04 Aaron approved ("Follow your recommendations") the usage-audit con
 The vendored path for mcp-builder was removed from scripts/lint-config.json, because that list requires a SKILL.md under a live library path. The dependabot pip directory now points at the moved evaluation scripts.
 
 To restore one, move its folder back under its original live path, put it back on any review or vendored list, and regenerate the registry.
+
+## Consolidation of Dec 13, 2026
+
+| Merged-away skill | Moved from | Merged into | Notes |
+|---|---|---|---|
+| n8n-error-handling-official | skills/engineering/n8n-error-handling-official/ | n8n-operations | HARDEN mode: `references/error-handling.md`. |
+| n8n-public-api | skills/engineering/n8n-public-api/ | n8n-operations | INSPECT mode: `references/public-api.md`, plus `scripts/n8n_health.py`, its tests and fixtures, LICENSE and NOTICE. |
+| n8n-workflow-lifecycle-official | skills/engineering/n8n-workflow-lifecycle-official/ | n8n-operations | LIFECYCLE mode: `references/workflow-lifecycle.md`. |
+| artifact-qa-checklist | skills/engineering/artifact-qa-checklist/ | html-artifact-craft | Step 11 and the guardrails; the checker, its tests and the sample moved to `scripts/` and `examples/`. |
+| bot-usage-cost-optimizer | skills/core/bot-usage-cost-optimizer/ | model-routing | `references/usage-audit.md` and the "Routine and fleet cost review" section. |
+
+The coverage diff for each merge is in `docs/consolidation-2026-12-13.md`.

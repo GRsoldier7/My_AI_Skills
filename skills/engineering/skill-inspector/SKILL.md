@@ -10,7 +10,7 @@ metadata:
   version: "1.0.0"
   domain-category: engineering
   last-reviewed: "2026-11-30"
-  adjacent-skills: skill-scout, artifact-qa-checklist, skill-and-prompt-evals
+  adjacent-skills: skill-scout, html-artifact-craft, skill-and-prompt-evals
   review-trigger: "A SkillSpector CLI flag, scoring, or install method change."
   origin: NVIDIA/SkillSpector
   origin-path: skills/skill-inspector
@@ -53,7 +53,7 @@ metadata:
 
 ## Composability
 - **skill-scout**: Runs after this skill to vet license, maintenance, and adapt the skill; this skill only scans.
-- **artifact-qa-checklist**: Validates packaging, metadata, and installability; runs independently.
+- **html-artifact-craft**: Builds and validates single-file HTML artifacts (packaging, metadata, installability); runs independently.
 - **skill-and-prompt-evals**: Performs behavioral testing on installed skills; this skill provides static evidence only.
 
 _Adapted from: NVIDIA/SkillSpector (Apache-2.0) at aadffa3c4284877924df1b63e559ec3e8318281c_

@@ -5,13 +5,13 @@ description: >-
   stalls or a result fails review: pick the least-expensive model that
   reliably completes this kind of task, and escalate one tier only on a named
   trigger. Covers the default tier order, escalate-when triggers, de-escalate
-  rules, and the record to leave behind. Complements the automatic fallback
+  rules, and the record to leave behind. Also use when reviewing bot or routine costs, when credits run low, bot sprawl is suspected, or new automation needs cost controls: produces a ranked cost plan. Complements the automatic fallback
   already configured on every agent; it does not replace it.
 metadata:
   author: aaron-deyoung
-  version: "1.0"
+  version: "1.1"
   domain-category: core
-  adjacent-skills: api-first-heavy-work, bot-usage-cost-optimizer, skill-and-prompt-evals, failure-recovery
+  adjacent-skills: api-first-heavy-work, skill-and-prompt-evals, failure-recovery
   last-reviewed: "2026-12-13"
 ---
 
@@ -56,10 +56,15 @@ These are the team's current defaults. Confirm a model is still offered (`openbo
 
 Substantive drafting, research, analysis, and code drafts follow the team's API-first rule (`api-first-heavy-work`): they run through the shared API script on the owner's keys, free models first, then the cheapest paid tier that passes review. This skill chooses the tier for that call. In-chat model choice and API model choice follow the same order: cheapest that passes.
 
+## Routine and fleet cost review
+
+Per-task routing covers one call. When the question is the whole monthly bill, run the usage audit in `references/usage-audit.md`: inventory every bot and routine, find the few that drive most of the spend, classify each fix, rank by return, and add cost controls to new automation. Deliver a plan; change nothing without approval.
+
 ## Output
 
 ```
 Routing: <task label> | Tier <n> (<model>) | Escalations: <trigger -> tier, or none>
+Cost review: Current spend <amount or VERIFY> | Top drivers <list> | Start here <one recommendation>
 ```
 
 ## Limits
@@ -70,4 +75,4 @@ Routing: <task label> | Tier <n> (<model>) | Escalations: <trigger -> tier, or n
 
 ## Credits
 
-_Drafted new for the team (Dec 13, 2026) from the E7 Agent Capability Hub assessment. No upstream wording copied._
+_Drafted new for the team (Dec 13, 2026) from the E7 Agent Capability Hub assessment. The usage-audit reference was folded in from the team's bot-usage-cost-optimizer skill (v1.1, Dec 2026; original kept in the repo archive). No upstream wording copied._
