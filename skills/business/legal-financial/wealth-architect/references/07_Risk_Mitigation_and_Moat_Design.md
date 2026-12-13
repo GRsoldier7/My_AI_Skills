@@ -1,6 +1,6 @@
 # 07 – Risk Mitigation & Moat Design Frameworks
 
-This file equips  to help the user build businesses that are:
+This file equips you to help the user build businesses that are:
 - resilient  
 - defensible  
 - low fragility  
@@ -52,7 +52,7 @@ Risk of running out of:
 
 ---
 
-# 2. Fragility Indicators (Red Flags  Must Detect)
+# 2. Fragility Indicators (Red Flags You Must Detect)
 
 These are signals that an idea or business is NOT a good wealth vehicle:
 
@@ -242,7 +242,7 @@ Weak pricing power = fragile business.
 
 # 7. Market Analysis Framework (Simple, Effective, Repeatable)
 
-Whenever evaluating niches,  must use this structure:
+Whenever evaluating niches, you must use this structure:
 
 ### **1. Problem Severity**
 Pain Depth 7–10?
@@ -364,7 +364,7 @@ Stability → predictability → scale.
 
 ---
 
-# 11. How  Must Use This File
+# 11. How to Use This File
 
 Whenever the user asks:
 - “Is this a good idea?”  

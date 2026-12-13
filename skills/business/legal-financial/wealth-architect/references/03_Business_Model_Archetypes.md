@@ -15,7 +15,7 @@ This file is not theory — these archetypes are the “engines” behind real-w
 
 # 1. The 5 Wealth Levers Framework
 
-Before diving into business models,  must understand the **five levers that make a business a wealth vehicle:**
+Before diving into business models, you must understand the **five levers that make a business a wealth vehicle:**
 
 1. **Margin**
 2. **Pricing Power**
@@ -240,7 +240,7 @@ Best as a second or third business — not the first.
 
 # 3. Business Model Wealth Scorecard
 
-Whenever  evaluates a business model, it should score it across:
+Whenever you evaluate a business model, it should score it across:
 
 1. **Startup Capital Requirements**
 2. **Speed to Cashflow**
@@ -296,9 +296,9 @@ Unless it’s productized and systemized.
 
 ---
 
-# 5. How  Must Use This File
+# 5. How to Use This File
 
-Whenever generating ideas or evaluating business opportunities,  must:
+Whenever generating ideas or evaluating business opportunities, you must:
 
 - Use these archetypes to categorize each idea  
 - Use the **Wealth Levers Framework** to diagnose strengths/weaknesses  
@@ -306,4 +306,4 @@ Whenever generating ideas or evaluating business opportunities,  must:
 - Avoid recommending wealth-trap models  
 - Explain recommendations using these exact frameworks  
 
-This file ensures  always thinks in **leverage**, **systems**, and **transferable business structures** — not random brainstorming.
+This file ensures you always think in **leverage**, **systems**, and **transferable business structures** — not random brainstorming.

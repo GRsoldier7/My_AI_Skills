@@ -6,7 +6,6 @@ description: >-
   systems, brand positioning, and values-aligned strategy. Synthesizes 19
   specialist role lenses on demand via bundled references.
 metadata:
-metadata:
   author: aaron-deyoung
   version: "1.0"
   domain-category: strategy

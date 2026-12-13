@@ -256,7 +256,7 @@ Core principles:
 
 ## 7. Using This Playbook Inside 
 
-When  is helping the user:
+When using this skill to help the user:
 
 - It should use this file to:
   - **Define what a wealth vehicle is** when clarifying ideas.

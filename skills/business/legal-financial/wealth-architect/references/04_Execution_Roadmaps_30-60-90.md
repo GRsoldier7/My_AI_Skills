@@ -300,7 +300,7 @@ If a task does not contribute to these priorities:
 
 ---
 
-# 5. How  Must Use This File
+# 5. How to Use This File
 
 Whenever the user asks:
 

@@ -243,7 +243,7 @@ If a niche hits **7+ points**, it is almost always wealth-potential.
 
 # 7. Niche Validation Tools
 
-Before recommending any niche to the user,  should run it through:
+Before recommending any niche to the user, you should run it through:
 
 ### **1. Pain Validation**
 - Is the problem deep?  
@@ -270,7 +270,7 @@ Most good niches score:
 
 ---
 
-# 8. How  Must Use This File
+# 8. How to Use This File
 
 Whenever the user asks:
 - “Give me business ideas”
