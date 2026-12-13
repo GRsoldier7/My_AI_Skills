@@ -6,7 +6,7 @@ description: >-
 metadata:
   version: "1.0.0"
   domain-category: strategy
-  last-reviewed: "2026-11-29"
+  last-reviewed: "2026-12-13"
   origin: custom
   origin-path: none
   origin-sha: none
@@ -28,6 +28,7 @@ metadata:
 1. Record idea_id (lowercase slug) and idea_title.
 2. Classify idea_type as add-on, new-business, or other-entry.
 3. Identify owner_assets_used (which of the owner's SDVOSB/VOSB, AI/automation, SEO, or related assets apply).
+3a. Run the niche screens below (folded in Dec 2026 from the wealth-architect import): score pain_depth, the 5 mining layers, and nobody_looking; record them in the dossier.
 4. Search free public sources only: SEC filings, government contracting databases, public job posts, forum discussions, official reviews.
 5. For each source, record: url, fetched_at_ct (America/Chicago), source_quality (A | B | C | D per rubric below), confidence (H | M | L), and the specific claim or signal.
 6. Add each source to sources[] array.
@@ -37,6 +38,12 @@ metadata:
 10. Write one-page dossier using the template below. Use the exact identifiers mom_test, sources, source_quality, confidence, fetched_at_ct, and unverified (not synonyms).
 11. Do not compute unit_economics, scores, or verdict; do not apply the rubric formula. Note preliminary evidence_strength observation only if sources support it (e.g., "strong A/B citation cluster" or "mostly anecdotal").
 12. Hand off to venture-architect for business-case-unit-economics.
+
+## Niche screens
+
+- **5-Layer Niche Mining:** (1) Market Entity — name the WHO (a group, not a problem); (2) Pain Depth — rate 1-10, only pursue 7+ (revenue blocker, compliance pain, high financial/operational impact, mission-critical); (3) Purchasing Power — money, urgent pain, clear decision-makers; (4) Market Inefficiencies — complaints, outdated solutions, manual processes, fragmentation; (5) Leverage Pattern Fit — productizable, repeatable, team/automation-scalable, stable 5-20 years, owner-independent possible. A niche passes only if it clears all five layers.
+- **Boring Business Advantage:** unglamorous, low-tech, reliability-over-hype niches with recurring demand usually have money; do not discount them for trendiness.
+- **"Nobody Is Looking Here" checklist:** low marketing sophistication, bad competitor websites, poor customer experience, fragmented providers, high search volume with terrible service, high-friction processes, untapped automation, no brand differentiation, old-school operators, complaint-filled forums, underserved regions, offerings too broad, outdated processes, every competitor looks the same. 7+ hits = wealth-potential.
 
 ## Output
 
@@ -81,6 +88,12 @@ metadata:
 - [claim without source]
 - [claim needing triangulation]
 
+## niche_screen
+
+- **pain_depth:** [1-10; only 7+ proceeds]
+- **mining_layers_passed:** [1-5, with the failed layer named]
+- **nobody_looking_hits:** [0-20; 7+ = wealth-potential]
+
 ## Preliminary Evidence Assessment
 
 [One sentence only: e.g., "Strong A/B citation cluster supports market demand" or "Mostly anecdotal; needs primary validation."]
@@ -92,4 +105,4 @@ metadata:
 
 ## Credits
 
-_Drafted new. Ideas credited: Rob Fitzpatrick, The Mom Test (past spend and workarounds count; wishes do not); emotixco/claude-skills-founder user-interviews (MIT, ea6864c05c2f4a3666b9d6c14c550b20f35a04c9); Jakeschincariol/seed-skill seed-scout (MIT, fde88957238bd3bc28e80e1fe0b252a64507b108). No wording copied._
+_Drafted new. Ideas credited: Rob Fitzpatrick, The Mom Test (past spend and workarounds count; wishes do not); emotixco/claude-skills-founder user-interviews (MIT, ea6864c05c2f4a3666b9d6c14c550b20f35a04c9); Jakeschincariol/seed-skill seed-scout (MIT, fde88957238bd3bc28e80e1fe0b252a64507b108). Niche screens folded in Dec 2026 from Aaron's Multi-Gen. Wealth GPT import (5-layer mining, boring-business, nobody-looking checklist). No wording copied._

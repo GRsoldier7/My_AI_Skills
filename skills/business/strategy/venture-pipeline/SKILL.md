@@ -7,7 +7,7 @@ description: >-
 metadata:
   version: "1.0.0"
   domain-category: strategy
-  last-reviewed: "2026-11-29"
+  last-reviewed: "2026-12-13"
   origin: custom
   origin-path: none
   origin-sha: none
@@ -40,7 +40,8 @@ metadata:
 
 5. **Aaron Approval Gate:** Aaron reviews decision brief. Decision: approve validation test with $X budget, reject and kill, or request revisions. Chief-of-staff logs Aaron's decision in the case JSON (new field approval_decision_at_ct and approval_decision).
 
-6. **Validation Test Execution:** If approved, owner_bot (via chief-of-staff scheduling) runs the 90-day test defined in validation_90d. Owner logs test start, daily progress, and test end with results JSON (actual_cost_usd, test_days, success_threshold_met: Y/N, results_summary, kill_recommend: Y/N). Output: results stored in /home/box/agent-os/runs/venture-pipeline/test-results/[idea_id].json.
+6. **Validation Test Execution:** If approved, chief-of-staff attaches a 30/60/90 launch roadmap (folded in Dec 2026 from the wealth-architect import): days 1-30 validate and pre-sell with the leanest test that fits nights/weekends hours; days 31-60 systemize what worked (SOPs, one automated pipeline, one delegated-or-productized delivery); days 61-90 scale the validated channel and capture transferability gaps (undocumented process, single-customer dependence, founder-only delivery). owner_bot (via chief-of-staff scheduling) runs the 90-day test defined in validation_90d.
+   - **Transferability go/no-go (long-horizon only):** before ranking a case high on long_horizon_total, check documented SOPs, delegatable delivery, clean financials, revenue stability (no single dominant customer), entity-level brand. Two or more fails = flag `transferability_gap` in the case JSON and cap the long-horizon rank at 5. Owner logs test start, daily progress, and test end with results JSON (actual_cost_usd, test_days, success_threshold_met: Y/N, results_summary, kill_recommend: Y/N). Output: results stored in /home/box/agent-os/runs/venture-pipeline/test-results/[idea_id].json.
 
 7. **Results Update & Score Revision:** Chief-of-staff reads test results. If test succeeded and kill_recommend is N: architect and red-team jointly revise scores (time_to_first_revenue, margin, evidence_strength, moat, validation_cost, asset_fit if delivery changed) based on actual data. Update near_term_total and long_horizon_total; re-rank near-term and long-horizon lists. If test failed or kill_recommend is Y: proceed to kill-log step 8.
 
@@ -141,4 +142,4 @@ long_horizon_total = 3*moat + 2*margin + 2*asset_fit + 1*evidence_strength + 1*t
 
 ## Credits
 
-_Drafted new. Ideas credited: MaxKmet/idea-validation-agents decision-memo (MIT, 3a4c800a3022e73e9997533b603c79b60ee7597a); coreyhaines31/makerskills maker-council (MIT, 402942cc80d7cf8d51b500e431f9177e4b7160bc). No wording copied._
+_Drafted new. Ideas credited: MaxKmet/idea-validation-agents decision-memo (MIT, 3a4c800a3022e73e9997533b603c79b60ee7597a); coreyhaines31/makerskills maker-council (MIT, 402942cc80d7cf8d51b500e431f9177e4b7160bc). 30/60/90 roadmap and transferability checklist folded in Dec 2026 from Aaron's Multi-Gen. Wealth GPT import. No wording copied._

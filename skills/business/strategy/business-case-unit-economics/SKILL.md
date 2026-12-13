@@ -7,7 +7,7 @@ description: >-
 metadata:
   version: "1.0.0"
   domain-category: strategy
-  last-reviewed: "2026-11-29"
+  last-reviewed: "2026-12-13"
   origin: custom
   origin-path: none
   origin-sha: none
@@ -50,7 +50,8 @@ metadata:
 14. Define 90-day validation test: what will be tested, cost estimate, success threshold, kill threshold, and owner_bot.
 15. Write case output using template below.
 16. Create near_term_total and long_horizon_total ranked lists (rank by score descending).
-17. Hand off to thesis-red-team for independent attack.
+17. Score the GWSS (Generational Wealth Scoring System, folded in Dec 2026 from the wealth-architect import): rate 1-10 on scalability, margin_cashflow_quality, owner_independence, durability, moat_strength, capital_efficiency, transferability_exit, resilience. Weight owner_independence and transferability_exit heaviest (a 4 or less on either caps gwss_weighted at 5). Record gwss in the case JSON.
+18. Hand off to thesis-red-team for independent attack.
 
 ## Output
 
@@ -136,6 +137,18 @@ long_horizon_total = 3*moat + 2*margin + 2*asset_fit + 1*evidence_strength + 1*t
     "validation_cost": 0-5,
     "moat": 0-5
   },
+  "gwss": {
+    "scalability": 0-10,
+    "margin_cashflow_quality": 0-10,
+    "owner_independence": 0-10,
+    "durability": 0-10,
+    "moat_strength": 0-10,
+    "capital_efficiency": 0-10,
+    "transferability_exit": 0-10,
+    "resilience": 0-10,
+    "gwss_total": 0-80,
+    "gwss_weighted": 0-10
+  },
   "near_term_total": 0-60,
   "long_horizon_total": 0-60,
   "validation_90d": {
@@ -155,4 +168,4 @@ long_horizon_total = 3*moat + 2*margin + 2*asset_fit + 1*evidence_strength + 1*t
 
 ## Credits
 
-_Drafted new. Ideas credited: Jakeschincariol/seed-skill seed-model (MIT, fde88957238bd3bc28e80e1fe0b252a64507b108); EveryInc/charlie-cfo-skill (MIT, 429f61bc0eb728cbc88db22cb1b1b1be6f21cafb). Adjacent, not a replacement: financial-model-architect. No wording copied._
+_Drafted new. Ideas credited: Jakeschincariol/seed-skill seed-model (MIT, fde88957238bd3bc28e80e1fe0b252a64507b108); EveryInc/charlie-cfo-skill (MIT, 429f61bc0eb728cbc88db22cb1b1b1be6f21cafb). Adjacent, not a replacement: financial-model-architect. GWSS pass folded in Dec 2026 from Aaron's Multi-Gen. Wealth GPT import. No wording copied._

@@ -6,7 +6,7 @@ description: >-
 metadata:
   version: "1.0.0"
   domain-category: strategy
-  last-reviewed: "2026-11-29"
+  last-reviewed: "2026-12-13"
   origin: custom
   origin-path: none
   origin-sha: none
@@ -20,7 +20,7 @@ metadata:
 - Operate independently; do not coordinate with the architect who built the case.
 - Never rewrite the case, invent new unit_economics, or raise scores.
 - Never send, post, or contact anyone without Aaron's per-action yes.
-- Required counter_evidence must cover all five attack vectors: competitor launches, platform absorption, budget-line reality, regulatory/compliance, cost-to-validate.
+- Required counter_evidence must cover all seven attack vectors: competitor launches, platform absorption, budget-line reality, regulatory/compliance, cost-to-validate, moat attack, resilience.
 - Verdict is BLOCK, FIX, or PASS only.
 - FIX must list exact fields to change; increment re_review_count by 1.
 - After 2 FIX loops (re_review_count = 2), BLOCK unless Aaron overrides.
@@ -37,6 +37,8 @@ metadata:
    - **Budget-Line Reality:** Can a real budget holder (CFO, CIO, Ops) pay from an existing line item or new budget? Is the price justified by the problem's urgency? Do the owner's subscriptions already exceed $425/month (consulting winding down)?
    - **Regulatory/Compliance:** Are there compliance, liability, or regulatory risks that the case did not surface? Does the solution require licenses or certifications not mentioned?
    - **Cost-to-Validate:** Is the 90-day test realistic? Are there hidden costs (integrations, data prep, labor) that spike the cost or timeline? Is the success threshold achievable or a moving target?
+   - **Moat Attack (folded in Dec 2026 from the wealth-architect import):** Does the wedge rely on a single moat? Single moats (brand OR process OR data alone) erode; look for fragility indicators: easily copied workflow, no switching costs, no proprietary data accumulation, no community or relationship lock-in. Attack each claimed moat the way a funded competitor would: copy, buy, or route around it.
+   - **Resilience:** How does the wedge survive a technology shift (new model capability erasing the workflow), a regulatory change, and a price war from a larger player? If any one shock erases the core value, say so.
 4. For each attack vector, write one paragraph of counter-evidence (or state "No material counter-evidence found").
 5. Identify residual_risks: list 3-5 remaining unknowns or concerns that survived scrutiny.
 6. Assign verdict:
@@ -62,7 +64,9 @@ metadata:
     "platform_absorption": "string (paragraph or 'No material counter-evidence')",
     "budget_line_reality": "string (paragraph or 'No material counter-evidence')",
     "regulatory_compliance": "string (paragraph or 'No material counter-evidence')",
-    "cost_to_validate": "string (paragraph or 'No material counter-evidence')"
+    "cost_to_validate": "string (paragraph or 'No material counter-evidence')",
+    "moat_attack": "string (paragraph or 'No material counter-evidence')",
+    "resilience": "string (paragraph or 'No material counter-evidence')"
   },
   "residual_risks": [
     "string (1st remaining unknown or concern)",
@@ -87,4 +91,4 @@ metadata:
 
 ## Credits
 
-_Drafted new. Ideas credited: MaxKmet/idea-validation-agents weakness-detection (MIT, 3a4c800a3022e73e9997533b603c79b60ee7597a). No wording copied._
+_Drafted new. Ideas credited: MaxKmet/idea-validation-agents weakness-detection (MIT, 3a4c800a3022e73e9997533b603c79b60ee7597a). Moat-attack and resilience vectors folded in Dec 2026 from Aaron's Multi-Gen. Wealth GPT import. No wording copied._
