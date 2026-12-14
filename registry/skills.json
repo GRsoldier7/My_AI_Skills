@@ -890,7 +890,7 @@
       "platforms": [],
       "origin": "vendored",
       "license": "MIT",
-      "version": "2.6.2",
+      "version": "2.7.1",
       "manual_only": false,
       "summary": "Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF treatment of agent traffic, llms.txt, Markdo...",
       "upstream": "https://github.com/AgriciDaniel/claude-seo",
