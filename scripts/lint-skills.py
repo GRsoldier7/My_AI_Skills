@@ -428,6 +428,7 @@ SKILL_REF_ALLOWLIST = {
     "claude-opus-5", "claude-opus-5-5",
     "claude-sonnet-4", "claude-sonnet-4-5", "claude-sonnet-4-6",
     "claude-sonnet-5", "claude-sonnet-5-5",
+    "claude-fable-5", "claude-fable-5-1", "claude-fable-5-2",
     "claude-haiku-4", "claude-haiku-5-5",
     # cli sub-commands / file names (kebab-cased in backticks)
     "docker-compose", "node-modules", "package-json", "tsconfig-json",
