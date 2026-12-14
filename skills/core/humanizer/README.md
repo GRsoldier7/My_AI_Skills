@@ -1,5 +1,8 @@
 # Humanizer
 
+Version 5.0.0 from [blader/humanizer](https://github.com/blader/humanizer) (MIT, Siqi Chen), with a correspondence section added on 2026-12-14: the skill also runs before any email, text or message goes out. See `LICENSE` next to this file. The old copy in this folder was version 2.1.1.
+
+
 A Claude Code skill that removes signs of AI-generated writing from text, making it sound more natural and human.
 
 ## Installation

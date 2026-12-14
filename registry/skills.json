@@ -1426,10 +1426,10 @@
       "status": "optional",
       "platforms": [],
       "origin": "vendored",
-      "license": "none",
-      "version": "2.1.1",
+      "license": "MIT",
+      "version": "5.0.0+openbot.1",
       "manual_only": false,
-      "summary": "Remove signs of AI-generated writing from text."
+      "summary": "Rewrite AI-sounding text so it reads like the writer without changing what it says."
     },
     {
       "name": "knowledge-management",
