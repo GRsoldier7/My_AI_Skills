@@ -4,7 +4,7 @@ description: Use when about to claim anything is done, fixed, passing, live, sen
 metadata:
   version: "1.0.0"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-16"
+  last-reviewed: "2026-12-14"
 ---
 
 # Evidence Before Claims
@@ -41,7 +41,20 @@ Label every checked fact in the output:
 - `fresh (this run)`: you ran or opened it this run.
 - `reused (YYYY-MM-DD)`: carried from earlier work; give the original date and do not call it verified.
 
-Model output, yours or another model's, is never evidence of a fact. Route heavy model work through scripts/llm.sh, then confirm every fact it returns against a source before using it.
+Model output, yours or another model's, is never evidence of a fact. Draft heavy model work on the agent's own OpenCode or Claude provider (never GPT/codex, never the retired `scripts/llm.sh`), then confirm every fact it returns against a source before using it.
+
+## Claim labels for research briefs
+
+In a dossier, evidence brief, or red-team review, start every claim with one label. The label says how the claim is known, which is different from whether it was checked this run.
+
+| Label | Use when | Must carry |
+|---|---|---|
+| `Verified` | you opened the primary source this run and it says so | link and access date |
+| `Reported` | a secondary source says so (press, roundup, a vendor page about itself) | link, access date, who is saying it |
+| `Inference` | your conclusion from two or more labelled claims | the labels it rests on |
+| `Unknown` | looked for it and could not find it | where you looked |
+
+Rules: a number with no source is `Unknown`, never rounded into a `Reported`. A vendor's claim about its own product is `Reported`, not `Verified`. A `Reported` claim that decides the recommendation gets upgraded to `Verified` or the brief says plainly that it could not be. `Unknown` items go in the brief's open-questions list, not in a footnote.
 
 ## Citation format
 

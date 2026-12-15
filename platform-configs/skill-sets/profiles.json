@@ -345,7 +345,7 @@
       "references/work-sharepoint.md"
     ],
     "skills/business/seo/seo-content-brief-aeo": [],
-    "skills/business/seo/technical-seo-baseline": [],
+    "skills/business/seo/technical-seo-baseline": ["scripts/site_smoke.py"],
     "skills/business/strategy/consulting-tiered-proposal-sow": [],
     "skills/business/strategy/discovery-call-prep": []
   },

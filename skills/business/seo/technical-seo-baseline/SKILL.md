@@ -4,11 +4,12 @@ description: >-
   Use when making or reviewing any SEO change (page edits, schema, redirects,
   robots, sitemap, an SEO PR) or when asked for a technical SEO check: capture
   a public-signal baseline before and after, triage findings by severity, and
-  feed metric rows to outcome-effect-closeout.
+  feed metric rows to outcome-effect-closeout, or when checking a live site
+  after a deploy with a read-only smoke check.
 metadata:
   version: "1.0.0"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-16"
+  last-reviewed: "2026-12-14"
 ---
 # Technical SEO Baseline
 
@@ -35,6 +36,13 @@ Run on the Vercel preview URL, not production:
 6. Forms and CTAs exercised end to end on the preview: submit, success state, destination, no console errors. If it cannot be exercised, state "not exercised".
 7. `seo_baseline.py` on preview vs production shows no new Critical or High findings.
 For the static consulting site (repo not on the box), deliver changes as drafts with the same checklist for the owner to run.
+
+## After-deploy smoke check (live, read-only)
+Run `python3 scripts/site_smoke.py https://<site> /,/capabilities/ 30` (name only paths that exist in the sitemap) after each merge that deploys. It sends GET requests only. It checks: home and named paths return 200 without redirect, title present, one H1, no noindex, canonical on the same host, no `http://` asset links, robots.txt and sitemap.xml respond, and every sitemap URL (first 30) returns 200.
+- Any FAIL: report it in the same turn as the merge, with the check, URL, and detail. Do not describe the deploy as verified.
+- Forms are listed as NOT_EXERCISED with their action. Submitting a form is a separate step that needs test data and Aaron's yes; a deploy is "verified" only for what ran.
+- Compare with the previous run: a check that moved from PASS to FAIL is a regression, even when the page looks fine.
+- Exit code 1 means at least one FAIL.
 
 ## Guardrails
 - Drafts and PRs only; never merge, deploy, publish, change robots/DNS/redirects live, or submit forms with real data without Aaron's explicit per-action approval.
