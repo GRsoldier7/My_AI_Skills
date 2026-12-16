@@ -41,7 +41,15 @@
     "skills/engineering/domain-modeling",
     "skills/aarons-latest/grill-me",
     "skills/aarons-latest/grill-with-docs",
-    "skills/aarons-latest/teach"
+    "skills/aarons-latest/teach",
+    "skills/business/design/impeccable",
+    "skills/business/design/hallmark",
+    "skills/business/design/unslop",
+    "skills/business/design/good-css",
+    "skills/business/design/design-taste-frontend",
+    "skills/business/design/redesign-existing-projects",
+    "skills/business/design/high-end-visual-design",
+    "skills/business/design/minimalist-ui"
   ],
   "max_age_days": 90,
   "stale_tokens": [
