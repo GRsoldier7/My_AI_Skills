@@ -31,7 +31,7 @@ def page(url):
     f.append({"check": "redirects", "result": "PASS" if final.rstrip("/") == url.rstrip("/") else "WARN",
               "detail": final if final.rstrip("/") != url.rstrip("/") else "none"})
     t = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
-    f.append({"check": "title", "result": "PASS" if t and t.group(1).strip() else "FAIL", "detail": ""})
+    f.append({"check": "title", "result": "PASS" if t and t.group(1).strip() else "FAIL", "detail": re.sub(r"\s+", " ", t.group(1)).strip()[:80] if t else "missing"})
     h1 = len(re.findall(r"<h1[\s>]", html, re.I))
     f.append({"check": "single_h1", "result": "PASS" if h1 == 1 else "WARN", "detail": h1})
     robots = re.search(r'<meta[^>]+name="robots"[^>]*content="([^"]*)"', html, re.I) or \
@@ -44,9 +44,13 @@ def page(url):
     if can:
         same = urllib.parse.urlsplit(can.group(1)).netloc == urllib.parse.urlsplit(url).netloc
         f.append({"check": "canonical_self", "result": "PASS" if same else "FAIL", "detail": can.group(1)})
-    if re.search(r'(?:src|href)="http://', html):
-        f.append({"check": "insecure_assets", "result": "FAIL", "detail": "http:// link found"})
-    for m in re.finditer(r"<form\b([^>]*)>", html, re.I):
+    insecure = re.search(r'(?:src|href)="http://', html)
+    f.append({"check": "insecure_assets", "result": "FAIL" if insecure else "PASS",
+              "detail": "http:// link found" if insecure else "none"})
+    forms = list(re.finditer(r"<form\b([^>]*)>", html, re.I))
+    if not forms:
+        f.append({"check": "form", "result": "INFO", "detail": "no form in the HTML of this page"})
+    for m in forms:
         a = re.search(r'action="([^"]*)"', m.group(1))
         f.append({"check": "form", "result": "NOT_EXERCISED",
                   "detail": (a.group(1) if a else "(no action attribute)")[:80]})

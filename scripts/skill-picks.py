@@ -29,7 +29,8 @@ PACKAGE = re.compile(r"skills/(?:business/)?[a-z0-9]+(?:-[a-z0-9]+)*/[a-z0-9]+(?
 SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 RESOURCE = re.compile(rf"(?:agents/openai\.yaml|references/(?:{SLUG}/)*{SLUG}\.md|"
                       rf"LICENSE(?:-{SLUG})?(?:\.txt)?|assets/operations-brief\.html|scripts/check-solution\.py|"
-                      r"scripts/site_smoke\.py)")
+                      r"CREDITS\.md|scripts/(?:site_smoke|seo_baseline|read_lighthouse)\.py|"
+                      r"tests/(?:fake_site|test_read_lighthouse|test_seo_baseline)\.py)")
 LINK = re.compile(r"\[([^\]\n]+)\]\(([^()\s]+)\)")
 FIELDS = {"purpose", "context", "example", "platforms"}
 
