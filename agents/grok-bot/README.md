@@ -1,6 +1,6 @@
 # Grok Bot fenced skills
 
-This folder holds 12 Grok Bot-only skills. They are not portable and work only on the Grok Bot team's box.
+This folder holds 13 Grok Bot-only skills. They are not portable and work only on the Grok Bot team's box.
 
 ## Skills
 
@@ -15,6 +15,7 @@ This folder holds 12 Grok Bot-only skills. They are not portable and work only o
 | `idea-triage-fit-score` | Gives a batch of ideas a second deep look and scores which, if any, to implement, test, or learn from. |
 | `kaizen-evolution` | Runs a budgeted self-improvement loop over run histories and corrections. |
 | `outcome-effect-closeout` | Records a baseline before and the measured effect after, then closes with a Shipped/Verified/Effect line. |
+| `project-lead` | Keeps every project on one lead, one next task and one date; runs the board, the daily push, the weekly review of projects and open commitments, and the close. Needs agent-os `scripts/project_board.py`. |
 | `skill-and-prompt-evals` | Runs paired evals before applying a skill, prompt, or model change. |
 | `skill-scout` | Finds public skills, license-gates them, then adapts and tests them for the bot library. |
 | `top-level-output-loop` | Defines done, drafts on cheap APIs, runs a cross-model rubric review, verifies facts, and logs the score before delivery. |

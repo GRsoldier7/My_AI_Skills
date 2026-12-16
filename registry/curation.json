@@ -76,8 +76,7 @@
       "skill-creator",
       "session-optimizer",
       "output-quality-no-slop",
-      "agent-run-forensics",
-      "weekly-open-loops-review"
+      "agent-run-forensics"
     ],
     "engineering": [
       "ce-plan",
@@ -174,7 +173,9 @@
     "skills/engineering/data-analytics-engine": "Review the reporting scope and external plugin dependencies before selecting it by default.",
     "skills/business/strategy/business-genius": "Strategic diagnosis overlaps business-plan-architect. Check which workflow owns the decision."
   },
-  "deprecated": {},
+  "deprecated": {
+    "skills/core/weekly-open-loops-review": "Replaced on 2026-12-16 by project-lead (agents/grok-bot/skills/project-lead), section 5. Kept in place for agents without the bot-team project board; review after the 90-day window, 2027-03-16."
+  },
   "agents": {
     "muse": {
       "title": "Muse",
@@ -369,6 +370,7 @@
     "obsidian-second-brain-wiki",
     "outcome-effect-closeout",
     "output-quality-no-slop",
+    "project-lead",
     "renewals-and-alerts-tracker",
     "schema-markup-jsonld",
     "seo-content-brief-aeo",
