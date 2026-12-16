@@ -219,7 +219,8 @@
       "skills": [
         "evidence-before-claims",
         "agent-run-forensics",
-        "history-signal-check"
+        "history-signal-check",
+        "bot-security-check"
       ]
     },
     "hermes-manager": {
@@ -228,14 +229,16 @@
       "skills": [
         "agent-regression-evals",
         "skill-and-prompt-evals",
-        "model-routing"
+        "model-routing",
+        "technical-writing"
       ]
     },
     "hermes-ux": {
       "title": "Hermes UX",
       "purpose": "Grok Bot specialist for the human-facing Hermes console: closeout, preflight, and vault write-after.",
       "skills": [
-        "outcome-effect-closeout"
+        "outcome-effect-closeout",
+        "website-launch-check"
       ]
     },
     "growth-architect": {
@@ -377,7 +380,14 @@
     "skill-and-prompt-evals",
     "skill-scout",
     "technical-seo-baseline",
-    "weekly-open-loops-review"
+    "weekly-open-loops-review",
+    "office-documents",
+    "pdf-documents",
+    "technical-writing",
+    "email-inbox-triage",
+    "bot-security-check",
+    "federal-spending-lookup",
+    "website-launch-check"
   ],
   "third_party": {
     "skills/core/skill-creator": {
@@ -612,6 +622,41 @@
       "origin": "custom",
       "imported": "2026-12-12",
       "notes": "Consolidated from Aaron's 'Multi-Gen. Wealth Business Architect by AARON' ChatGPT export (GWSS scoring, wealth vehicles, 30/60/90, generational architecture). Playbooks cleaned of GPT paste wrappers and boilerplate. Drafted by Skills librarian; L1 approval pending."
+    },
+    "skills/core/office-documents": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from NousResearch/hermes-agent and others. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/core/pdf-documents": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from NousResearch/hermes-agent. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/engineering/technical-writing": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from riekelt/technical-writer and github/awesome-copilot. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/core/email-inbox-triage": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from NousResearch/hermes-agent. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/core/bot-security-check": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from OWASP/secure-agent-playbook. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/govcon/federal-spending-lookup": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from mgifford/federal-contracting-skills. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/seo/website-launch-check": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from rampstackco/claude-skills. Pinned commits, licence and changes are in the skill's CREDITS.md."
     }
   }
 }
