@@ -432,7 +432,7 @@
       "license": "Apache-2.0",
       "license_file": "LICENSE",
       "imported": "2026-11-26",
-      "files": "all files in the skill folder (byte-identical); LICENSE copied from the repo root"
+      "files": "all files in the skill folder (byte-identical, except one pointer line in references/PARAMETER_VERIFICATION.md that names n8n-operations); LICENSE copied from the repo root"
     },
     "skills/business/growth/offer-and-pricing-review": {
       "upstream": "https://github.com/coreyhaines31/marketingskills",
