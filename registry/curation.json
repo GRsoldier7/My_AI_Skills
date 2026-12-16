@@ -391,7 +391,7 @@
     },
     "skills/business/seo/seo-agentic": {
       "upstream": "https://github.com/AgriciDaniel/claude-seo",
-      "commit": "468ed5b0d9e3249394783710e54abb02837e326b",
+      "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
       "upstream_path": "skills/seo-agentic",
       "license": "MIT",
       "license_file": "LICENSE.txt",

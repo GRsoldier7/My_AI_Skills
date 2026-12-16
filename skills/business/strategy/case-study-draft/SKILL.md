@@ -6,12 +6,12 @@ description: >-
   sends, publishes, or contacts a prospect. Stops if there is no approved
   engagement or if Aaron has said there are no past clients.
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   domain-category: strategy
-  last-reviewed: "2026-12-15"
+  last-reviewed: "2026-12-16"
   origin: coreyhaines31/marketingskills
   origin-path: "skills/sales-enablement/SKILL.md; skills/copywriting/SKILL.md"
-  origin-sha: "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
+  origin-sha: "913b9028f33948979784d5fe012f604d42eb9b7c"
   license: MIT
 ---
 
@@ -37,12 +37,19 @@ metadata:
 4. Draft at most one page, about 300 words:
    - Headline: a specific outcome, not a generic "Case Study" title
    - Situation: 2-3 sentences on the problem before the engagement, using the client's language where it is on record
-   - Approach: 3-4 bullets on what was done in the engagement
-   - Results: 3-4 quantified outcomes, each with a source, or omitted
+   - Approach: 2-4 bullets, each one on record. Fewer true bullets beat a filled-in step ("we reviewed how it was done")
+   - Results: 3-4 quantified outcomes, each with a source, or omitted. No number on record? Name the concrete change in the work ("the Friday report now builds itself"), never a percentage you worked out yourself
    - Client voice, only if approved: one short quote with attribution scope, never invented
-5. Footer: "Draft, not sent, not published. Client approval: [status]. All metrics [VERIFY] unless sourced."
-6. Return the draft to Aaron only.
+5. Read the draft once more, only for claims that crept back in. Five usual ways:
+   - a condition dropped: the source says "in the pilot team", the draft says "the company"
+   - a hint turned into a fact: "they renewed" becomes "they were delighted"
+   - a softer form of something you were told not to claim
+   - a title, certificate or partner status nobody gave you
+   - for an anonymous client, a detail that points to them: a town, a site name, an exact headcount. Write "one depot", not the town
+   Fix each, or list it under the draft as a question for Aaron.
+6. Footer: "Draft, not sent, not published. Client approval: [status]. All metrics [VERIFY] unless sourced."
+7. Return the draft to Aaron only.
 
 ## Credit
 
-Adapted from Corey Haines, [marketingskills](https://github.com/coreyhaines31/marketingskills) (`skills/sales-enablement/SKILL.md` and `skills/copywriting/SKILL.md` (no dedicated upstream case-study skill; proof-asset and one-pager ideas only)), commit `2bf95edb4ebd37198ab7fd18b99ba95c2145ec64`, MIT License. Copyright (c) 2025 Corey Haines. This text is a rewrite for Aaron's Grok Bot team, not a copy of the upstream skill. The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. The Software is provided "AS IS", without warranty of any kind.
+Adapted from Corey Haines, [marketingskills](https://github.com/coreyhaines31/marketingskills) (`skills/sales-enablement/SKILL.md` and `skills/copywriting/SKILL.md` (no dedicated upstream case-study skill; proof-asset and one-pager ideas only)), commit `913b9028f33948979784d5fe012f604d42eb9b7c`, MIT License. Copyright (c) 2025 Corey Haines. This text is a rewrite for Aaron's Grok Bot team, not a copy of the upstream skill. The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. The Software is provided "AS IS", without warranty of any kind.
