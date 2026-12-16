@@ -2128,7 +2128,7 @@
       "platforms": [],
       "origin": "box-mirror",
       "license": "none",
-      "version": "0.2.0",
+      "version": "0.1.0",
       "manual_only": false,
       "summary": "Use when fixing a bug, a failing test, or a red CI run in a repository, and when carrying a pull request to merge (failing checks, unanswered review comments, stale branch)."
     },
