@@ -7,9 +7,9 @@ description: >-
   against verified FDA, FTC, and ROSCA sources. Not legal advice; flags items
   for counsel. Never sends or publishes.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: growth
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
   origin: custom
   origin-path: none
   origin-sha: none
@@ -25,7 +25,7 @@ This is a checklist for counsel review, not legal advice, and not a substitute f
 - Drafts only. Never send, post, publish, email, purchase, change a live price, or start payment or ad spend.
 - Never invent facts, prices, metrics, quotes, or citations. Mark unverified items `[VERIFY]`.
 - No secrets, credentials, RFC1918 or tailnet IPs, lab hostnames, lab paths, connection IDs, surnames, or private client names. Refer to a pending prospect as "the named prospect in the bot's CONTEXT."
-- Heavy analysis (for example, a substantiation pass over cited studies) goes through `/home/box/agent-os/scripts/llm.sh` (OpenRouter `:free` first, then Claude or OpenAI on their own keys, never through OpenRouter). Grok only routes and checks.
+- Heavy analysis (for example, a substantiation pass over cited studies) runs on your own OpenCode or Claude provider (see `api-first-heavy-work`). Never a GPT/codex model, never the retired `scripts/llm.sh`.
 
 ## Workflow
 

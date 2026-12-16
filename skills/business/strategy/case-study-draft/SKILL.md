@@ -6,9 +6,9 @@ description: >-
   sends, publishes, or contacts a prospect. Stops if there is no approved
   engagement or if Aaron has said there are no past clients.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: strategy
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
   origin: coreyhaines31/marketingskills
   origin-path: "skills/sales-enablement/SKILL.md; skills/copywriting/SKILL.md"
   origin-sha: "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
@@ -27,7 +27,7 @@ metadata:
 - Every metric needs a source; otherwise tag `[VERIFY]` or omit it.
 - Check CONTEXT and history before drafting so work Aaron already completed is not redone.
 - No secrets, credentials, RFC1918 or tailnet IPs, lab hostnames, lab paths, connection IDs, surnames, or private client names.
-- Heavy prose goes through `/home/box/agent-os/scripts/llm.sh` (OpenRouter `:free` first, then Claude or OpenAI on their own keys, never through OpenRouter). Grok only routes and checks.
+- Heavy prose runs on your own OpenCode or Claude provider (see `api-first-heavy-work`). Never a GPT/codex model, never the retired `scripts/llm.sh`.
 
 ## Workflow
 

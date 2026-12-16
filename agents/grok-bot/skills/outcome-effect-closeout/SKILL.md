@@ -5,11 +5,11 @@ description: >-
   weekly Scoreboard: run the four-question preflight before the first action,
   record a baseline before the change, re-measure the same way after, write an
   `effect` field to the history line, close with the Shipped/Verified/Effect
-  line, and write the vault entry (or log skipped/none) after.
+  line, and write the vault entry (or log vault none) after.
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
 ---
 # Outcome-effect closeout
 
@@ -19,19 +19,24 @@ Shared procedure; each bot supplies its metric from the adapter table. Logging r
 2. **Do the job** under its own skill.
 3. **Re-measure the same way.** Same command, same file, same host. Numbers come from commands or files, never model judgment. Label each reading `freshly measured` or `reused (<date>)`.
 4. **Write `effect` into the history line:** `{"metric","before","after","source","measured_at"}`, or the string `"not measured: <reason>"`. History is append-only; never rewrite past lines.
+   - Append with `bash scripts/log-run.sh <slug> '<json>'` from the agent-os root. Call it through `bash`, because the file may not be executable.
+   - Before the first write in a session, read the script's `REQUIRED`, `STATUSES` and `VAULT` sets, so the line is accepted on the first try; the script rejects anything outside them.
+   - Required keys: `ts` (ISO-8601 with offset), `task`, `status`, `user_feedback` (a string, `"none"` if Aaron gave none), `tokens_est` (a number).
+   - `status` is only `ok`, `corrected` or `failed`. Report partial work as `ok` or `failed` and describe it in `task`; there is no `partial`.
+   - Fix a bad earlier line with a new `status: "corrected"` line carrying `supersedes_line: <n>`, then run `bash scripts/verify.sh`.
 5. **Close the job:** `Shipped: <what> · Verified: <how> · Effect: <measured change, or "not measured: <why>">`.
 6. **Weekly rollup (Chief of Staff).** Read the latest `effect` in each `runs/<slug>/history.jsonl`; emit one row per bot. If none exists, write `Baseline missing: <metric>, owner <bot>` and list it under Decisions.
 
 ## Adapter table (measurable today)
 | Bot | Metrics and sources |
 |---|---|
-| Foundry | verify checks: `python3 /home/box/agent-os/scripts/no_regress.py check` ("N verify checks"); drift findings: nightly report `runs/health/<date>.md`; kaizen reverts: `git -C /home/box/agent-os log --since=7.days --grep=revert --oneline \| wc -l`; cost: that run's ledger lines |
+| Foundry | verify checks: `python3 -B /data/OpenBot/Shared/agent-os/scripts/no_regress.py check` ("N verify checks"); drift findings: nightly report `runs/health/<date>.md`; kaizen reverts: `git -C /data/OpenBot/Shared/agent-os log --since=7.days --grep=revert --oneline \| wc -l`; cost: that run's ledger lines |
 | Chief of Staff | weekly Scoreboard row per bot from latest `effect`; missing list per step 6 |
 | Optimizer | per-bot usage share and tokens from ledger/usage, before vs after each Wednesday tweak; 7-day history counts by status and ok-with-redirect (via checker); no_regress PASS/FAIL pre and post; FAIL means roll back the tweak and log it |
 | Code Cheese | read-only host commands named in the job: `df -h` used/free on the target host, `uptime` load, active alerts via `amtool alert query \| wc -l` or the alert digest count, router spend from its own report, test pass count |
 | GovCon | per weekly summary: notices reviewed, screens run, briefs drafted, responses approved, responses submitted (week over week); `delivered: tool\|plain-text` for the user-facing summary (must be tool); NAICS-in-SAM = `blocked: D1` |
-| E7 | per active deal: stage, amount + source (or UNVERIFIED), next action + date, open questions count; surface the 4 [REDACTED-NAME] questions in a blocker list, do not wait on them |
-| SEO | per site ([REDACTED-NAME].com, templeprotocol.ai): home status `curl -s -o /dev/null -w '%{http_code}'`; sitemap URLs `curl -s <site>/sitemap.xml \| grep -o '<loc>' \| wc -l`; robots.txt reachable + Sitemap line; home title and meta description present; GSC indexed/clicks/impressions = `blocked: D2` |
+| E7 | per active deal: stage, amount + source (or UNVERIFIED), next action + date, open questions count; list each question still waiting on an answer as a blocker, do not wait on them |
+| SEO | per site named in the SEO contract: home status `curl -s -o /dev/null -w '%{http_code}'`; sitemap URLs `curl -s <site>/sitemap.xml \| grep -o '<loc>' \| wc -l`; robots.txt reachable + Sitemap line; home title and meta description present; GSC indexed/clicks/impressions = `blocked: D2` |
 
 ## Output
 ```
@@ -125,7 +130,7 @@ Overwrite only its own `98_Agents/Bot-Health-<date>.md` to set `status: supersed
 
 ### Record it
 
-Set the `vault` field on every `history.jsonl` line: `read`, `wrote`, `read+wrote`, `skipped: <reason>`, or `none` when the vault was not touched. Never leave it out. Trivial or no-op tasks write nothing and log `skipped: <reason>`. The nightly health check flags a bot with substantive tasks and no vault reads or writes as drifting.
+Set the `vault` field on every `history.jsonl` line to exactly `read`, `wrote`, `read+wrote`, or `none`, because `log-run.sh` rejects any other value. Never leave it out. For trivial or no-op tasks, write nothing to the vault, log `none`, and put the reason in `task`. The nightly health check flags a bot with substantive tasks and no vault reads or writes as drifting.
 
 ### Credit
 

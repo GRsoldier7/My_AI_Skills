@@ -1,6 +1,6 @@
 ---
 name: hermes-ui-ux
-description: "Reusable UI/UX skill for agent-os: WCAG 2.2 AA hard gates, Core Web Vitals via web-perf (LCP <=1.8s, INP <=100ms, CLS <=0.05, Lighthouse >=99 desktop), complete UI states, streaming/SSE resilience, Tauri 2 / Electron desktop security hygiene (secrets in OS keychain, never in renderer), PR-only deploy, AGENTS.md s9/s10 compliance, and scripts/llm.sh budget enforcement via LLM_BUDGET_USD. Merges frontend-design, frontend-excellence, and agent-os constraints."
+description: "Reusable UI/UX skill for agent-os: WCAG 2.2 AA hard gates, Core Web Vitals via web-perf (LCP <=1.8s, INP <=100ms, CLS <=0.05, Lighthouse >=99 desktop), complete UI states, streaming/SSE resilience, Tauri 2 / Electron desktop security hygiene (secrets in OS keychain, never in renderer), PR-only deploy, AGENTS.md s9/s10 compliance, and provider-first model use with a token cap. Merges frontend-design, frontend-excellence, and agent-os constraints."
 license: MIT
 prior_art:
   - https://github.com/practicalswan/agent-skills (MIT AND Apache-2.0)
@@ -10,21 +10,21 @@ prior_art:
   - https://github.com/ek33450505/cast-desktop (MIT)
   - https://github.com/CES-Ltd/TitanX (Apache-2.0)
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: grok-bot-team
-  last-reviewed: "2026-12-10"
+  last-reviewed: "2026-12-15"
 ---
 
 # hermes-ui-ux
 
-Provenance: this skill also draws on two internal references, `My_AI_Skills/ce-frontend-design` and `My_AI_Skills/pm-metrics-dashboard`. They are not public repositories and carry no URL or license, so they are excluded from `prior_art` above and are local private references inside `/workspace/My_AI_Skills/` (no public URL/license).
+Provenance: this skill also draws on two internal references, `My_AI_Skills/ce-frontend-design` and `My_AI_Skills/pm-metrics-dashboard`. They are not public repositories and carry no URL or license, so they are excluded from `prior_art` above and are local private references inside the `My_AI_Skills` repository (no public URL/license).
 
 ## When to use
 - Building or refactoring any agent-os web/desktop surface: pages, components, dashboards, modals, forms, data tables, streaming UIs.
 - Auditing Lighthouse, Core Web Vitals (`web-perf`), accessibility, or desktop security posture.
 - Adding or reviewing Tauri 2 or Electron renderer/main-process boundaries.
 - Enforcing zero secrets in the renderer and OS-keychain-only credential storage.
-- Any task that calls an LLM during UI work: route it through `scripts/llm.sh` with `LLM_BUDGET_USD` set.
+- Any task that calls an LLM during UI work: run it on your own OpenCode or Claude provider under a token cap set before the first call.
 
 ## Operational Decision Rubric
 | Criterion | Weight | Hard Gate |
@@ -77,7 +77,7 @@ Protect hard gates first. Record any justified exception inline as `// HERMES-EX
    - Electron: `contextIsolation: true`, `nodeIntegration: false`, `sandbox: true`. Tauri 2: enforce `app.security.csp` and grant only the minimum capabilities/permissions per window. Confirm exact config keys against current Tauri 2 docs [UNVERIFIED in bundle].
    - Forbid `eval`, `new Function`, and inline event handlers in the renderer.
 10. **Responsive & adaptive**: Design from content/space, not device names. Test 320, 768, 1024, 1440 px and 4K. No horizontal scroll; respect safe-area insets.
-11. **LLM calls (AGENTS.md s9/s10)**: Invoke models only through `scripts/llm.sh` with `LLM_BUDGET_USD` exported to the cap for the task. No direct provider SDK/curl calls and no untracked model usage. Never pass keychain secrets into prompts. Consult AGENTS.md s9 and s10 directly for exact rules; this skill does not restate them [exact text not in bundle].
+11. **LLM calls (AGENTS.md s9/s10)**: Run model work on your own OpenCode or Claude provider, under a token cap set before the first call. Never a GPT/codex model, never the retired `scripts/llm.sh`, no untracked model usage. Never pass keychain secrets into prompts. Consult AGENTS.md s9 and s10 directly for exact rules; this skill does not restate them [exact text not in bundle].
 12. **Verification evidence**: Capture Lighthouse CI JSON, axe-core JSON, `web-vitals` field data, dependency audit output (`cargo audit` / `npm audit` or `pnpm audit`), and the full IPC surface list. Attach to the PR.
 
 ## Verify
@@ -90,12 +90,12 @@ Protect hard gates first. Record any justified exception inline as `// HERMES-EX
 - Tauri: build succeeds and `cargo audit` is clean. Electron: `npm audit` is clean and the build/signing step passes.
 - CSP in report-only mode shows zero violations in staging.
 - Secrets scan (for example `trufflehog` or `ggshield`) returns zero findings in the renderer bundle and repo.
-- `scripts/llm.sh` runs recorded with `LLM_BUDGET_USD` set; spend is within cap.
+- Model token use is recorded in the history line and is within the cap.
 
 ## Safety
 - **PR-only deploy**: All changes land via pull request. No direct pushes to `main`. No live deploys from this skill; it produces artifacts and PRs only, and deployment is a separate gated pipeline.
 - **No secrets in repo or renderer**: OS keychain only; `.env*.local` gitignored. Do not invent or paste credentials; if one is needed, request it be provisioned out-of-band.
-- **AGENTS.md s9 and s10**: Comply with both. All LLM usage goes through `scripts/llm.sh` with `LLM_BUDGET_USD` enforced; abort the task if the budget is unset or exhausted.
+- **AGENTS.md s9 and s10**: Comply with both. All model work is provider-first (OpenCode or Claude, never GPT/codex) under a token cap; stop the task if the cap is unset or used up.
 - **Dependency hygiene**: Pin exact versions; audit with zero high/critical findings before merge.
 - **Rollback**: Every PR includes a revert plan (single-commit revert or feature-flag kill-switch).
 - **Evidence labeling**: Anything not directly confirmed against the repo or official docs must be marked [UNVERIFIED] or Unknown in the PR; do not present assumptions as fact.

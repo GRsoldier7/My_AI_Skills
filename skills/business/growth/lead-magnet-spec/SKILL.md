@@ -5,9 +5,9 @@ description: >-
   fulfillment, success metric, and build handoff) as a draft for Aaron.
   Does not launch, send, or collect data.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: growth
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
   origin: coreyhaines31/marketingskills
   origin-path: skills/lead-magnets/SKILL.md
   origin-sha: "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
@@ -26,7 +26,7 @@ TempleProtocol.ai magnets stay with `growth-architect`. Consulting magnets stay 
 - Minimize data: email is the default required field. Flag any health field for review and remove it unless Aaron explicitly keeps it.
 - Build work is a spec handed to `code-cheese` through `chief-of-staff`. This skill builds nothing.
 - No secrets, credentials, RFC1918 or tailnet IPs, lab hostnames, lab paths, connection IDs, surnames, or private client names.
-- Heavy prose goes through `/home/box/agent-os/scripts/llm.sh` (OpenRouter `:free` first, then Claude or OpenAI on their own keys, never through OpenRouter). Grok only routes and checks.
+- Heavy prose runs on your own OpenCode or Claude provider (see `api-first-heavy-work`). Never a GPT/codex model, never the retired `scripts/llm.sh`.
 
 ## Workflow
 

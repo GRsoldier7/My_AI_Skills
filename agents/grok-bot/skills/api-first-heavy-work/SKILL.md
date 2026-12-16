@@ -1,35 +1,28 @@
 ---
 name: api-first-heavy-work
-description: >-
-  Use when the task is to draft, analyze, research, write code, refactor, review
-  architecture, build, or fix something: route that heavy work through the
-  owner's own API keys, never through a Grok Task or subagent.
+description: "Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: run that heavy work directly on the agent's own OpenCode or Claude provider, never a GPT/codex key or the retired scripts/llm.sh, and log real token usage."
 metadata:
-  version: "1.0.0"
+  version: "2.0.0"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-16"
+  last-reviewed: "2026-12-15"
 ---
-# API-first heavy work
 
-Additive. Does not replace other skills.
+# Provider-first heavy work
 
-1. If the job is drafting, analysis, research, or code generation, do it on the owner's APIs, not on Grok.
-2. Load keys with `. [REDACTED-PATH]`. Never print or copy the values.
-3. Shrink the material first with rg, jq, and tail. Do not send whole files, logs, or host surveys to a model.
-4. Call `/home/box/agent-os/scripts/llm.sh` only (it writes the cost ledger). Try OpenRouter free models first (Nemotron or whichever free model is available). Use Haiku for small jobs. For Claude, use llm.sh with the `anthropic` provider. Use Sonnet or OpenAI only if needed, with their own keys, never through OpenRouter.
-5. If the API result is weak, retry on the API (different model or tighter prompt). Never redo the work on Grok.
-6. Cap retries at two. Stop and report after that.
-7. Grok only routes, runs commands, and checks the API result. Send one status update per job, not a ping at every step.
-8. Load a coding plugin such as Superpowers only for the one coding skill this task needs.
+The canonical agent-os home is `/data/OpenBot/Shared/agent-os/`; `imported/` trees are archives, so do not run or depend on them.
 
-Hard rule: never launch a Grok Task, subagent, or background executor to do this work. Telling a Grok executor to call the APIs still spends Grok usage.
+1. **Check the provider.** Heavy work runs on your own OpenCode or Claude provider model. Never use a GPT/codex key or model for team work. If your own provider is GPT/codex, stop and tell the owner, since changing a bot's provider or model is the owner's call.
+2. **Shrink the material** with `rg`, `jq` and `tail` before reading it in. Never pull whole logs or host surveys into context.
+3. **Do the work directly**, with the cheapest model variant that does it well. `scripts/llm.sh` is retired: do not call it, load key files for it, or keep a ledger for it. Box-timer and Grok-usage rules do not apply in OpenBot.
+4. **If the result is weak**, retry on the same provider family with a better prompt or a stronger variant. After two retries, stop and report, so weak work is not shipped silently.
+5. **Review** with one quality pass from a different model family on OpenCode/Claude, where one is available.
+6. Load a coding plugin only for the one coding skill the task needs.
 
-## History close-out check
-Before appending the task's line to `runs/<slug>/history.jsonl`:
-- Set a per-task `LLM_BUDGET_LOG=<tmp file>` for every llm.sh call so the task's ledger sum is exact.
-- `tokens_est` = sum of `total_tokens` in that file; with no API use, `(input+output chars)/4` plus `"tokens_note":"chars/4"`. `0` only with `"approval_record":true`.
-- `cost_est` is numeric whenever an API ran (0 for free models); the key is exactly `cost_est`, never `api_cost_est_usd` or `cost_usd`.
-- `approval_record` only for pure approval/confirmation records.
-- Classify `user_feedback`: ask/approval (leave status `ok`) vs redirect, change, or rejection (set `corrected` and quote Aaron). The checker's redirect list is a candidate list for review; never auto-rewrite past lines (history is append-only).
-- Run `python3 /home/box/agent-os/scripts/history_closeout_check.py <history file>` (proposed; until applied, `proposals/skill-drafts-2026-11-15/history_closeout_check.py`) and fix ERROR flags first.
+## History close-out
+
+- Append only with `scripts/log-run.sh <slug> '<json>'`; it validates the line. Never write `history.jsonl` by hand or edit old lines.
+- `tokens_est` is the provider usage (`total_tokens`) for the task, or (input+output characters)/4 when no usage figure is available. `0` only with `"approval_record":true`.
+- `cost_est` is a number under exactly that key; use 0 when no paid call was made.
+- Set `status` to `corrected` when the owner redirected, changed or rejected the result, and quote them in `user_feedback`. Plain approval stays `ok`.
+- Check with `python3 scripts/history_closeout_check.py <history file>` and fix errors with appended correction lines.
 - Close with `Shipped: <what> · Verified: <how> · Effect: <measured change, or "not measured: <why>">`.
