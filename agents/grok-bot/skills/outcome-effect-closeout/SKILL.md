@@ -35,8 +35,8 @@ Shared procedure; each bot supplies its metric from the adapter table. Logging r
 | Optimizer | per-bot usage share and tokens from ledger/usage, before vs after each Wednesday tweak; 7-day history counts by status and ok-with-redirect (via checker); no_regress PASS/FAIL pre and post; FAIL means roll back the tweak and log it |
 | Code Cheese | read-only host commands named in the job: `df -h` used/free on the target host, `uptime` load, active alerts via `amtool alert query \| wc -l` or the alert digest count, router spend from its own report, test pass count |
 | GovCon | per weekly summary: notices reviewed, screens run, briefs drafted, responses approved, responses submitted (week over week); `delivered: tool\|plain-text` for the user-facing summary (must be tool); NAICS-in-SAM = `blocked: D1` |
-| E7 | per active deal: stage, amount + source (or UNVERIFIED), next action + date, open questions count; surface the 4 [REDACTED-NAME] questions in a blocker list, do not wait on them |
-| SEO | per site ([REDACTED-NAME].com, templeprotocol.ai): home status `curl -s -o /dev/null -w '%{http_code}'`; sitemap URLs `curl -s <site>/sitemap.xml \| grep -o '<loc>' \| wc -l`; robots.txt reachable + Sitemap line; home title and meta description present; GSC indexed/clicks/impressions = `blocked: D2` |
+| E7 | per active deal: stage, amount + source (or UNVERIFIED), next action + date, open questions count; list each question still waiting on an answer as a blocker, do not wait on them |
+| SEO | per site named in the SEO contract: home status `curl -s -o /dev/null -w '%{http_code}'`; sitemap URLs `curl -s <site>/sitemap.xml \| grep -o '<loc>' \| wc -l`; robots.txt reachable + Sitemap line; home title and meta description present; GSC indexed/clicks/impressions = `blocked: D2` |
 
 ## Output
 ```
