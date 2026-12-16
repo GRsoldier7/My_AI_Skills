@@ -22,6 +22,7 @@ metadata:
 - Apply mom_test signals: count only past_spend, costly_workaround, and compliance_bottleneck. Drop ideas with no counts signal.
 - Do not invent unit_economics, scores, or verdict. Architect and red-team own those.
 - Never send, post, or contact anyone without Aaron's per-action yes.
+- When Aaron asks for more depth, his request outranks any token or lookup cap set by another bot: research until the picture is solid, then report the actual measured token use and how far it went past the cap.
 
 ## Workflow
 
@@ -29,7 +30,10 @@ metadata:
 2. Classify idea_type as add-on, new-business, or other-entry.
 3. Identify owner_assets_used (which of the owner's SDVOSB/VOSB, AI/automation, SEO, or related assets apply).
 3a. Run the niche screens below (folded in Dec 2026 from the wealth-architect import): score pain_depth, the 5 mining layers, and nobody_looking; record them in the dossier.
-4. Search free public sources only: SEC filings, government contracting databases, public job posts, forum discussions, official reviews.
+4. Search free public sources only: SEC filings, government contracting databases, public job posts, forum discussions, official reviews. Run fresh web lookups every time; files already on hand are a starting point, not the evidence base.
+4a. For every rule, deadline or program, open the primary document (Federal Register text, agency notice or PDF, statute, state board page) and quote the operative date, scope and any estimate tables from it; secondary write-ups get dates and scope wrong. Check its current status (delayed, vacated, enjoined, repealed, replaced) before relying on it, because deadlines move often.
+4b. Before ranking an idea, check who already covers it: paid tools, platforms that bundle it, free government or association tools, and the kill log of earlier ideas. An idea with a free or cheap substitute is a wrapper; rank it down or drop it.
+4c. Tag each source as read in full or search snippet only, and keep snippet-only claims out of the headline numbers.
 5. For each source, record: url, fetched_at_ct (America/Chicago), source_quality (A | B | C | D per rubric below), confidence (H | M | L), and the specific claim or signal.
 6. Add each source to sources[] array.
 7. Identify mom_test signals in sources: has anyone paid for a workaround, is there a costly compliance gap, or past customer spend? Add counts to mom_test object.
