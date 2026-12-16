@@ -2,9 +2,9 @@
 name: history-signal-check
 description: "Use when running a daily or weekly read-only check of bot history.jsonl ledgers to detect silent failures: error rate, missed schedules, zero tokens, missing fields, vault loop gaps, usage spikes, and repeated corrections. Produces normalized findings with evidence, threshold, and done-criteria. Detects only; never diagnoses or fixes."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
 ---
 
 # History signal check
@@ -19,7 +19,7 @@ Read-only. Source of truth is each bot's `runs/<bot>/history.jsonl`, the registe
 | missed_schedule | a routine's expected run has no history line within its window | routine name, expected time, last line seen |
 | tokens_zero | a line has `tokens_est` of 0 and no later superseding correction line | the line timestamp |
 | missing_fields | a line lacks `vault`, `tokens_est`, `cost_est`, or the close-out text | the field name and line timestamp |
-| vault_loop | a bot has substantive tasks in 7 days and no vault read or write, with no valid `skipped: <reason>` | task count and the bot slug |
+| vault_loop | a bot has substantive tasks in 7 days and no vault read or write, with no reason stated in the `task` text (older lines may carry `skipped: <reason>` in `vault` instead) | task count and the bot slug |
 | usage_spike | a bot's share of weekly usage exceeds the CONTEXT multiple of its own mean | the share and the baseline used |
 | repeated_corrected | two or more correction lines target the same cause | the superseded timestamps |
 

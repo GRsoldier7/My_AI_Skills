@@ -6,9 +6,9 @@ description: >-
   an experiment spec (trigger, action, reward, reinvestment, measurement,
   and a do-not-do list). Drafts only; does not send or launch.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: growth
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
   origin: coreyhaines31/marketingskills
   origin-path: "skills/marketing-loops/SKILL.md"
   origin-sha: "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
@@ -24,7 +24,7 @@ metadata:
 - Do not invent retention metrics or benchmarks. Mark missing numbers `[VERIFY]` or `[PLACEHOLDER - REQUIRES INPUT]`.
 - If billing is not live, design renewal and cancellation transparency for a future payment flow and flag it for `claims-guardrail-check` and counsel. Do not assume renewal behavior.
 - No secrets, credentials, RFC1918 or tailnet IPs, lab hostnames, lab paths, connection IDs, surnames, or private client names.
-- Heavy prose goes through `/home/box/agent-os/scripts/llm.sh` (OpenRouter `:free` first, then Claude or OpenAI on their own keys, never through OpenRouter). Grok only routes and checks.
+- Heavy prose runs on your own OpenCode or Claude provider (see `api-first-heavy-work`). Never a GPT/codex model, never the retired `scripts/llm.sh`.
 
 ## Workflow
 

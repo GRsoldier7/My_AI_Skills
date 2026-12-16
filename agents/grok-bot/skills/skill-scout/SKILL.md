@@ -2,9 +2,9 @@
 name: skill-scout
 description: Use when a bot or skill gap needs the best public agent skill. Before drafting from scratch. When asked to pull best-of-the-best skills from public repos.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-16"
+  last-reviewed: "2026-12-15"
 ---
 
 ## Process
@@ -14,15 +14,16 @@ Name the bot, the scorecard/history evidence, and the exact job the missing skil
 
 ### 2. Diff the Existing Library First
 Search to avoid duplicates. A close match means upgrade or reject, not a second skill.
-- `/home/box/agent-data/workflows/`
-- `/home/box/agent-os/skills/`
-- `/workspace/My_AI_Skills` (including `skills/grok-bot-team/`, `skills/business/`, and `skills/core/find-skills`)
-- In-flight drafts: `/home/box/agent-os/proposals/skill-drafts-*/`
+- The shared OpenBot library: `openbot.list_local_skills`, then `openbot.read_local_skill` for a close match
+- `/data/OpenBot/Shared/agent-os/skills/`
+- `My_AI_Skills` on GitHub (including `skills/grok-bot-team/`, `skills/business/`, and `skills/core/find-skills`)
+- Parked skills: `/data/OpenBot/Shared/skill-imports/PARKED-SKILLS.md`
+- In-flight drafts: `/data/OpenBot/Shared/agent-os/proposals/*skill-drafts-*/`
 
 ### 3. Search Sources (In Order)
 1. Aaron's `My_AI_Skills`
-2. `gh search repos --sort stars` with "claude skills", "agent skills", "SKILL.md", plus topic terms
-3. `gh search code --filename SKILL.md` with topic terms
+2. GitHub repository search sorted by stars (`search_repositories` on the GitHub connector; `gh` is not installed) with "claude skills", "agent skills", "SKILL.md", plus topic terms
+3. GitHub code search for `filename:SKILL.md` (`search_code`) with topic terms
 4. Canonical collections:
    - `anthropics/skills`
    - `obra/superpowers`
@@ -48,7 +49,7 @@ Never copy "install with -y" or auto-apply steps.
 
 ### 7. L1 Tests
 Run on real past tasks from `runs/<bot>/history.jsonl` (and any saved deliverable).
-Heavy work through `/home/box/agent-os/scripts/llm.sh`: OpenRouter :free models first, then Claude or OpenAI on their own keys.
+Heavy work runs on your own OpenCode or Claude provider, cheapest model that does the job first. Never a GPT/codex model, never the retired `scripts/llm.sh`.
 Write assertions first. Prefer paired with-skill vs baseline, 2 runs/arm when budget allows.
 Run `python3 scripts/quote_check.py` on any file with file quotes; `python3 scripts/slop_check.py` on prose drafts.
 Record in `TEST-RESULTS.md`.

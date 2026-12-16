@@ -5,9 +5,9 @@ description: >-
   primary; consulting experiments secondary) and producing a ranked
   recommendation plus an experiment spec. Drafts only.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: growth
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
   origin: coreyhaines31/marketingskills
   origin-path: "skills/pricing/SKILL.md; skills/offers/SKILL.md"
   origin-sha: "2bf95edb4ebd37198ab7fd18b99ba95c2145ec64"
@@ -26,7 +26,7 @@ Health-adjacent offer copy must pass `claims-guardrail-check` before it reaches 
 - Never invent prices, metrics, quotes, or citations. Mark unverified items `[VERIFY]`.
 - If no payment flow is live, say so. Do not design a charge as if money is already being collected.
 - No secrets, credentials, RFC1918 or tailnet IPs, lab hostnames, lab paths, connection IDs, surnames, or private client names.
-- Route comparison tables and long writeups through `/home/box/agent-os/scripts/llm.sh` (OpenRouter `:free` models first, then Claude or OpenAI on their own keys, never through OpenRouter). Grok only routes and checks.
+- Write comparison tables and long writeups on your own OpenCode or Claude provider (see `api-first-heavy-work`). Never a GPT/codex model, never the retired `scripts/llm.sh`.
 
 ## 1. Input gathering
 
@@ -37,10 +37,10 @@ Health-adjacent offer copy must pass `claims-guardrail-check` before it reaches 
 
 ## 2. Competitor price re-verification
 
-1. For each competitor, fetch the public pricing or product page with `trafilatura` or `/workspace/tools/bin/webtext`. Record the published price, interval, and any promotional rate, plus the URL and fetch date (America/Chicago).
+1. For each competitor, fetch the public pricing or product page with your own page-reading tool (web fetch, Firecrawl scrape, or the OpenBot browser). Record the published price, interval, and any promotional rate, plus the URL and fetch date (America/Chicago).
 2. Mark every competitor price `[VERIFY]` with that date.
 3. If a price is not on a public page, record "not publicly listed." Do not invent a number.
-4. Route the comparison table to `llm.sh` for formatting if it exceeds 10 rows.
+4. If the comparison table exceeds 10 rows, format it in a separate cheap-model step.
 
 ## 3. Value vs alternatives
 

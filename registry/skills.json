@@ -29,9 +29,9 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "manual_only": false,
-      "summary": "Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: route that heavy work through the owner's own API keys, never through a Grok Ta..."
+      "summary": "Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: run that heavy work directly on the agent's own OpenCode or Claude provider, ne..."
     },
     {
       "name": "bot-team-review",
@@ -46,9 +46,9 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
-      "summary": "Use when asked to review, audit, or check in on a team of Grok Bots: inspect each bot's purpose and recent work, catch duplicate ownership or gaps, and propose changes for approval."
+      "summary": "Use when asked to review, audit, or check in on a team of bots: inspect each bot's purpose and recent work, catch duplicate ownership or gaps, and propose changes for approval."
     },
     {
       "name": "chief-of-staff-intake-routing",
@@ -118,7 +118,7 @@
       ],
       "origin": "library",
       "license": "MIT",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Reusable UI/UX skill for agent-os: WCAG 2.2 AA hard gates, Core Web Vitals via web-perf (LCP <=1.8s, INP <=100ms, CLS <=0.05, Lighthouse >=99 desktop), complete UI states, streaming/SSE resilience,..."
     },
@@ -170,7 +170,7 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "manual_only": false,
       "summary": "Use when any bot starts or finishes a job, or when Chief of Staff assembles the weekly Scoreboard: run the four-question preflight before the first action, record a baseline before the change, re-m..."
     },
@@ -188,7 +188,7 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when about to propose or apply a new or changed skill, prompt, routine, or model swap, or when asked \"is the new version better?\"."
     },
@@ -205,7 +205,7 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when a bot or skill gap needs the best public agent skill."
     },
@@ -222,9 +222,9 @@
       ],
       "origin": "library",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
-      "summary": "Use when producing any user-facing deliverable or consequential change (report, plan, code, proposal, contract edit): define done, draft on cheap APIs, get a cross-model rubric review, verify facts..."
+      "summary": "Use when producing any user-facing deliverable or consequential change (report, plan, code, proposal, contract edit): define done, draft on the cheapest adequate model, get a cross-model rubric rev..."
     },
     {
       "name": "2nd-brain",
@@ -549,7 +549,7 @@
       ],
       "origin": "library",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when reviewing any health-adjacent or commercial draft (site copy, offer, lead magnet, email, testimonial, affiliate mention, subscription or billing copy) before it reaches Aaron."
     },
@@ -582,7 +582,7 @@
       ],
       "origin": "vendored",
       "license": "MIT",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when scanning public competitor pages to extract value propositions, offers, pricing, proof signals, and billing posture, then comparing them to the subject's stated positioning and listing gap...",
       "upstream": "https://github.com/coreyhaines31/marketingskills",
@@ -646,7 +646,7 @@
       ],
       "origin": "vendored",
       "license": "MIT",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when specifying a single lead magnet (format, promise, audience, fulfillment, success metric, and build handoff) as a draft for Aaron.",
       "upstream": "https://github.com/coreyhaines31/marketingskills",
@@ -680,7 +680,7 @@
       ],
       "origin": "vendored",
       "license": "MIT",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when reviewing an existing offer, price, and packaging (TempleProtocol.ai primary; consulting experiments secondary) and producing a ranked recommendation plus an experiment spec.",
       "upstream": "https://github.com/coreyhaines31/marketingskills",
@@ -732,7 +732,7 @@
       ],
       "origin": "vendored",
       "license": "MIT",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when designing a retention loop that matches the product's actual promises, including a \"no regular campaigns\" commitment, and producing an experiment spec (trigger, action, reward, reinvestmen...",
       "upstream": "https://github.com/coreyhaines31/marketingskills",
@@ -1048,7 +1048,7 @@
       "platforms": [],
       "origin": "vendored",
       "license": "MIT",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when drafting a one-page case study or proof asset from a real, approved client engagement for e7-client-growth.",
       "upstream": "https://github.com/coreyhaines31/marketingskills",
@@ -1083,7 +1083,7 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "manual_only": false,
       "summary": "Use when drafting a tiered consulting proposal or Statement of Work for automation work (Power Automate, Power BI, agents, dashboards), e.g. Recon/Architect/Commander tiers."
     },
@@ -1262,7 +1262,7 @@
       ],
       "origin": "library",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when running the end-to-end venture path: scout dossier, architect case, red-team verdict, chief-of-staff decision brief, validation tests, results update, and kill-log entry."
     },
@@ -1427,7 +1427,7 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manual_only": false,
       "summary": "Use when running a daily or weekly read-only check of bot history.jsonl ledgers to detect silent failures: error rate, missed schedules, zero tokens, missing fields, vault loop gaps, usage spikes,..."
     },

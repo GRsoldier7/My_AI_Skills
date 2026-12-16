@@ -7,9 +7,9 @@ description: >-
   proposal should be drafted at all, or how a Recon offer converts to Architect.
   Draft only.
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
 ---
 # Consulting Tiered Proposal / SOW
 
@@ -48,7 +48,7 @@ Use this section before drafting or redrafting a proposal. It does not replace t
    - GO if Recon scope and price are confirmed, an Architect scope outline exists, Aaron has not already sent a proposal for this scope, and no open CONTEXT questions block the draft. Continue with the proposal workflow above.
    - NO-GO if any open question blocks the draft. Output "NO-GO: resolve open questions first:" plus the list.
 
-Never contact a prospect. Never send, post, publish, or email. Heavy prose goes through `/home/box/agent-os/scripts/llm.sh` (OpenRouter `:free` first, then Claude or OpenAI on their own keys, never through OpenRouter). Grok only routes and checks.
+Never contact a prospect. Never send, post, publish, or email. Heavy prose runs on your own OpenCode or Claude provider (see `api-first-heavy-work`). Never a GPT/codex model, never the retired `scripts/llm.sh`.
 
 ## Output
 ```

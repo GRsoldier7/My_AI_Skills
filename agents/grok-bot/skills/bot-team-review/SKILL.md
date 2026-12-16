@@ -1,13 +1,13 @@
 ---
 name: bot-team-review
 description: >-
-  Use when asked to review, audit, or check in on a team of Grok Bots: inspect
+  Use when asked to review, audit, or check in on a team of bots: inspect
   each bot's purpose and recent work, catch duplicate ownership or gaps, and
   propose changes for approval.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-11"
+  last-reviewed: "2026-12-15"
 ---
 # Bot team review
 
