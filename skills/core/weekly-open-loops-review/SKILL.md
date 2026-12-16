@@ -1,15 +1,18 @@
 ---
 name: weekly-open-loops-review
 description: >-
-  Use when running a weekly review of commitments: open loops, waiting-for
-  items, stale threads, upcoming deadlines, and decisions not yet logged.
-  Complements bot-team-review, which covers bot ownership.
+  Use when running a weekly review of commitments and project-lead is not
+  available (deprecated, replaced by project-lead on the bot team). Covers open
+  loops, waiting-for items, stale threads, upcoming deadlines, and decisions
+  not yet logged.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-11"
+  last-reviewed: "2026-12-16"
 ---
 # Weekly Open Loops Review
+
+> **Deprecated on 2026-12-16.** Replaced by `project-lead`, section 5 (`agents/grok-bot/skills/project-lead/SKILL.md`). If you have `project-lead`, use that and stop here. The steps below stay for agents that do not have the bot team's project board. See `docs/consolidation-2026-12-16.md`.
 
 Get clear, get current, get creative, in one short digest. Timebox it.
 

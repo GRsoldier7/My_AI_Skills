@@ -37,6 +37,6 @@ Each agent has one entry-point index in this folder. Each index lists at most 12
 
 ## Fenced folder
 
-`agents/grok-bot/skills/` holds 12 Grok Bot-only skills. They depend on the box roster, lanes, agent-os scripts, `history.jsonl` ledgers, and approvals files. They sit outside `skills/`, so `install-skills.sh`, `deploy.sh`, and any agent that scans `skills/` never load them.
+`agents/grok-bot/skills/` holds 13 Grok Bot-only skills. They depend on the box roster, lanes, agent-os scripts, `history.jsonl` ledgers, and approvals files. They sit outside `skills/`, so `install-skills.sh`, `deploy.sh`, and any agent that scans `skills/` never load them.
 
 The source of truth is `/home/box/agent-data/workflows`. This folder is a scrubbed backup written by agent-os `scripts/backup_skills.sh` through a pull request. See `agents/grok-bot/README.md`.
