@@ -384,6 +384,7 @@
     "project-lead",
     "renewals-and-alerts-tracker",
     "schema-markup-jsonld",
+    "scroll-film-web-craft",
     "seo-content-brief-aeo",
     "skill-and-prompt-evals",
     "skill-scout",
@@ -685,6 +686,11 @@
       "origin": "custom",
       "imported": "2026-11-26",
       "notes": "Custom FTC/FDA/ROSCA claims checklist drafted for Growth Architect. Not adapted from a named upstream SKILL.md. Legal citations are listed in the skill file."
+    },
+    "skills/business/design/scroll-film-web-craft": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Own method and player, with eight MIT reference texts from emilkowalski/skills and MengTo/Skills. Pinned commits, licences and changes are in the skill's CREDITS.md."
     },
     "skills/business/strategy/business-empire-architect": {
       "origin": "custom",
