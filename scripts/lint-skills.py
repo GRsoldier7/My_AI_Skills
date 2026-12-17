@@ -448,6 +448,9 @@ SKILL_REF_ALLOWLIST = {
     "n8n-error-handling-official",
     # issue-tracker triage labels used by the vendored mattpocock engineering skills
     "needs-triage", "needs-info", "ready-for-agent", "ready-for-human",
+    # CSS properties, easing names and Tailwind classes written as code in the vendored
+    # design skills under skills/business/design/
+    "animation-delay", "ease-in", "py-24", "backdrop-blur", "rounded-full", "tabular-nums",
 }
 
 
