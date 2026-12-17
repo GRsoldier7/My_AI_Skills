@@ -398,6 +398,7 @@
     "skill-and-prompt-evals",
     "skill-scout",
     "technical-seo-baseline",
+    "ui-research",
     "weekly-open-loops-review",
     "office-documents",
     "pdf-documents",
@@ -756,6 +757,11 @@
       "origin": "custom",
       "imported": "2026-12-16",
       "notes": "Rewritten for the team from rampstackco/claude-skills. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/design/ui-research": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Lightly edited copy of emilkowalski/skills, skills/ui-research (MIT). Pinned commit, licence and changes are in the skill's CREDITS.md."
     }
   }
 }
