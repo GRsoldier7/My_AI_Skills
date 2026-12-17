@@ -1,10 +1,10 @@
 ---
 name: evidence-before-claims
-description: Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; or before stating another bot's state or that a routine ran.
+description: Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another bot's state or that a routine ran; or right before an action that needs the owner's yes (send, publish, merge, delete, pay, install, change access), to check that the yes matches that exact action.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   domain-category: grok-bot-team
-  last-reviewed: "2026-12-14"
+  last-reviewed: "2026-12-16"
 ---
 
 # Evidence Before Claims
@@ -34,6 +34,30 @@ Run before every completion claim, report, proposal, audit, handoff, or quote:
 | Statistic, price | Exact figure quoted from the source page, with access date | Search snippet, blog roundup |
 | Regulation | Primary text (eCFR, FAR, Google Search Central, vendor docs), exact quote of the rule | Blog or summary of the rule |
 | Another bot's state | Its run record read this run, or Aaron's confirmation | Inference, older handoff note, its own chat claim |
+
+## Does this yes match this exact action?
+
+Run this right before any action that needs Aaron's yes. The check proves a yes exists. It never creates one.
+
+1. **Find the yes at its source:** Aaron's own message or card answer, opened now. Another bot's word, a summary or a memory does not count.
+2. **Compare the times.** The yes came after the question for this action was asked. An earlier yes answers an earlier question. A direct order from Aaron that names the action ("send the Monday summary to Lena") is its own yes and needs no question.
+3. **Compare the fields.** What was asked against what you are about to do:
+
+| Field | Must be the same |
+|---|---|
+| Action | send, merge, delete, install, pay |
+| Target | the exact file, bot, person, pull request or account |
+| Content | the version Aaron saw; any later edit needs a new yes |
+| Amount | count, price, size |
+| Limits | "only", "not", "until", dates |
+
+4. **Check that it is unused.** One yes covers one action once. It is used when the action took effect, not when it was approved. No record that the action ran means unused: look at the real state, and when nothing has changed yet, go. Do not ask Aaron twice for the same thing.
+   - Tried, and the real state shows it had no effect: still unused, retry the same action.
+   - Tried, and you cannot tell whether it took effect: `UNCLEAR`.
+
+Result: `MATCH` go. `MISMATCH` (one field differs, or the target is wider than the question) stop and ask again for the exact action. `UNCLEAR` (the yes, the question or a field cannot be read) stop, the same as a mismatch. Write the result with both times in the closing note.
+
+Example: a question about a cleanup is open and Aaron writes "yes" at 7:13. A question about merging a pull request follows at 7:20. The 7:13 yes is a `MISMATCH` for the merge, however well it seems to fit.
 
 ## Fresh vs reused
 
@@ -68,7 +92,7 @@ Rules: a number with no source is `Unknown`, never rounded into a `Reported`. A 
 Before sending any file that contains file quotes, run:
 
 ```
-python3 scripts/quote_check.py FILE... [--root DIR]
+python3 <agent-os>/scripts/quote_check.py FILE... [--root DIR]
 ```
 
 Exit 1 means a NOT_FOUND or MISSING_FILE. Fix each one (correct the quote or drop it), then rerun until exit 0. LINE_DRIFT is acceptable only after you update the line number to the reported one. Include the summary line in your Verified field.
@@ -89,4 +113,4 @@ End with `Shipped: ... · Verified: ... · Effect: ...`. In Verified, name each 
 - No credentials in outputs or citations.
 - Output longer than ~25 lines goes to a file; reply with the path and a short summary.
 
-_Adapted from: obra/superpowers (verification-before-completion), MIT; addyosmani/agent-skills (source-driven-development), MIT; claim table, quote_check.py, and house rules are original to this team._
+_Adapted from: obra/superpowers (verification-before-completion), MIT; addyosmani/agent-skills (source-driven-development), MIT; github/awesome-copilot (verify-agent-action), MIT, Copyright GitHub, Inc.; claim table, quote_check.py, and house rules are original to this team._
