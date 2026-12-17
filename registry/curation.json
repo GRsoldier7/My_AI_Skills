@@ -395,6 +395,7 @@
     "skill-and-prompt-evals",
     "skill-scout",
     "technical-seo-baseline",
+    "ui-research",
     "weekly-open-loops-review"
   ],
   "third_party": {
@@ -717,6 +718,11 @@
       "origin": "custom",
       "imported": "2026-12-12",
       "notes": "Consolidated from Aaron's 'Multi-Gen. Wealth Business Architect by AARON' ChatGPT export (GWSS scoring, wealth vehicles, 30/60/90, generational architecture). Playbooks cleaned of GPT paste wrappers and boilerplate. Drafted by Skills librarian; L1 approval pending."
+    },
+    "skills/business/design/ui-research": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Lightly edited copy of emilkowalski/skills, skills/ui-research (MIT). Pinned commit, licence and changes are in the skill's CREDITS.md."
     }
   }
 }
