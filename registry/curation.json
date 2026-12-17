@@ -53,6 +53,10 @@
       "purpose": "Technical, local, schema and AI-search SEO for Aaron's sites (skills/business/seo)",
       "core_cap": 8
     },
+    "email": {
+      "purpose": "Mailbox work: sorting, cleanup, filters, notification mail, delivery of our own mail",
+      "core_cap": 3
+    },
     "homelab-ops": {
       "purpose": "Homelab alerting, runbooks, decision records, ops hygiene",
       "core_cap": 5
@@ -367,6 +371,9 @@
     "cmmc-nist-800-171-readiness",
     "consulting-tiered-proposal-sow",
     "discovery-call-prep",
+    "email-delivery-check",
+    "email-inbox-triage",
+    "mailbox-cleanup",
     "evidence-before-claims",
     "govcon-bid-no-bid-screening",
     "govcon-proposal-compliance-matrix",
@@ -681,6 +688,21 @@
     "venture-redteam"
   ],
   "custom": {
+    "skills/email/mailbox-cleanup": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Written for the team with ideas from david-crespo/dotfiles, eugenelim/inkwell and others. Sources, pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/email/email-delivery-check": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Written new for the team from the mail standards and the sender rules of Google, Yahoo and Microsoft. Sources, pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/email/email-inbox-triage": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Adapted for the team from NousResearch/hermes-agent (MIT). Sources, pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
     "skills/business/growth/claims-guardrail-check": {
       "origin": "custom",
       "imported": "2026-11-26",
