@@ -1034,7 +1034,7 @@
       "platforms": [],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manual_only": false,
       "summary": "Use when auditing or improving how a site is found and cited in AI answer surfaces (Google AI Overviews and AI Mode, ChatGPT search, Perplexity, Claude, Copilot): AI crawler access, citable passage..."
     },
@@ -1081,7 +1081,7 @@
       "platforms": [],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manual_only": false,
       "summary": "Use when adding, auditing, or fixing JSON-LD / schema.org structured data (Organization, LocalBusiness, Service, Article, FAQPage, QAPage, Product, BreadcrumbList, Person) or when a page claims ric..."
     },
@@ -1096,11 +1096,11 @@
       "platforms": [],
       "origin": "vendored",
       "license": "MIT",
-      "version": "2.7.1",
+      "version": "3.0.0",
       "manual_only": false,
       "summary": "Audit and fix agent readiness: the Lighthouse Agentic Browsing fraction, accessibility tree for agents, robots.txt and Content-Signal for AI agents, WAF treatment of agent traffic, llms.txt, Markdo...",
       "upstream": "https://github.com/AgriciDaniel/claude-seo",
-      "upstream_commit": "468ed5b0d9e3249394783710e54abb02837e326b"
+      "upstream_commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a"
     },
     {
       "name": "seo-content-brief-aeo",
@@ -1271,7 +1271,7 @@
       "platforms": [],
       "origin": "vendored",
       "license": "MIT",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "manual_only": false,
       "summary": "Use when drafting a one-page case study or proof asset from a real, approved client engagement for e7-client-growth.",
       "upstream": "https://github.com/coreyhaines31/marketingskills",
@@ -1417,7 +1417,7 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manual_only": false,
       "summary": "Use when prospecting for consulting clients (automation, Power Platform, AI agent buildouts): build and score a prospect list from public signals and draft first-touch emails, follow-ups, and warm-..."
     },
@@ -2808,7 +2808,7 @@
       "platforms": [],
       "origin": "library",
       "license": "Apache-2.0",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manual_only": false,
       "summary": "Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious, or before adding a skill to the library."
     },

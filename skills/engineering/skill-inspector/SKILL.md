@@ -7,14 +7,14 @@ description: >-
   report (findings, evidence, verdict). Does not certify safety; a clean scan is
   not a guarantee. False positives occur. Drafts only.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   domain-category: engineering
-  last-reviewed: "2026-11-30"
+  last-reviewed: "2026-12-16"
   adjacent-skills: skill-scout, html-artifact-craft, skill-and-prompt-evals
   review-trigger: "A SkillSpector CLI flag, scoring, or install method change."
   origin: NVIDIA/SkillSpector
   origin-path: skills/skill-inspector
-  origin-sha: aadffa3c4284877924df1b63e559ec3e8318281c
+  origin-sha: 507556b02a3025923859f9e6bc3b539d46ef8c4e
   license: Apache-2.0
 ---
 
@@ -33,7 +33,12 @@ metadata:
 3. If the skill generates instruction files at runtime, locate the generator and review the rendered `description` and trigger text statically. List every input branch; if final text cannot be reconstructed, cap verdict at CAUTION and note missing coverage.
 4. List any installed hooks or scripts that execute code outside the install path; review that code or state the verdict does not cover it.
 5. Run `skillspector scan <artifact> --no-llm --format json --output report.json` (or `--format markdown --output report.md`). If CLI missing, inform operator and continue with manual source review.
-6. Parse findings: low scores can pass a quick review; mid-range scores pass only when each finding has a clear explanation. High scores or unexplained findings stay at CAUTION or REJECT. SkillSpector's own numeric bands are in its report; do not treat them as a safety certificate.
+   Read the exit code as well as the score:
+   - 0: finished, score 50 or lower, no active CRITICAL finding.
+   - 1: score over 50, or a CRITICAL finding at any score, or the scan was cut short by a time or size limit. Say which. A scan cut short is not a result: scan smaller parts. Never use `--allow-budget-limits` to make it pass.
+   - 2: the scan failed. Nothing was checked.
+   Add `--fail-on-incomplete` so that skipped files cannot pass unseen. With Docker, mount the skill read-only: `docker run --rm -v "<folder>:/scan:ro" skillspector scan /scan --no-llm`.
+6. Parse findings: any active CRITICAL finding means do not install, also at a low score, until a person has read that code and explained it. Without a CRITICAL finding, low scores can pass a quick review; mid-range scores pass only when each finding has a clear explanation. High scores or unexplained findings stay at CAUTION or REJECT. SkillSpector's own numeric bands are in its report; do not treat them as a safety certificate.
 7. Write triage report matching user language for prose, keeping technical labels and verdict labels (APPROVE, CAUTION, REJECT) in English.
 8. Include Source line with resolved version, Verdict, Risk (score/100, severity, SkillSpector recommendation), Install posture sentence, Bottom Line (2-3 sentences), Signal Overview table, Key Evidence table, Diagnosis (2-4 sentences), and Guardrails list.
 
@@ -56,4 +61,4 @@ metadata:
 - **html-artifact-craft**: Builds and validates single-file HTML artifacts (packaging, metadata, installability); runs independently.
 - **skill-and-prompt-evals**: Performs behavioral testing on installed skills; this skill provides static evidence only.
 
-_Adapted from: NVIDIA/SkillSpector (Apache-2.0) at aadffa3c4284877924df1b63e559ec3e8318281c_
+_Adapted from: NVIDIA/SkillSpector (Apache-2.0) at 507556b02a3025923859f9e6bc3b539d46ef8c4e_

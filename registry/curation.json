@@ -420,7 +420,7 @@
     },
     "skills/business/seo/seo-agentic": {
       "upstream": "https://github.com/AgriciDaniel/claude-seo",
-      "commit": "468ed5b0d9e3249394783710e54abb02837e326b",
+      "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
       "upstream_path": "skills/seo-agentic",
       "license": "MIT",
       "license_file": "LICENSE.txt",
@@ -461,7 +461,7 @@
       "license": "Apache-2.0",
       "license_file": "LICENSE",
       "imported": "2026-11-26",
-      "files": "all files in the skill folder (byte-identical); LICENSE copied from the repo root"
+      "files": "all files in the skill folder (byte-identical, except one pointer line in references/PARAMETER_VERIFICATION.md that names n8n-operations); LICENSE copied from the repo root"
     },
     "skills/business/growth/offer-and-pricing-review": {
       "upstream": "https://github.com/coreyhaines31/marketingskills",
