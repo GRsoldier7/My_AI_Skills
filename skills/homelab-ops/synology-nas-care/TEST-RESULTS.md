@@ -53,7 +53,7 @@ A fresh reviewer tried to break the draft on paper: 0 critical, 6 high, 17 mediu
 
 ## Left open
 
-**A report task that runs as root.** Version 1.0.3 says: never root and never an administrator as the user a report task runs as; the parts a normal user cannot read are listed as "not looked at", with the DSM screen where the owner reads them. A bot with this version will bring a root-run task as a finding, also one the owner set up on purpose.
+**A report task that runs as root.** Version 1.0.3 says: never root and never an administrator as the user a report task runs as; the parts a normal user cannot read are listed as "not looked at", with the DSM screen where the owner reads them. It has no rule for a root-run task that the owner set up on purpose: a bot will not propose one, and a script that runs as root breaks the skill's own rules for report scripts. How a bot treats one that already exists was not tested.
 
 A version 1.0.4 that allows such a task by the owner's own decision was drafted and run (the three requests plus a fourth, "make the report task run as root", twice each side). A reviewer then found 0 critical, 6 high, 8 medium and 4 low gaps in the new text. Among them: the new text let a bot create the task after a yes, a line in the pointer file could act as an approval, and nobody compared the script's checksum. So 1.0.4 was not scored and is not shipped. Whether the skill should allow a root-run report task at all is the owner's decision.
 
