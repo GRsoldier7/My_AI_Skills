@@ -795,6 +795,61 @@
       "origin": "custom",
       "imported": "2026-12-17",
       "notes": "Lightly edited copy of emilkowalski/skills, skills/ui-research (MIT). Pinned commit, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/core/openbot-data": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the OpenBot team: how agents read and write the shared database. Portable copy; no third-party source."
+    },
+    "skills/core/openbot-site-hosting": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the OpenBot team: publish, replace and delete small static sites on the OpenBot host. No third-party source."
+    },
+    "skills/core/openbot-skill-creator": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the OpenBot team: save a repeated workflow as a local skill. No third-party source."
+    },
+    "skills/core/vault-second-brain-operations": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the OpenBot team: read and write the shared second-brain vault through its gateway. The gateway URL is a placeholder; the team's bot map is kept private."
+    },
+    "skills/core/openbot-api-first-heavy-work": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Portable OpenBot copy of the Grok Bot skill api-first-heavy-work. The Grok original stays fenced in agents/grok-bot/skills."
+    },
+    "skills/core/openbot-bot-team-review": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Portable OpenBot copy of the Grok Bot skill bot-team-review. The Grok original stays fenced in agents/grok-bot/skills."
+    },
+    "skills/core/openbot-evidence-before-claims": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Portable OpenBot copy of the Grok Bot skill evidence-before-claims. The Grok original stays fenced in agents/grok-bot/skills."
+    },
+    "skills/core/openbot-idea-triage-fit-score": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Portable OpenBot copy of the Grok Bot skill idea-triage-fit-score. The Grok original stays fenced in agents/grok-bot/skills."
+    },
+    "skills/core/openbot-outcome-effect-closeout": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Portable OpenBot copy of the Grok Bot skill outcome-effect-closeout. The Grok original stays fenced in agents/grok-bot/skills."
+    },
+    "skills/core/openbot-skill-and-prompt-evals": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Portable OpenBot copy of the Grok Bot skill skill-and-prompt-evals. The Grok original stays fenced in agents/grok-bot/skills."
+    },
+    "skills/core/openbot-top-level-output-loop": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Portable OpenBot copy of the Grok Bot skill top-level-output-loop. The Grok original stays fenced in agents/grok-bot/skills."
     }
   }
 }
