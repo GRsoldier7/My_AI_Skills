@@ -62,3 +62,11 @@ To restore one, move its folder back under its original live path, put it back o
 | bot-usage-cost-optimizer | skills/core/bot-usage-cost-optimizer/ | model-routing | `references/usage-audit.md` and the "Routine and fleet cost review" section. |
 
 The coverage diff for each merge is in `docs/consolidation-2026-12-13.md`.
+
+On 2026-12-16 one third-party skill was added straight to this folder as a backup. It was never live in this library, so there is no earlier path to restore it to.
+
+| Backed-up skill | Source | License | Why it is here and not in skills/ |
+|---|---|---|---|
+| frontend-design-xobotyi | xobotyi/cc-foundry at a9fdff3e3ec6a3e5b8c8a6d2f3f9e7bbc4f408a4, plugins/frontend/skills/frontend-design (the .dev/ folder is left out) | MIT, LICENSE in the folder | Its built-in name is frontend-design, which skills/engineering/ce-frontend-design already uses. The checker treats two skills with one name as a failure, and third-party files stay byte-identical, so it cannot be renamed. |
+
+To make it live, replace ce-frontend-design with it, or adapt it under a new name with credit to the source.

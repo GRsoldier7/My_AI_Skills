@@ -4,7 +4,7 @@ The technical SEO baseline credits AgriciDaniel/claude-seo. The content brief, g
 
 ## AgriciDaniel/claude-seo
 
-[License at 468ed5b](https://github.com/AgriciDaniel/claude-seo/blob/468ed5b0d9e3249394783710e54abb02837e326b/LICENSE)
+[License at f599db7](https://github.com/AgriciDaniel/claude-seo/blob/f599db7b1f4dbc3208ae0991792fc4b52181290a/LICENSE)
 
 MIT License
 

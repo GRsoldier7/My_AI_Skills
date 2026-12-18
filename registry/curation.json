@@ -53,6 +53,10 @@
       "purpose": "Technical, local, schema and AI-search SEO for Aaron's sites (skills/business/seo)",
       "core_cap": 8
     },
+    "email": {
+      "purpose": "Mailbox work: sorting, cleanup, filters, notification mail, delivery of our own mail",
+      "core_cap": 3
+    },
     "homelab-ops": {
       "purpose": "Homelab alerting, runbooks, decision records, ops hygiene",
       "core_cap": 5
@@ -128,8 +132,10 @@
     ],
     "homelab-ops": [
       "alerting-observability-design",
+      "homelab-access-diagnosis",
       "homelab-decision-record",
-      "homelab-runbook-generator"
+      "homelab-runbook-generator",
+      "homelab-safe-change"
     ],
     "product": [
       "pm-create-prd",
@@ -175,7 +181,14 @@
     "skills/core/knowledge-management": "Overlaps personal-productivity and obsidian architects",
     "skills/engineering/obsidian-vault-architect": "Three obsidian architect skills likely overlap",
     "skills/engineering/data-analytics-engine": "Review the reporting scope and external plugin dependencies before selecting it by default.",
-    "skills/business/strategy/business-genius": "Strategic diagnosis overlaps business-plan-architect. Check which workflow owns the decision."
+    "skills/business/strategy/business-genius": "Strategic diagnosis overlaps business-plan-architect. Check which workflow owns the decision.",
+    "skills/business/design/impeccable": "Text only. The upstream launcher downloads and runs a prebuilt program that could not be reviewed, so scripts/ is left out. Overlaps the other design skills in this folder and ce-frontend-design.",
+    "skills/business/design/hallmark": "Text only. Upstream scripts can install themselves, add an edit hook and call a paid image API, and the two large checkers were not read line by line, so scripts/ is left out. Overlaps the other design skills in this folder.",
+    "skills/business/design/unslop": "Credit Damir Sokolovsky (@heydamir) when reusing (CC-BY-4.0). Its scripts were read, not run; they need Playwright and ffmpeg, and story videos carry a visible credit. Overlaps the other design skills in this folder.",
+    "skills/business/design/design-taste-frontend": "Version 1 of the Taste skill (React and Tailwind rules). Asks for 'organic' invented numbers in mock-ups: never use those on a live page.",
+    "skills/business/design/redesign-existing-projects": "Overlaps ce-frontend-design and impeccable. Suggests randomized post dates and realistic invented names and numbers: never use those on a live page.",
+    "skills/business/design/high-end-visual-design": "A fixed style recipe. Its rule that nothing appears without motion conflicts with reduced-motion and speed rules.",
+    "skills/business/design/minimalist-ui": "A fixed style recipe. Pick it only when the brief asks for this look."
   },
   "deprecated": {
     "skills/core/weekly-open-loops-review": "Replaced on 2026-12-16 by project-lead (agents/grok-bot/skills/project-lead), section 5. Kept in place for agents without the bot-team project board; review after the 90-day window, 2027-03-16."
@@ -223,7 +236,8 @@
       "skills": [
         "evidence-before-claims",
         "agent-run-forensics",
-        "history-signal-check"
+        "history-signal-check",
+        "bot-security-check"
       ]
     },
     "hermes-manager": {
@@ -232,14 +246,16 @@
       "skills": [
         "agent-regression-evals",
         "skill-and-prompt-evals",
-        "model-routing"
+        "model-routing",
+        "technical-writing"
       ]
     },
     "hermes-ux": {
       "title": "Hermes UX",
       "purpose": "Grok Bot specialist for the human-facing Hermes console: closeout, preflight, and vault write-after.",
       "skills": [
-        "outcome-effect-closeout"
+        "outcome-effect-closeout",
+        "website-launch-check"
       ]
     },
     "growth-architect": {
@@ -361,13 +377,18 @@
     "consulting-tiered-proposal-sow",
     "design-critique-loop",
     "discovery-call-prep",
+    "email-delivery-check",
+    "email-inbox-triage",
+    "mailbox-cleanup",
     "evidence-before-claims",
     "govcon-bid-no-bid-screening",
     "govcon-proposal-compliance-matrix",
     "govcon-sources-sought-response",
     "history-signal-check",
+    "homelab-access-diagnosis",
     "homelab-decision-record",
     "homelab-runbook-generator",
+    "homelab-safe-change",
     "kaizen-evolution",
     "lead-research-brief",
     "local-seo-audit",
@@ -379,12 +400,20 @@
     "project-lead",
     "renewals-and-alerts-tracker",
     "schema-markup-jsonld",
+    "scroll-film-web-craft",
     "seo-content-brief-aeo",
     "site-design-craft",
     "skill-and-prompt-evals",
     "skill-scout",
     "technical-seo-baseline",
-    "weekly-open-loops-review"
+    "ui-research",
+    "weekly-open-loops-review",
+    "office-documents",
+    "pdf-documents",
+    "technical-writing",
+    "bot-security-check",
+    "federal-spending-lookup",
+    "website-launch-check"
   ],
   "third_party": {
     "skills/core/skill-creator": {
@@ -398,7 +427,7 @@
     },
     "skills/business/seo/seo-agentic": {
       "upstream": "https://github.com/AgriciDaniel/claude-seo",
-      "commit": "468ed5b0d9e3249394783710e54abb02837e326b",
+      "commit": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
       "upstream_path": "skills/seo-agentic",
       "license": "MIT",
       "license_file": "LICENSE.txt",
@@ -439,7 +468,7 @@
       "license": "Apache-2.0",
       "license_file": "LICENSE",
       "imported": "2026-11-26",
-      "files": "all files in the skill folder (byte-identical); LICENSE copied from the repo root"
+      "files": "all files in the skill folder (byte-identical, except one pointer line in references/PARAMETER_VERIFICATION.md that names n8n-operations); LICENSE copied from the repo root"
     },
     "skills/business/growth/offer-and-pricing-review": {
       "upstream": "https://github.com/coreyhaines31/marketingskills",
@@ -485,6 +514,78 @@
       "imported": "2026-11-26",
       "upstream_path": "skills/sales-enablement/SKILL.md; skills/copywriting/SKILL.md",
       "files": "rewritten SKILL.md (not byte-identical); no dedicated upstream case-study skill; LICENSE copied from the repo root; attribution and MIT notice in the skill file"
+    },
+    "skills/business/design/impeccable": {
+      "upstream": "https://github.com/pbakaus/impeccable",
+      "commit": "d86ccff3140ce718af4fd02d4c96bea342c3be19",
+      "upstream_path": "plugin/skills/impeccable",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "SKILL.md, reference/**/*.md (byte-identical); LICENSE and NOTICE.md copied from the repo root; scripts/ not copied, so commands that call the impeccable program do not run from this copy"
+    },
+    "skills/business/design/hallmark": {
+      "upstream": "https://github.com/Nutlope/hallmark",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "upstream_path": "skills/hallmark",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "SKILL.md, LICENSE, references/**/*.md, references/themes/index.json (byte-identical); scripts/, agents/ and the theme preview JPGs not copied"
+    },
+    "skills/business/design/unslop": {
+      "upstream": "https://github.com/heydamir/unslop",
+      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "upstream_path": "skills/unslop",
+      "license": "CC-BY-4.0",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "all files in the skill folder (byte-identical); LICENSE and CITATION.cff copied from the repo root"
+    },
+    "skills/business/design/good-css": {
+      "upstream": "https://github.com/vojtaholik/good-css",
+      "commit": "ed4362f1c371c7b45c10d1007f5dbd8610df5323",
+      "upstream_path": "skills/good-css",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "all files in the skill folder (byte-identical); LICENSE copied from the repo root"
+    },
+    "skills/business/design/design-taste-frontend": {
+      "upstream": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "75dc4f0800180a04b2d097cd9b23b55bb42a362a",
+      "upstream_path": "skills/taste-skill",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "SKILL.md (byte-identical); LICENSE copied from the repo root; folder named after the skill's own name (upstream folder taste-skill); pinned to the first commit that carries the MIT license"
+    },
+    "skills/business/design/redesign-existing-projects": {
+      "upstream": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "75dc4f0800180a04b2d097cd9b23b55bb42a362a",
+      "upstream_path": "skills/redesign-skill",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "SKILL.md (byte-identical); LICENSE copied from the repo root; folder named after the skill's own name (upstream folder redesign-skill); pinned to the first commit that carries the MIT license"
+    },
+    "skills/business/design/high-end-visual-design": {
+      "upstream": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "75dc4f0800180a04b2d097cd9b23b55bb42a362a",
+      "upstream_path": "skills/soft-skill",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "SKILL.md (byte-identical); LICENSE copied from the repo root; folder named after the skill's own name (upstream folder soft-skill); pinned to the first commit that carries the MIT license"
+    },
+    "skills/business/design/minimalist-ui": {
+      "upstream": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "75dc4f0800180a04b2d097cd9b23b55bb42a362a",
+      "upstream_path": "skills/minimalist-skill",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "imported": "2026-12-16",
+      "files": "SKILL.md (byte-identical); LICENSE copied from the repo root; folder named after the skill's own name (upstream folder minimalist-skill); pinned to the first commit that carries the MIT license"
     }
   },
   "reference_sources": {
@@ -605,6 +706,21 @@
     "venture-redteam"
   ],
   "custom": {
+    "skills/email/mailbox-cleanup": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Written for the team with ideas from david-crespo/dotfiles, eugenelim/inkwell and others. Sources, pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/email/email-delivery-check": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Written new for the team from the mail standards and the sender rules of Google, Yahoo and Microsoft. Sources, pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/email/email-inbox-triage": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Adapted for the team from NousResearch/hermes-agent (MIT). Sources, pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
     "skills/business/growth/claims-guardrail-check": {
       "origin": "custom",
       "imported": "2026-11-26",
@@ -630,6 +746,11 @@
       "imported": "2026-12-16",
       "notes": "Rewritten for the team from tartinerlabs/skills and others. Pinned commits, licence and changes are in the skill's CREDITS.md."
     },
+    "skills/business/design/scroll-film-web-craft": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Own method and player, with eight MIT reference texts from emilkowalski/skills and MengTo/Skills. Pinned commits, licences and changes are in the skill's CREDITS.md."
+    },
     "skills/business/strategy/business-empire-architect": {
       "origin": "custom",
       "imported": "2026-12-12",
@@ -639,6 +760,41 @@
       "origin": "custom",
       "imported": "2026-12-12",
       "notes": "Consolidated from Aaron's 'Multi-Gen. Wealth Business Architect by AARON' ChatGPT export (GWSS scoring, wealth vehicles, 30/60/90, generational architecture). Playbooks cleaned of GPT paste wrappers and boilerplate. Drafted by Skills librarian; L1 approval pending."
+    },
+    "skills/core/office-documents": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from NousResearch/hermes-agent and others. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/core/pdf-documents": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from NousResearch/hermes-agent. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/engineering/technical-writing": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from riekelt/technical-writer and github/awesome-copilot. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/core/bot-security-check": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from OWASP/secure-agent-playbook. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/govcon/federal-spending-lookup": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from mgifford/federal-contracting-skills. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/seo/website-launch-check": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from rampstackco/claude-skills. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/design/ui-research": {
+      "origin": "custom",
+      "imported": "2026-12-17",
+      "notes": "Lightly edited copy of emilkowalski/skills, skills/ui-research (MIT). Pinned commit, licence and changes are in the skill's CREDITS.md."
     }
   }
 }
