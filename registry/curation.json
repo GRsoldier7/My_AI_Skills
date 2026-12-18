@@ -132,8 +132,10 @@
     ],
     "homelab-ops": [
       "alerting-observability-design",
+      "homelab-access-diagnosis",
       "homelab-decision-record",
-      "homelab-runbook-generator"
+      "homelab-runbook-generator",
+      "homelab-safe-change"
     ],
     "product": [
       "pm-create-prd",
@@ -382,8 +384,10 @@
     "govcon-proposal-compliance-matrix",
     "govcon-sources-sought-response",
     "history-signal-check",
+    "homelab-access-diagnosis",
     "homelab-decision-record",
     "homelab-runbook-generator",
+    "homelab-safe-change",
     "kaizen-evolution",
     "lead-research-brief",
     "local-seo-audit",
