@@ -345,7 +345,18 @@
       "references/work-sharepoint.md"
     ],
     "skills/business/seo/seo-content-brief-aeo": [],
-    "skills/business/seo/technical-seo-baseline": ["scripts/site_smoke.py"],
+    "skills/business/seo/technical-seo-baseline": [
+      "CREDITS.md",
+      "LICENSE",
+      "references/agent-readiness.md",
+      "references/page-speed.md",
+      "scripts/read_lighthouse.py",
+      "scripts/seo_baseline.py",
+      "scripts/site_smoke.py",
+      "tests/fake_site.py",
+      "tests/test_read_lighthouse.py",
+      "tests/test_seo_baseline.py"
+    ],
     "skills/business/strategy/consulting-tiered-proposal-sow": [],
     "skills/business/strategy/discovery-call-prep": []
   },

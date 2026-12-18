@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Motion cases</title>
+<style>body{font:18px/1.5 sans-serif;margin:40px}section{min-height:90vh}.r{opacity:0;transition:opacity .4s}.r.on{opacity:1}
+@keyframes up{from{opacity:0}}@supports(animation-timeline:view()){.v{animation:up linear both;animation-timeline:view();animation-range:entry}}.dead{opacity:0}</style>
+<section><h1>Three ways text can appear</h1></section><section><p class="r">Shown by a script on scroll.</p></section>
+<section><p class="v">Shown by the scroll position.</p></section><section><p class="dead">This line never appears.</p></section>
+<script>const o=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting&&e.target.classList.add('on')));document.querySelectorAll('.r').forEach(e=>o.observe(e))</script></html>

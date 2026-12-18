@@ -375,6 +375,7 @@
     "code-bug-fix-discipline",
     "cmmc-nist-800-171-readiness",
     "consulting-tiered-proposal-sow",
+    "design-critique-loop",
     "discovery-call-prep",
     "email-delivery-check",
     "email-inbox-triage",
@@ -392,6 +393,7 @@
     "lead-research-brief",
     "local-seo-audit",
     "local-seo-team-project",
+    "measure-and-decide",
     "obsidian-second-brain-wiki",
     "outcome-effect-closeout",
     "output-quality-no-slop",
@@ -400,6 +402,7 @@
     "schema-markup-jsonld",
     "scroll-film-web-craft",
     "seo-content-brief-aeo",
+    "site-design-craft",
     "skill-and-prompt-evals",
     "skill-scout",
     "technical-seo-baseline",
@@ -722,6 +725,26 @@
       "origin": "custom",
       "imported": "2026-11-26",
       "notes": "Custom FTC/FDA/ROSCA claims checklist drafted for Growth Architect. Not adapted from a named upstream SKILL.md. Legal citations are listed in the skill file."
+    },
+    "skills/business/design/site-design-craft": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from GoogleChrome/modern-web-guidance, pbakaus/impeccable and others. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/design/design-critique-loop": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from alchaincyf/huashu-design and others. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/growth/measure-and-decide": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from TerminalSkills/skills and others. Pinned commits, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/business/growth/page-strategy-review": {
+      "origin": "custom",
+      "imported": "2026-12-16",
+      "notes": "Rewritten for the team from tartinerlabs/skills and others. Pinned commits, licence and changes are in the skill's CREDITS.md."
     },
     "skills/business/design/scroll-film-web-craft": {
       "origin": "custom",

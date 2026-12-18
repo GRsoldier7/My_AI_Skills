@@ -1,0 +1,27 @@
+{
+  "colors": {
+    "paper": "#f3f6f1",
+    "ink": "#16231d",
+    "ink-quiet": "#48574f",
+    "line": "#c5cfc6",
+    "action": "#12392b",
+    "on-action": "#ffffff",
+    "spark": "#d3f26a"
+  },
+  "pairs": [
+    ["ink", "paper", "text"],
+    ["ink-quiet", "paper", "text"],
+    ["on-action", "action", "text"],
+    ["spark", "action", "ui"],
+    ["line", "paper", "decor"]
+  ],
+  "type": {
+    "display": { "family": "\"Example Display\", \"Arial Narrow\", sans-serif", "weight": 700, "min": 40, "max": 84, "line": 1.05, "tracking": "-0.025em" },
+    "section": { "family": "\"Example Display\", \"Arial Narrow\", sans-serif", "weight": 700, "min": 32, "max": 54, "line": 1.1, "tracking": "-0.02em" },
+    "item": { "family": "\"Example Text\", Verdana, sans-serif", "weight": 700, "min": 21, "max": 24, "line": 1.25 },
+    "body": { "family": "\"Example Text\", Verdana, sans-serif", "weight": 400, "min": 17, "max": 18, "line": 1.55 },
+    "small": { "family": "\"Example Text\", Verdana, sans-serif", "weight": 400, "min": 15, "max": 15, "line": 1.45 }
+  },
+  "space": [4, 8, 16, 24, 40, 64, 96, 144],
+  "other": { "radius": "4px", "ease-out": "cubic-bezier(0.23, 1, 0.32, 1)" }
+}
