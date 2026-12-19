@@ -32,7 +32,7 @@ The table below is generated from `registry/curation.json` by `python3 scripts/g
 |---|---|---|---|
 | `agent-regression-evals` | core | Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. | [skills/core/agent-regression-evals/SKILL.md](../skills/core/agent-regression-evals/SKILL.md) |
 | `skill-and-prompt-evals` | grok-bot-only | Use when about to propose or apply a new or changed skill, prompt, routine, or model swap, or when asked "is the new version better?". | [agents/grok-bot/skills/skill-and-prompt-evals/SKILL.md](../agents/grok-bot/skills/skill-and-prompt-evals/SKILL.md) |
-| `model-routing` | core | Use before starting any task that spends model tokens, and whenever a task stalls or a result fails review: pick the least-expensive model that reliably completes this kind of task, and escalate on... | [skills/core/model-routing/SKILL.md](../skills/core/model-routing/SKILL.md) |
+| `model-routing` | core | Use before starting any task that spends model tokens, bulk or repetitive work included, and whenever a task stalls or a result fails review. | [skills/core/model-routing/SKILL.md](../skills/core/model-routing/SKILL.md) |
 | `technical-writing` | engineering | Use when writing, updating or reviewing a technical document that people will rely on later: a how-to or setup guide, README, design note or proposal, incident write-up, API or settings reference,... | [skills/engineering/technical-writing/SKILL.md](../skills/engineering/technical-writing/SKILL.md) |
 
 <!-- agent-index:end -->
