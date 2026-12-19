@@ -31,6 +31,7 @@ Where the owner reads the real result, not the settings [SYN]:
 | 6 | Which services are on: SSH, Telnet, FTP, SFTP, rsync | A service that is on and that nobody names a use for |
 | 7 | Recycle bin access | A bin that every user can browse on a folder with private files, where it should be administrators only |
 | 8 | Backup destinations and the never-touch folders | Any account besides the backup's own that can write there |
+| 9 | Scheduled tasks and the user each runs as (Control Panel > Task Scheduler) | A task that runs as root, does not match the pointer file's "Report task" line in every part and is not on its list of other root tasks the owner knows. A root-run task whose script calls a file another account can change. A root-run task on the pointer file's list of other root tasks the owner knows is reported in one line as "known to the owner, text not checked", never as an agreed report task, and under the same first-sight and changed-line rule as the Report task line ([access-without-ssh](access-without-ssh.md), rule 6). A task whose output a bot reads never goes on that list. If a task on that list makes a report you read, it is a finding at rank 6 and that report is "not looked at". Jobs not made in Task Scheduler are not in this look: list them under Not looked at. |
 
 Synology gives the options, not a rule for how wide access should be [not confirmed], so the "call when" column is our own judgement. Say that in the report when the owner asks why.
 
@@ -49,9 +50,11 @@ Call when [ours]:
 - "Map all users to admin" or "Map root to admin" on a folder that holds more than that one client's own files.
 - A rule names a machine that no longer exists.
 
-Narrowing a rule can stop a running service on the client (a backup job, a media library). So the proposal names the client, what it does there, the new rule, and the old rule as the way back. Use `homelab-safe-change` to carry it out.
+Narrowing a rule can stop a running service on the client (a backup job, a media library). So the proposal names the client, what it does there, the new rule, and the old rule as the way back. The owner changes the rule in DSM; you hand over the steps.
 
-## An account for a script or a bot
+## An account for the report task's script
+
+No bot signs in with this account.
 
 The least it needs, assembled from Synology's separate steps [SYN] (there is no single Synology recipe for it [not confirmed]):
 

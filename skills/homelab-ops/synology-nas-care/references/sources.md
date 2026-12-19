@@ -35,7 +35,9 @@ Looked for in Synology's pages on December 18, 2026 and not found. The skill say
 | That a move inside one shared folder is a rename and a move between shared folders is a copy plus delete; that each shared folder is its own subvolume | Marked as our own reasoning and the team's design |
 | An explicit sentence that snapshots do not work on USB drives (a comparison table shows "No") | States only that snapshots need Btrfs shared folders |
 | Whether a delete over SSH or by script goes to the recycle bin | Says to assume it does not |
-| Which accounts can be chosen to run a scheduled task, and any warning about scripts run as root | Says to check on the NAS before building on it |
+| Which accounts can be chosen to run a scheduled task, including whether root can be chosen, and any warning about scripts run as root | Says to check on the NAS before building on it |
+| Which facts on the NAS only root can read (drive health, pool details, snapshot sizes) | Names them as the usual gaps, not as a fact, and promises none of them before a first run shows them; the rules for a root-run report task are our own |
+| What any DSM command-line program does, and whether Permission Inspector shows mount rules | No unsourced command goes into a root text; the owner reads the folder's NFS rules as well |
 | Whether data checksum can be switched on later for an existing shared folder | Proposes no rebuild to get it |
 | The words Hyper Backup uses for a failed or partly finished run, and where its log is in the app | Reports the readout's word as written; anything but success is a call |
 | An instruction from Synology to test a restore | Marked as our own rule, with reasons |

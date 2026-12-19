@@ -53,7 +53,7 @@ NEEDS YOUR CALL (most urgent first)
    B. Leave it. I look again tomorrow morning.
    I suggest A, this evening. I need from you: 1A or 1B.
 
-2. Volume 1 is 87% full (6.1 of 7.0 TB). On February 24 it was 84%.
+2. Volume 1 is 91% full (6.4 of 7.0 TB). On February 24 it was 84%.
    Why it matters: Synology's advice is to stay under 80%; a full volume
    causes errors.
    A. Leave it until call 1 is done. I look again on March 5.
@@ -83,6 +83,6 @@ NOT LOOKED AT
 ## After the answer
 
 - A yes to an option covers that option, once. Read the exact step back before anything happens. A yes given to an older readout lapses when a newer one shows a different state: ask again.
-- A delete, a bin empty, a removed snapshot or backup version, a restore, a repair, a drive swap, a DSM update and a keep-rule change are the owner's own steps: hand over the exact DSM steps. Anything else approved goes through `homelab-safe-change`.
+- A delete, a bin empty, a removed snapshot or backup version, a restore, a repair, a drive swap, a DSM update, a keep-rule change, a quarantine move or move back, and creating, changing, running by hand, switching on or off or deleting any scheduled task, user, group membership, shared folder, folder permission or mount rule are the owner's own steps: hand over the exact DSM steps. Anything else approved that needs DSM's administrator screens is handed over as DSM steps too. Only a step that needs no administrator's rights on the NAS goes through `homelab-safe-change`.
 - A "leave it" gets the look-again date into your notes.
 - No answer is not a yes. Ask once more at the next check, then keep it in the list.
