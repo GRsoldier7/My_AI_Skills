@@ -398,6 +398,7 @@
     "outcome-effect-closeout",
     "output-quality-no-slop",
     "project-lead",
+    "proxmox-guest-care",
     "renewals-and-alerts-tracker",
     "schema-markup-jsonld",
     "scroll-film-web-craft",
@@ -405,6 +406,7 @@
     "site-design-craft",
     "skill-and-prompt-evals",
     "skill-scout",
+    "synology-nas-care",
     "technical-seo-baseline",
     "ui-research",
     "weekly-open-loops-review",
@@ -795,6 +797,16 @@
       "origin": "custom",
       "imported": "2026-12-17",
       "notes": "Lightly edited copy of emilkowalski/skills, skills/ui-research (MIT). Pinned commit, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/homelab-ops/proxmox-guest-care": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the team from the Proxmox VE and Proxmox Backup Server documentation. Sources read, with dates and licence notes, are in the skill's CREDITS.md and references/sources.md."
+    },
+    "skills/homelab-ops/synology-nas-care": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the team from Synology's DSM 7 help and knowledge base pages. Sources read, with dates and licence notes, are in the skill's CREDITS.md and references/sources.md."
     }
   }
 }
