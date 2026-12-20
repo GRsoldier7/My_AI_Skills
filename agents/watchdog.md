@@ -30,7 +30,7 @@ The table below is generated from `registry/curation.json` by `python3 scripts/g
 
 | Skill | Domain | Load it when | Path |
 |---|---|---|---|
-| `evidence-before-claims` | core | Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another... | [skills/core/evidence-before-claims/SKILL.md](../skills/core/evidence-before-claims/SKILL.md) |
+| `evidence-before-claims` | core | Use when about to claim anything is done, fixed, passing, live, sent, verified, or scheduled to run; before sending a report, proposal, audit, or handoff; before quoting a file or web source; befor... | [skills/core/evidence-before-claims/SKILL.md](../skills/core/evidence-before-claims/SKILL.md) |
 | `agent-run-forensics` | core | Use when diagnosing why a bot failed, behaved unexpectedly, or produced wrong results; analyzing patterns across bot sessions; or validating that a bot change fixed a failure. | [skills/core/agent-run-forensics/SKILL.md](../skills/core/agent-run-forensics/SKILL.md) |
 | `history-signal-check` | core | Use when running a daily or weekly read-only check of bot history.jsonl ledgers to detect silent failures: error rate, missed schedules, zero tokens, missing fields, vault loop gaps, usage spikes,... | [skills/core/history-signal-check/SKILL.md](../skills/core/history-signal-check/SKILL.md) |
 | `bot-security-check` | core | Use when asked whether a bot, routine, plugin server (MCP) or a group of bots is safe, or before a bot gets new access: a new tool, account, inbox, routine, webhook or shell right. | [skills/core/bot-security-check/SKILL.md](../skills/core/bot-security-check/SKILL.md) |

@@ -1,14 +1,14 @@
 ---
 name: output-quality-no-slop
 description: >-
-  Use when any bot produces user-facing text: chat replies, reports, proposals,
-  web copy, outreach, emails drafted for Aaron, PR bodies, commit messages, or
-  history lines. Run before sending; also run when asked to edit, tighten, or
-  audit prose for filler, hype, or AI-sounding patterns.
+  Use when any bot produces user-facing text: chat replies, status reports,
+  reports, proposals, web copy, outreach, emails drafted for Aaron, PR bodies,
+  commit messages, or history lines. Run before sending; also run when asked to
+  edit, tighten, or audit prose for filler, hype, or AI-sounding patterns.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   domain-category: grok-bot-team
-  last-reviewed: "2026-11-16"
+  last-reviewed: "2026-12-20"
 ---
 # Output quality: no slop
 
@@ -20,9 +20,21 @@ Aaron's standard: no filler, no bloat, polished and professional. Fact preservat
 2. **No closers.** Cut "Let me know if...", "Happy to help", "I hope this helps", offers to do more. End on the last fact, owner, or next step.
 3. **No filler, no hype.** Every sentence adds a fact, a decision, or an action. Delete anything the reader already has. Delete sentences about the document itself ("the table below shows").
 4. **Plain and exact.** Plain words, active voice, a named actor per sentence. Give exact numbers, dates, and times with a "CT" label, plus a named owner and next step.
-5. **Formatting.** No em dashes, no emoji. Bold only for a real warning or a label the reader scans. Headings only above ~25 lines; those outputs go to a file with a short summary and the path in chat.
+5. **Formatting.** No em dashes, no emoji. Bold only for a real warning or a label the reader scans. Headings only above ~25 lines, except status reports (see below). Long outputs over ~25 lines go to a file with a short summary and the path in chat.
 6. **Uncertainty stays visible.** Mark unverified claims `[VERIFY]` or "unverified". Never smooth doubt with confident prose. Never add a fact so the prose reads better.
 7. **Voice by audience.** Client-facing (web, proposals, outreach): confident, specific, buyer-focused, no superlatives. Internal reports: terse status lines.
+
+## Status reports on finished work
+
+Use when the owner asks for the status of finished work. The owner must be able to act after one read, so use this fixed order and these headings:
+
+1. **Choices needed from you.** Lead with this. A small table: `#`, `Decision`, `My recommendation`. Write "None." if no choice is needed.
+2. **What was done.** Short lines, one per item. Name the result, not the process.
+3. **What was found.** Ordered by priority, most important first. One line per finding, with its owner or next step.
+4. **Limitations.** One line each: what was not checked, what could not be verified, and what is still open.
+5. **Coming up, not started.** Dated items with the owner.
+
+Keep each section short. Do not add sections. Use a table only for the decisions. Put the decisions first even when the work went well, because they gate the next action.
 
 ## Structural tells (cut on one sighting)
 
@@ -34,7 +46,7 @@ Aaron's standard: no filler, no bloat, polished and professional. Fact preservat
 - Sales language: "stunning", "seamless", "world-class", "game-changer".
 - Chatbot residue: "Certainly!", "Great question", "You're right".
 - Knowledge-limit disclaimers and guesses: "as of my last update", "information is limited". Write what the source does not show, or cut.
-- Decorative bold, bold-label bullet lists, headings on short outputs.
+- Decorative bold, bold-label bullet lists, headings on short outputs other than status reports.
 - Re-explaining background the reader wrote or already has. In a reply, give the decision first plus the one fact they lack.
 - Vague declaratives ("the implications are significant"): name the implication.
 
@@ -62,7 +74,8 @@ Code, commands, paths, JSON/YAML, quoted source text, legal or regulatory citati
 - [ ] Numbers, dates, times (CT) exact; owner and next step named?
 - [ ] Unverified items marked `[VERIFY]`; no invented fact?
 - [ ] Every original fact, quote, and citation kept?
-- [ ] Bold and headings only where Rules 5 allows?
+- [ ] Bold and headings only where Rules 5 allows, or the status report order is used?
+- [ ] Status report: decisions first, then done, findings by priority, limitations, coming up?
 - [ ] Over ~25 lines: saved to a file, with path plus short summary in chat?
 - [ ] File output: `slop_check.py` exits 0?
 

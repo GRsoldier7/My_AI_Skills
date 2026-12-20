@@ -28,7 +28,7 @@ The table below is generated from `registry/curation.json` by `python3 scripts/g
 
 | Skill | Domain | Load it when | Path |
 |---|---|---|---|
-| `evidence-before-claims` | core | Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another... | [skills/core/evidence-before-claims/SKILL.md](../skills/core/evidence-before-claims/SKILL.md) |
+| `evidence-before-claims` | core | Use when about to claim anything is done, fixed, passing, live, sent, verified, or scheduled to run; before sending a report, proposal, audit, or handoff; before quoting a file or web source; befor... | [skills/core/evidence-before-claims/SKILL.md](../skills/core/evidence-before-claims/SKILL.md) |
 | `skill-scout` | grok-bot-only | Use when a bot or task has a skill gap, before drafting a skill from scratch, when asked to find, pull or compare the best public agent skills or skill repositories, when asked whether a popular sk... | [agents/grok-bot/skills/skill-scout/SKILL.md](../agents/grok-bot/skills/skill-scout/SKILL.md) |
 | `skill-and-prompt-evals` | core | Use when about to propose or apply a new or changed skill, prompt, routine, or model swap, or when asked "is the new version better?". | [skills/core/skill-and-prompt-evals/SKILL.md](../skills/core/skill-and-prompt-evals/SKILL.md) |
 | `kaizen-evolution` | grok-bot-only | Budgeted self-improvement routine that mines run histories and OpenBot chats for repeated user corrections and tool errors, proposes quoted, quality-gated repo edits, verifies them, and commits onl... | [agents/grok-bot/skills/kaizen-evolution/SKILL.md](../agents/grok-bot/skills/kaizen-evolution/SKILL.md) |

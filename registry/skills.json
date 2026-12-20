@@ -1573,9 +1573,9 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "manual_only": false,
-      "summary": "Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another..."
+      "summary": "Use when about to claim anything is done, fixed, passing, live, sent, verified, or scheduled to run; before sending a report, proposal, audit, or handoff; before quoting a file or web source; befor..."
     },
     {
       "name": "fact-checker",
@@ -1814,9 +1814,9 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manual_only": false,
-      "summary": "Use when any bot produces user-facing text: chat replies, reports, proposals, web copy, outreach, emails drafted for Aaron, PR bodies, commit messages, or history lines."
+      "summary": "Use when any bot produces user-facing text: chat replies, status reports, reports, proposals, web copy, outreach, emails drafted for Aaron, PR bodies, commit messages, or history lines."
     },
     {
       "name": "parallel-execution-strategist",
