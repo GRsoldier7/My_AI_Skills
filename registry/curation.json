@@ -413,7 +413,9 @@
     "technical-writing",
     "bot-security-check",
     "federal-spending-lookup",
-    "website-launch-check"
+    "website-launch-check",
+    "idea-triage-fit-score",
+    "top-level-output-loop"
   ],
   "third_party": {
     "skills/core/skill-creator": {
