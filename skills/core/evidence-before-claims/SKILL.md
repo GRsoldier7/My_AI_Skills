@@ -1,5 +1,5 @@
 ---
-name: openbot-evidence-before-claims
+name: evidence-before-claims
 description: Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another bot's state or that a routine ran; or right before an action that needs the owner's yes (send, publish, merge, delete, pay, install, change access), to check that the yes matches that exact action.
 metadata:
   version: "1.1.0"
@@ -92,7 +92,7 @@ Rules: a number with no source is `Unknown`, never rounded into a `Reported`. A 
 Before sending any file that contains file quotes, run:
 
 ```
-python3 agent-os/scripts/quote_check.py FILE... [--root DIR]
+python3 <agent-os>/scripts/quote_check.py FILE... [--root DIR]
 ```
 
 Exit 1 means a NOT_FOUND or MISSING_FILE. Fix each one (correct the quote or drop it), then rerun until exit 0. LINE_DRIFT is acceptable only after you update the line number to the reported one. Include the summary line in your Verified field.

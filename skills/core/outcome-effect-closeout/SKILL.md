@@ -1,5 +1,5 @@
 ---
-name: openbot-outcome-effect-closeout
+name: outcome-effect-closeout
 description: >-
   Use when any bot starts or finishes a job, or when Chief of Staff assembles the
   weekly Scoreboard: run the four-question preflight before the first action,
@@ -7,13 +7,13 @@ description: >-
   `effect` field to the history line, close with the Shipped/Verified/Effect
   line, and write the vault entry (or log vault none) after.
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   domain-category: core
-  last-reviewed: "2026-11-26"
+  last-reviewed: "2026-12-15"
 ---
 # Outcome-effect closeout
 
-Shared procedure; each bot supplies its metric from the adapter table. Logging rules (tokens_est, cost_est, status, approval_record) live in `openbot-api-first-heavy-work`; follow them and run `history_closeout_check.py` before appending.
+Shared procedure; each bot supplies its metric from the adapter table. Logging rules (tokens_est, cost_est, status, approval_record) live in `api-first-heavy-work`; follow them and run `history_closeout_check.py` before appending.
 
 1. **Baseline first.** Before changing anything, run the adapter command and note metric, value, source command/file, date. Keep it in the working notes; it becomes `effect.before`. No new baseline files unless the bot already keeps one.
 2. **Do the job** under its own skill.

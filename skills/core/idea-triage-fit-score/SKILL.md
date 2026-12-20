@@ -1,5 +1,5 @@
 ---
-name: openbot-idea-triage-fit-score
+name: idea-triage-fit-score
 description: >-
   Use when the owner pastes or forwards a batch of ideas (e.g. a daily
   AI-generated ideas or productivity digest) and wants a second deep look at

@@ -1,5 +1,5 @@
 ---
-name: openbot-api-first-heavy-work
+name: api-first-heavy-work
 description: "Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: run that heavy work directly on the agent's own OpenCode or Claude provider, never a GPT/codex key or the retired scripts/llm.sh, and log real token usage."
 metadata:
   version: "2.0.0"
