@@ -1809,9 +1809,9 @@
       ],
       "origin": "box-mirror",
       "license": "none",
-      "version": "2.0",
+      "version": "2.1",
       "manual_only": false,
-      "summary": "Use before starting any task that spends model tokens, and whenever a task stalls or a result fails review: pick the least-expensive model that reliably completes this kind of task, and escalate on..."
+      "summary": "Use before starting any task that spends model tokens, bulk or repetitive work included, and whenever a task stalls or a result fails review."
     },
     {
       "name": "notebooklm",

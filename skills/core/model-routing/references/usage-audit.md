@@ -32,6 +32,6 @@ _Adapted from: alirezarezvani/claude-skills (llm-cost-optimizer), MIT._
 
 ## Where this meets model routing
 
-"Use a cheaper model" is one fix among several. When the audit names it, the tier table and triggers in the main skill decide which model; the audit only says where to apply it. Do not route money, legal, or high-stakes review work down a tier to save cost; those triggers still hold.
+"Use a cheaper model" is one fix among several. When the audit names it, the catalog route and the triggers in the main skill decide which model; the audit only says where to apply it. Do not route money, legal, or high-stakes review work down a tier to save cost; those triggers still hold.
 
 _Origin: the team's bot-usage-cost-optimizer skill, adapted from alirezarezvani/claude-skills (llm-cost-optimizer), MIT. Folded into model-routing in Dec 2026._
