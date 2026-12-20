@@ -7,7 +7,7 @@ description: >-
   businesses, and what to learn.
 metadata:
   version: "1.0.0"
-  domain-category: grok-bot-team
+  domain-category: core
   last-reviewed: "2026-12-10"
 ---
 # Idea Triage and Fit Score

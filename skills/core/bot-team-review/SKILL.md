@@ -6,7 +6,7 @@ description: >-
   propose changes for approval.
 metadata:
   version: "1.0.1"
-  domain-category: grok-bot-team
+  domain-category: core
   last-reviewed: "2026-12-15"
 ---
 # Bot team review

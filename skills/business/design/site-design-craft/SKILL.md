@@ -88,4 +88,4 @@ Accessibility and speed limits in full belong to `hermes-ui-ux`. If you cannot u
 
 Code is not evidence. Open the page at 1440 x 900 and 390 x 844, one screen at a time, and compare it with `DIRECTION.md`. Is the one bold thing there? Is something on every screen worth its space? Is every doubt from step 2 answered, or on the owner's list? Does any fact appear twice while a question stays open? Press every button and link once. Read each caption beside its picture: does the picture show that?
 
-Then run `design-critique-loop` for the polish and the proof, and website-launch-check before it goes live. Report what you built, what is still a gap and who must fill it, and what you did not check. Publishing and merging stay with the owner.
+Then run `design-critique-loop` for the polish and the proof, and `website-launch-check` before it goes live. Report what you built, what is still a gap and who must fill it, and what you did not check. Publishing and merging stay with the owner.

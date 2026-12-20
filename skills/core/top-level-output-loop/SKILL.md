@@ -7,7 +7,7 @@ description: >-
   revise until it passes, log the score.
 metadata:
   version: "1.0.1"
-  domain-category: grok-bot-team
+  domain-category: core
   last-reviewed: "2026-12-15"
 ---
 # Top-level output loop

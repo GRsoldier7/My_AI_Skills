@@ -3,7 +3,7 @@ name: skill-and-prompt-evals
 description: Use when about to propose or apply a new or changed skill, prompt, routine, or model swap, or when asked "is the new version better?". Builds a small eval set from real history, runs paired trials against the baseline, and gates the change on a decision rule.
 metadata:
   version: "1.0.1"
-  domain-category: grok-bot-team
+  domain-category: core
   last-reviewed: "2026-12-15"
 ---
 

@@ -3,7 +3,7 @@ name: evidence-before-claims
 description: Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another bot's state or that a routine ran; or right before an action that needs the owner's yes (send, publish, merge, delete, pay, install, change access), to check that the yes matches that exact action.
 metadata:
   version: "1.1.0"
-  domain-category: grok-bot-team
+  domain-category: core
   last-reviewed: "2026-12-16"
 ---
 

@@ -89,7 +89,7 @@ Open the key after the answers are in. The new version must win more pairs than 
 
 ## 7. Report
 
-Use the states in [report.md](references/report.md): PASS, FAIL, N/A, WAIVED, UNVERIFIED. A shot you did not take is UNVERIFIED, never PASS. Lead with the verdict, then the three faults with a before and after pair each, then what was not checked. A person decides on the merge. When the page is about to go live, hand over to website-launch-check.
+Use the states in [report.md](references/report.md): PASS, FAIL, N/A, WAIVED, UNVERIFIED. A shot you did not take is UNVERIFIED, never PASS. Lead with the verdict, then the three faults with a before and after pair each, then what was not checked. A person decides on the merge. When the page is about to go live, hand over to `website-launch-check`.
 
 ## Limits
 
