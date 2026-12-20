@@ -3,10 +3,10 @@ name: vault-second-brain-operations
 description: Use on every substantive task of an OpenBot team bot, before and after the work, to read the team's Obsidian second brain (fixed paths first) and write back one lean, verified note or log entry through the vault gateway. Use whenever a task has lasting value, a decision, a fix, a handoff or a deliverable. Not for private health, family or money details in shared notes.
 example-prompt: Before you draft the consulting proposal, check what the vault already says about it. After you finish, write the handoff note.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   domain-category: core
   origin: custom
-  last-reviewed: "2026-12-18"
+  last-reviewed: "2026-12-20"
 ---
 
 # Vault second brain operations
@@ -32,7 +32,8 @@ Write only if all four hold (Notes-Standard section 5):
 
 If it passes:
 - **Standalone note** (decision, fix, handoff, deliverable, lesson): create it with `doNotOverwrite` in its home folder from your bot map, filename `YYYYMMDD_PascalCaseTitle.md`, full frontmatter (type, created, updated, agent, status, confidence, sources, lane; `project`, `review_by` when needed). Read it back.
-- **Log entry** (once per finished piece of work): append to the current log part with `"mode":"append"`. Send only the new text, starting with `## YYYY-MM-DD HH:MM CT - <Bot name> - <topic> [type]`, then Date, Agent, Topic, What, Outcome, Confidence, Links, Next. Read back.
+- **Log entry** (once per finished piece of work): read the current log part first (section 5 shows how to read the text), then append with `"mode":"append"`. Send only the new text, starting with `## YYYY-MM-DD HH:MM CT - <Bot name> - <topic> [type]`, then Date, Agent, Topic, What, Outcome, Confidence, Links, Next. Read back.
+- If a write must replace a whole existing note, read it first and include all earlier text in the new content, so no earlier entry is lost.
 - If nothing passes, write nothing. Log `vault: read` only.
 
 ## 4. Record it
@@ -41,6 +42,7 @@ Your `history.jsonl` line must say what you actually did in the `vault` field: `
 ## 5. Gateway rules
 - Call: POST JSON to your vault gateway webhook URL (`<vault-gateway-webhook-url>`, set by the team owner) with `Content-Type: application/json` and header `X-Vault-Key`. Read the key from the file path that `openbot.list_api_keys` gives for `VAULT_GATEWAY_KEY`. Never print it. If it is missing, ask Eng · Root, never Aaron in chat.
 - Actions: `list_files` (prefix, maxKeys), `read_file` (20 KB max, longer reads truncate), `get_file_metadata`, `upload_file` (18 KB max; create-only unless `mode` is `append` or `ifMatch` applies). There are no deletes.
+- Reading a note: the note text is the top-level `content` field of the parsed response body, not under `result`. Use `json.loads(body)["content"]` and check that the key exists before using it. Reading the wrong field raises a KeyError and the write that follows fails, so stop and fix the field name rather than writing.
 - Updates in place: only `98_Agents/Bot-Health.md`, `98_Agents/Gap-Check.md` and `98_Agents/Hermes-Grokbot-Audit.md`, with `ifMatch` from a fresh etag.
 - Never edit a note another owner wrote without that owner's yes. Corrections are a new superseding note.
 - Never delete anything. Deletes need Aaron's yes for each file.
@@ -52,6 +54,7 @@ Your `history.jsonl` line must say what you actually did in the `vault` field: `
 ## 7. Checks before you finish
 - [ ] Read path used, not guessed.
 - [ ] Value test passed, or nothing written and `vault: read` logged.
+- [ ] Current note read and its `content` field checked before any rewrite or append.
 - [ ] Each write read back.
 - [ ] No secret, no personal detail in a shared lane.
 - [ ] History line `vault` field matches what you did.
