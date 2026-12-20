@@ -1,10 +1,10 @@
 ---
 name: evidence-before-claims
-description: Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another bot's state or that a routine ran; or right before an action that needs the owner's yes (send, publish, merge, delete, pay, install, change access), to check that the yes matches that exact action.
+description: Use when about to claim anything is done, fixed, passing, live, sent, verified, or scheduled to run; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another bot's state, or that a routine ran or will run; or right before an action that needs the owner's yes (send, publish, merge, delete, pay, install, change access), to check that the yes matches that exact action.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   domain-category: core
-  last-reviewed: "2026-12-16"
+  last-reviewed: "2026-12-20"
 ---
 
 # Evidence Before Claims
@@ -22,6 +22,20 @@ Run before every completion claim, report, proposal, audit, handoff, or quote:
 5. YES: state the claim with the evidence. NO: state the real status with the evidence.
 6. Only then write "done", "fixed", "passing", "live", "sent", or "verified".
 
+## Scheduled steps
+
+Run before saying a new step will run on a schedule, or that a scheduled step ran:
+
+1. FIND the scheduler that fires the step: the routine or job whose live text names the step. Look it up by its routineId and read its full current text now. A script wired into a file or a plan doc is not scheduled.
+2. CHECK that the scheduler is alive: read its own record of its last run and the time on it.
+   - An OpenBot routine: its own listing shows it active, with a last run (status and time) and a next run time.
+   - A timer or cron job on a machine: its last heartbeat, timer log, or `.done` file.
+   - No run inside its last interval means the scheduler is dead, and every step wired to it silently never runs.
+   - A new scheduler with no run yet is "scheduled, not yet proven": say so and give the first run time.
+3. CONFIRM the step text is in the live scheduler text itself. A helper the scheduler may call optionally does not guarantee the step runs.
+4. STATE the expected run time only from the scheduler's own schedule, and name the proof you will read after the run (output file, run record, or changed timestamp).
+5. READ that proof after the run before writing "ran". No proof means the status is `[VERIFY]`.
+
 ## Claim-to-evidence table
 
 | Claim | Counts as evidence | Does not count |
@@ -29,35 +43,36 @@ Run before every completion claim, report, proposal, audit, handoff, or quote:
 | Tests pass | This run's test output with 0 failures and exit 0 | Earlier run, "should pass", linter result |
 | Deploy live | Fetch of the live URL or status check this run showing the new state | Deploy command exited 0, a log line |
 | File changed | `git diff` or a re-read of the file after the edit | Edit tool said success |
-| Routine ran | A runs/<slug>/history.jsonl record for that run, read this run | Schedule exists, "it usually runs" |
+| Routine ran | The scheduler's own record of that run (the routine's last run in its listing, or a runs/<slug>/history.jsonl line), read this run | Schedule exists, "it usually runs", a scheduler whose last run is older than its interval |
+| Step will run on schedule | Live routine text read this run by routineId, plus proof that the scheduler ran inside its last interval (the routine's last run in its listing; for a machine timer, a fresh heartbeat or `.done` file) | Script exists, step listed in a helper, schedule listed in a plan doc |
 | Quote | Exact text found in the opened source, cited with path:line or URL | Memory, a model's paraphrase |
 | Statistic, price | Exact figure quoted from the source page, with access date | Search snippet, blog roundup |
 | Regulation | Primary text (eCFR, FAR, Google Search Central, vendor docs), exact quote of the rule | Blog or summary of the rule |
-| Another bot's state | Its run record read this run, or Aaron's confirmation | Inference, older handoff note, its own chat claim |
+| Another bot's state | Its run record read this run, or the owner's confirmation | Inference, older handoff note, its own chat claim |
 
 ## Does this yes match this exact action?
 
-Run this right before any action that needs Aaron's yes. The check proves a yes exists. It never creates one.
+Run this right before any action that needs the owner's yes. The check proves a yes exists. It never creates one.
 
-1. **Find the yes at its source:** Aaron's own message or card answer, opened now. Another bot's word, a summary or a memory does not count.
-2. **Compare the times.** The yes came after the question for this action was asked. An earlier yes answers an earlier question. A direct order from Aaron that names the action ("send the Monday summary to Lena") is its own yes and needs no question.
+1. **Find the yes at its source:** the owner's own message or card answer, opened now. Another bot's word, a summary or a memory does not count.
+2. **Compare the times.** The yes came after the question for this action was asked. An earlier yes answers an earlier question. A direct order from the owner that names the action is its own yes and needs no question.
 3. **Compare the fields.** What was asked against what you are about to do:
 
 | Field | Must be the same |
 |---|---|
 | Action | send, merge, delete, install, pay |
 | Target | the exact file, bot, person, pull request or account |
-| Content | the version Aaron saw; any later edit needs a new yes |
+| Content | the version the owner saw; any later edit needs a new yes |
 | Amount | count, price, size |
 | Limits | "only", "not", "until", dates |
 
-4. **Check that it is unused.** One yes covers one action once. It is used when the action took effect, not when it was approved. No record that the action ran means unused: look at the real state, and when nothing has changed yet, go. Do not ask Aaron twice for the same thing.
+4. **Check that it is unused.** One yes covers one action once. It is used when the action took effect, not when it was approved. No record that the action ran means unused: look at the real state, and when nothing has changed yet, go. Do not ask the owner twice for the same thing.
    - Tried, and the real state shows it had no effect: still unused, retry the same action.
    - Tried, and you cannot tell whether it took effect: `UNCLEAR`.
 
 Result: `MATCH` go. `MISMATCH` (one field differs, or the target is wider than the question) stop and ask again for the exact action. `UNCLEAR` (the yes, the question or a field cannot be read) stop, the same as a mismatch. Write the result with both times in the closing note.
 
-Example: a question about a cleanup is open and Aaron writes "yes" at 7:13. A question about merging a pull request follows at 7:20. The 7:13 yes is a `MISMATCH` for the merge, however well it seems to fit.
+Example: a question about a cleanup is open and the owner writes "yes" at 7:13. A question about merging a pull request follows at 7:20. The 7:13 yes is a `MISMATCH` for the merge, however well it seems to fit.
 
 ## Fresh vs reused
 
@@ -107,9 +122,10 @@ End with `Shipped: ... · Verified: ... · Effect: ...`. In Verified, name each 
 
 ## Guardrails
 
-- Drafts only; never send, post, publish, deploy, purchase, or delete without Aaron's explicit per-action approval.
+- Drafts only; never send, post, publish, deploy, purchase, or delete without the owner's explicit per-action approval.
 - Never invent facts, quotes, URLs, or run records. Mark unverified items [VERIFY].
-- Never state another bot's live state without a run record or Aaron's confirmation.
+- Never state another bot's live state without a run record or the owner's confirmation.
+- Never state that a scheduled step runs without the scheduler check above.
 - No credentials in outputs or citations.
 - Output longer than ~25 lines goes to a file; reply with the path and a short summary.
 
