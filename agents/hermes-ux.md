@@ -30,7 +30,7 @@ The table below is generated from `registry/curation.json` by `python3 scripts/g
 
 | Skill | Domain | Load it when | Path |
 |---|---|---|---|
-| `outcome-effect-closeout` | grok-bot-only | Use when any bot starts or finishes a job, or when Chief of Staff assembles the weekly Scoreboard: run the four-question preflight before the first action, record a baseline before the change, re-m... | [agents/grok-bot/skills/outcome-effect-closeout/SKILL.md](../agents/grok-bot/skills/outcome-effect-closeout/SKILL.md) |
+| `outcome-effect-closeout` | core | Use when any bot starts or finishes a job, or when Chief of Staff assembles the weekly Scoreboard: run the four-question preflight before the first action, record a baseline before the change, re-m... | [skills/core/outcome-effect-closeout/SKILL.md](../skills/core/outcome-effect-closeout/SKILL.md) |
 | `website-launch-check` | seo | Use before a website or page goes live and again right after: a quick check after each deploy, a full check of a new or changed page, or a before and after comparison of a redesign, move or CMS cha... | [skills/business/seo/website-launch-check/SKILL.md](../skills/business/seo/website-launch-check/SKILL.md) |
 
 <!-- agent-index:end -->

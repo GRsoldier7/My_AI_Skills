@@ -84,3 +84,11 @@ Every old path is a relative compatibility symlink to its new path, under the sa
 Eleven skills that still lived only in the top-level `strategy/`, `legal-financial/` and `growth/` folders moved to `skills/business/<domain>/<name>/`: ai-agentic-specialist, business-genius, case-study-draft, consulting-tiered-proposal-sow, decision-toolkit, discovery-call-prep, lead-research-brief, market-intelligence (strategy); renewals-and-alerts-tracker (legal-financial); lead-magnet-spec, offer-and-pricing-review (growth).
 
 Each old path is now a compatibility symlink to its new path, on the same 90-day schedule as the earlier moves (until 2027-02-16). `registry/moved.json` lists every old path. The five top-level domain folders now hold only these links.
+
+## 2026-12-20: seven team skills moved from the fenced tree to `skills/core/`
+
+Seven skills moved from `agents/grok-bot/skills/<name>/` to `skills/core/<name>/`, under the same names: api-first-heavy-work, bot-team-review, evidence-before-claims, idea-triage-fit-score, outcome-effect-closeout, skill-and-prompt-evals, top-level-output-loop. Every OpenBot team bot uses them, so they are no longer specific to one runtime. The "Destinations" table above shows where the November move put five of them; this section replaces it for those five.
+
+The five that had a compatibility symlink in `skills/grok-bot-team/` keep it. Each link now points to the `skills/core/` path, and `registry/moved.json` lists the same target. The 90-day schedule is unchanged (until 2027-02-16). idea-triage-fit-score and top-level-output-loop never had an old path, so they have no link.
+
+These seven still name the team's `agent-os` scripts and run ledgers. They are in no install set; install one by name only where that tooling exists.
