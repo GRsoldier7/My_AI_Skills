@@ -72,6 +72,14 @@
     "design": {
       "purpose": "Website and interface design: direction, layout, type, color, motion, review (skills/business/design)",
       "core_cap": 5
+    },
+    "home": {
+      "purpose": "Home care and home projects: photos, fault finding, plans, quotes, upkeep, recalls",
+      "core_cap": 5
+    },
+    "health": {
+      "purpose": "Health information, not medical advice: claim checks, home measurements, labels, recalls, travel, care and billing",
+      "core_cap": 5
     }
   },
   "core": {
