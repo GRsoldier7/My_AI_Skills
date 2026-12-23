@@ -15,6 +15,22 @@ Cut bot and routine usage substantially without losing value. Draft a plan; chan
    - Dedupe and batch: merge overlapping routines and share fetched data.
 6. **Cost controls for new automation:** per-routine budget caps (alert at 80%, stop at 100%), iteration and time limits, graceful degradation (smaller model, then cache, then queue, then pause and notify).
 
+## Find which bot is using up the low-cost plan
+
+Run this before you blame a bot or propose a model change.
+
+1. **Read the plan's meter** and note the time of the reading and when the period started.
+2. **Add up the use for the same period** from the sources that hold it: OpenCode's own session log and the helper's `calls.jsonl`. The script reads both and changes nothing:
+   `python3 scripts/go_usage.py --db <OpenCode session database> --calls <the helper's calls.jsonl> --since <start, ISO with zone> --until <end> --meter-from <start %> --meter-to <end %>`
+   Do not rank bots from OpenBot's usage table alone, because it misses sub-agent and other use and can show a small part of a bot's real share.
+3. **Check the total against the meter.** If most of the movement is explained, name the largest users with their points. If a large part is not, look for the missing source first and name no culprit.
+4. **Before you propose another model, compare its fast and standard versions** on price and on monthly allowance, because points are cost divided by that model's own allowance, so both count:
+   `points = list-price cost / the model's monthly allowance x 100`
+   Work it out on the bot's real tokens. If the standard version does the same work for far fewer points and speed does not matter to the job, propose that before a different model.
+5. **Get the owner's yes, switch, then read the meter again** after the bot's next normal run.
+
+Limits of the script: it ignores time-of-day prices, the helper's calls carry no cached count, and free models are listed but not counted in points.
+
 ## Output
 ```
 # Cost Optimization Plan

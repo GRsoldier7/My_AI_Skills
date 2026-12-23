@@ -20,7 +20,7 @@ metadata:
   version: "2.1"
   domain-category: core
   adjacent-skills: api-first-heavy-work, skill-and-prompt-evals, failure-recovery
-  last-reviewed: "2026-12-19"
+  last-reviewed: "2026-12-22"
 ---
 
 # Model Routing (2.1)
@@ -124,7 +124,7 @@ One message that stands alone: the goal and the full question; the facts and exc
 
 ## 8. Heavy work and cost review
 
-Substantive drafting, research, analysis and code drafts follow `api-first-heavy-work`: cheapest route that passes first. The retired team script (`scripts/llm.sh`) is not used. For the whole monthly bill, run the usage audit in `references/usage-audit.md` and deliver a plan; change nothing without approval.
+Substantive drafting, research, analysis and code drafts follow `api-first-heavy-work`: cheapest route that passes first. The retired team script (`scripts/llm.sh`) is not used. For the whole monthly bill, run the usage audit in `references/usage-audit.md` and deliver a plan; change nothing without approval. When the low-cost plan runs down faster than expected, follow "Find which bot is using up the low-cost plan" in the same file before you name a bot or propose another model.
 
 ## Output
 
