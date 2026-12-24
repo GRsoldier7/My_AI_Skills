@@ -446,7 +446,7 @@
     },
     "skills/core/unlazy": {
       "upstream": "https://github.com/Leonxlnx/unlazy",
-      "commit": "16671491f6679ad9378f52604d3bc2415b4120c7",
+      "commit": "3abcc662f80b8b16cb98aad7a8aaeec50b978ad4",
       "upstream_path": ".",
       "license": "MIT",
       "license_file": "LICENSE",
@@ -545,7 +545,7 @@
     },
     "skills/business/design/unslop": {
       "upstream": "https://github.com/heydamir/unslop",
-      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "commit": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
       "upstream_path": "skills/unslop",
       "license": "CC-BY-4.0",
       "license_file": "LICENSE",
