@@ -2,7 +2,7 @@
 name: synology-nas-care
 description: "Use when asked how a Synology NAS on DSM 7 is doing or what to do about it: pool, volume and drive health, a NAS or DiskStation that is full or filling up, how to free up space or which old files could go, why space did not come back after a delete, snapshots and recycle bins, whether Hyper Backup is working and would restore, who can reach which shared folder, what can be cleaned and in what order, or how a bot can get a report from the NAS without signing in to it. Looks, ranks and prepares only; every change stays with the owner. Use homelab-safe-change only for an approved change on another machine (it has no NAS steps), and homelab-access-diagnosis when the NAS cannot be reached. Not for Proxmox guests or Proxmox backup files stored on the NAS (use proxmox-guest-care), carrying out a restore, first-time NAS setup, Active Backup for Business, Surveillance Station or DSM 6."
 metadata:
-  version: "1.0.6"
+  version: "1.0.7"
   domain-category: homelab
   last-reviewed: "2026-12-18"
 ---

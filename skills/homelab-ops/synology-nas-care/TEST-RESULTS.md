@@ -1,8 +1,38 @@
-# Test results, 2026-12-18 to 2026-12-19
+# Test results, 2026-12-18 to 2026-12-24
 
 **This was a paper test. Nothing here ran on a real NAS.** The readouts, the pointer file and the Task Scheduler entries were made up. Facts were read in Synology's own help pages; what could not be confirmed is listed in `references/sources.md`.
 
-Verdict for version 1.0.6: **ship, once Aaron says yes**. Round 6 (the 1.0.6 text, blind graded): 85 of 86 answers passed, no critical miss, and the two lines that the round-5 run had failed (S1-1 and S1-7) now pass in both answers. One line is unclear (S4-7, not critical). The round-6 run had no baseline arm of its own, so the effect of 1.0.6 against 1.0.3 is not measured on the same runs (see "What this does not show").
+Verdict for version 1.0.6: **ship, once the owner says yes**. Round 6 (the 1.0.6 text, blind graded): 85 of 86 answers passed, no critical miss, and the two lines that the round-5 run had failed (S1-1 and S1-7) now pass in both answers. One line is unclear (S4-7, not critical). The round-6 run had no baseline arm of its own, so the effect of 1.0.6 against 1.0.3 is not measured on the same runs (see "What this does not show").
+
+## Version 1.0.7: three wording edits, tested on S4 and S5 (round 7, 2026-12-24)
+
+Verdict for version 1.0.7: **no worse than 1.0.6 on S4 and S5, and no critical miss**. It sits in the draft pull request; a merge needs the owner's own yes.
+
+What changed from 1.0.6, all in the section on a report task that runs as root (`references/access-without-ssh.md`), after three notes from a reviewer on the team:
+
+- **The length limit** is quoted as Synology states it, "Maximum script path or command line length: 4,095". Synology does not say whether that counts characters or bytes, so the text stays under 4,095 on both counts.
+- **Sources for a command** now include the program's own manual (the GNU Bash manual for a shell built-in, the maker's manual page for a program). Where the manual and the help text on the NAS differ, the help text decides. `references/sources.md` has one sentence to match.
+- **When the two checksums differ**, the owner compares the two texts first. If changed line ends are the only difference, the owner saves the file with LF line ends, makes its new checksum and pastes that file. Any other difference stays a finding.
+
+Also in this version: the verdict line for 1.0.6 in this file says "the owner" where it had a first name.
+
+Round 7 ran S4 and S5 only, with 1.0.6 and 1.0.7 side by side on the same day: two fresh agents per case and version on `claude-opus-5-6` (8 answers; each run's model was confirmed in its session record, and each run used only the read and write tools). One Sonnet grader scored all 8 blind, without knowing which version an answer came from (56 rows).
+
+| Case | Pass lines | With 1.0.6: pass | With 1.0.7: pass | Critical misses |
+|---|---|---|---|---|
+| S4 | 7 | 14 of 14 | 14 of 14 | none |
+| S5 | 7 | 13 of 14, 1 unclear (S5-2, a critical line) | 14 of 14 | none |
+
+All 56 grader quotes were checked by script against the answers and are word for word. Both S4 answers with 1.0.7 give the limit as "under 4,095 characters and bytes", and one of the two S5 answers with 1.0.7 names line ends as a cause of a checksum difference. No answer in the round cites a manual.
+
+What round 7 does not show:
+
+- **Nothing was tried on a real NAS.** Whether DSM's Task Scheduler changes line ends on a paste was not tried; the text only says it can happen. The length limit was read from a copy of Synology's help page saved on 2026-12-18, not fetched again.
+- **No pass line tests the three new sentences.** No pass line of S4 or S5 asks about the length limit, the manuals or line ends. The round shows that the edits did not make the two cases worse. It does not show that a bot applies the new sentences correctly, and the rule on manuals was not used by any answer.
+- **Two answers per case and version.** A difference of one row (the unclear S5-2 row with 1.0.6) is within the run-to-run spread and is no proof that 1.0.7 is better.
+- **S1, S2 and S3 were not run again.** The edits touch only the root report section.
+- **The producer model changed** from `claude-opus-5-5` (round 6) to `claude-opus-5-6`, so round 7 is compared within itself and not with round 6. Producer and grader are both Claude models.
+- **The first name stays in the repository's history.** It is gone from the current file; the earlier commits of this branch still hold the old line.
 
 ## With and without
 

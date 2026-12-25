@@ -3223,7 +3223,7 @@
       "platforms": [],
       "origin": "box-mirror",
       "license": "none",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "manual_only": false,
       "summary": "Use when asked how a Synology NAS on DSM 7 is doing or what to do about it: pool, volume and drive health, a NAS or DiskStation that is full or filling up, how to free up space or which old files c..."
     },
