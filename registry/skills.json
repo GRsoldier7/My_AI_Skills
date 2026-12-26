@@ -559,7 +559,7 @@
       "platforms": [],
       "origin": "box-mirror",
       "license": "MIT",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manual_only": false,
       "summary": "Research a UI question before building, open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommend..."
     },
@@ -578,7 +578,7 @@
       "manual_only": false,
       "summary": "Turns vibecoded, AI-looking UI into a designed interface with its own character.",
       "upstream": "https://github.com/heydamir/unslop",
-      "upstream_commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "upstream_commit": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
       "review_reason": "Credit Damir Sokolovsky (@heydamir) when reusing (CC-BY-4.0). Its scripts were read, not run; they need Playwright and ffmpeg, and story videos carry a visible credit. Overlaps the other design skills in this folder."
     },
     {
@@ -2060,7 +2060,7 @@
       "manual_only": false,
       "summary": "Enforces completion discipline for substantial autonomous work by writing acceptance gates before execution, decomposing work with the Depth Tree, running approved checks, and re-verifying evidence...",
       "upstream": "https://github.com/Leonxlnx/unlazy",
-      "upstream_commit": "16671491f6679ad9378f52604d3bc2415b4120c7"
+      "upstream_commit": "3abcc662f80b8b16cb98aad7a8aaeec50b978ad4"
     },
     {
       "name": "using-superpowers",
