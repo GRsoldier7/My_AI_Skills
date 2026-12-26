@@ -423,7 +423,15 @@
     "federal-spending-lookup",
     "website-launch-check",
     "idea-triage-fit-score",
-    "top-level-output-loop"
+    "top-level-output-loop",
+    "activepieces-sample-workflow-builds",
+    "concise-architecture-plans",
+    "github-pr-watch-checks",
+    "gmail-filter-and-label-routing",
+    "lossless-disk-cleanup-with-archives",
+    "bot-avatar-icon-design",
+    "premium-business-website-design",
+    "sam-gov-notice-lookup-and-pull"
   ],
   "third_party": {
     "skills/core/skill-creator": {
@@ -810,6 +818,46 @@
       "origin": "custom",
       "imported": "2026-12-18",
       "notes": "Written for the OpenBot team: read and write the shared second-brain vault through its gateway. The gateway URL is a placeholder; the team's bot map is kept private."
+    },
+    "skills/engineering/activepieces-sample-workflow-builds": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/engineering/concise-architecture-plans": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/engineering/github-pr-watch-checks": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/email/gmail-filter-and-label-routing": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/homelab-ops/lossless-disk-cleanup-with-archives": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/business/design/bot-avatar-icon-design": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/business/design/premium-business-website-design": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/business/govcon/sam-gov-notice-lookup-and-pull": {
+      "origin": "custom",
+      "imported": "2026-12-26",
+      "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
     }
   }
 }
