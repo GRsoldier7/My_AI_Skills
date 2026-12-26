@@ -8,7 +8,7 @@ description: >-
   line, and write the vault entry (or log vault none) after.
 metadata:
   version: "1.1.1"
-  domain-category: grok-bot-team
+  domain-category: core
   last-reviewed: "2026-12-15"
 ---
 # Outcome-effect closeout
@@ -30,7 +30,7 @@ Shared procedure; each bot supplies its metric from the adapter table. Logging r
 ## Adapter table (measurable today)
 | Bot | Metrics and sources |
 |---|---|
-| Foundry | verify checks: `python3 -B /data/OpenBot/Shared/agent-os/scripts/no_regress.py check` ("N verify checks"); drift findings: nightly report `runs/health/<date>.md`; kaizen reverts: `git -C /data/OpenBot/Shared/agent-os log --since=7.days --grep=revert --oneline \| wc -l`; cost: that run's ledger lines |
+| Foundry | verify checks: `python3 -B agent-os/scripts/no_regress.py check` ("N verify checks"); drift findings: nightly report `runs/health/<date>.md`; kaizen reverts: `git -C agent-os log --since=7.days --grep=revert --oneline \| wc -l`; cost: that run's ledger lines |
 | Chief of Staff | weekly Scoreboard row per bot from latest `effect`; missing list per step 6 |
 | Optimizer | per-bot usage share and tokens from ledger/usage, before vs after each Wednesday tweak; 7-day history counts by status and ok-with-redirect (via checker); no_regress PASS/FAIL pre and post; FAIL means roll back the tweak and log it |
 | Code Cheese | read-only host commands named in the job: `df -h` used/free on the target host, `uptime` load, active alerts via `amtool alert query \| wc -l` or the alert digest count, router spend from its own report, test pass count |

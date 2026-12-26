@@ -4,7 +4,7 @@ Grok Bot is a team of specialist bots on one Linux box. Skills live in `/home/bo
 
 ## How it loads skills
 
-Skills load on demand from `/home/box/agent-data/workflows`. The 13 fenced skills in `agents/grok-bot/skills/` are not portable. They depend on the box roster and lanes, agent-os scripts such as `scripts/llm.sh`, `history.jsonl` ledgers, and approvals files.
+Skills load on demand from `/home/box/agent-data/workflows`. The 6 fenced skills in `agents/grok-bot/skills/` are not portable. They depend on the box roster and lanes, agent-os scripts such as `scripts/llm.sh`, `history.jsonl` ledgers, and approvals files.
 
 Restore a fenced skill by copying `agents/grok-bot/skills/<name>/` into `/home/box/agent-data/workflows/<name>/`. Do this only with Aaron's yes for that skill. Foundry applies the change and runs CI.
 
@@ -28,9 +28,9 @@ The table below is generated from `registry/curation.json` by `python3 scripts/g
 
 | Skill | Domain | Load it when | Path |
 |---|---|---|---|
-| `evidence-before-claims` | grok-bot-only | Use when about to claim anything is done, fixed, passing, live, sent, or verified; before sending a report, proposal, audit, or handoff; before quoting a file or web source; before stating another... | [agents/grok-bot/skills/evidence-before-claims/SKILL.md](../agents/grok-bot/skills/evidence-before-claims/SKILL.md) |
+| `evidence-before-claims` | core | Use when about to claim anything is done, fixed, passing, live, sent, verified, or scheduled to run; before sending a report, proposal, audit, or handoff; before quoting a file or web source; befor... | [skills/core/evidence-before-claims/SKILL.md](../skills/core/evidence-before-claims/SKILL.md) |
 | `skill-scout` | grok-bot-only | Use when a bot or task has a skill gap, before drafting a skill from scratch, when asked to find, pull or compare the best public agent skills or skill repositories, when asked whether a popular sk... | [agents/grok-bot/skills/skill-scout/SKILL.md](../agents/grok-bot/skills/skill-scout/SKILL.md) |
-| `skill-and-prompt-evals` | grok-bot-only | Use when about to propose or apply a new or changed skill, prompt, routine, or model swap, or when asked "is the new version better?". | [agents/grok-bot/skills/skill-and-prompt-evals/SKILL.md](../agents/grok-bot/skills/skill-and-prompt-evals/SKILL.md) |
+| `skill-and-prompt-evals` | core | Use when about to propose or apply a new or changed skill, prompt, routine, or model swap, or when asked "is the new version better?". | [skills/core/skill-and-prompt-evals/SKILL.md](../skills/core/skill-and-prompt-evals/SKILL.md) |
 | `kaizen-evolution` | grok-bot-only | Budgeted self-improvement routine that mines run histories and OpenBot chats for repeated user corrections and tool errors, proposes quoted, quality-gated repo edits, verifies them, and commits onl... | [agents/grok-bot/skills/kaizen-evolution/SKILL.md](../agents/grok-bot/skills/kaizen-evolution/SKILL.md) |
 | `chief-of-staff-intake-routing` | grok-bot-only | Use when a new request arrives that should go to a specialist bot, spans several bots and needs sequencing, or someone asks who owns something or what its status is. | [agents/grok-bot/skills/chief-of-staff-intake-routing/SKILL.md](../agents/grok-bot/skills/chief-of-staff-intake-routing/SKILL.md) |
 | `govcon-sources-sought-response` | grok-bot-only | Use when a federal sources sought notice or RFI (market research) screened SHAPE or better needs a response: checklist, notice-fact check, proof-point matrix, set-aside compliance, response draft,... | [agents/grok-bot/skills/govcon-sources-sought-response/SKILL.md](../agents/grok-bot/skills/govcon-sources-sought-response/SKILL.md) |
@@ -45,12 +45,7 @@ Fenced Grok Bot-only skills (not portable):
 
 | Skill | Load it when | Path |
 |---|---|---|
-| `api-first-heavy-work` | Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: run that heavy work directly on the agent's own OpenCode or Claude provider, ne... | [agents/grok-bot/skills/api-first-heavy-work/SKILL.md](../agents/grok-bot/skills/api-first-heavy-work/SKILL.md) |
-| `bot-team-review` | Use when asked to review, audit, or check in on a team of bots: inspect each bot's purpose and recent work, catch duplicate ownership or gaps, and propose changes for approval. | [agents/grok-bot/skills/bot-team-review/SKILL.md](../agents/grok-bot/skills/bot-team-review/SKILL.md) |
 | `hermes-ui-ux` | Reusable UI/UX skill for agent-os: WCAG 2.2 AA hard gates, Core Web Vitals via web-perf (LCP <=1.8s, INP <=100ms, CLS <=0.05, Lighthouse >=99 desktop), complete UI states, streaming/SSE resilience,... | [agents/grok-bot/skills/hermes-ui-ux/SKILL.md](../agents/grok-bot/skills/hermes-ui-ux/SKILL.md) |
-| `idea-triage-fit-score` | Use when the owner pastes or forwards a batch of ideas (e.g. a daily AI-generated ideas or productivity digest) and wants a second deep look at what, if anything, to implement in the lab, automatio... | [agents/grok-bot/skills/idea-triage-fit-score/SKILL.md](../agents/grok-bot/skills/idea-triage-fit-score/SKILL.md) |
-| `outcome-effect-closeout` | Use when any bot starts or finishes a job, or when Chief of Staff assembles the weekly Scoreboard: run the four-question preflight before the first action, record a baseline before the change, re-m... | [agents/grok-bot/skills/outcome-effect-closeout/SKILL.md](../agents/grok-bot/skills/outcome-effect-closeout/SKILL.md) |
 | `project-lead` | Use when work needs a goal, dates, owners, stages, risks and a finish line, or when someone asks what is late, what to do next, to push the team, to be kept on track, or to plan or rescue a project... | [agents/grok-bot/skills/project-lead/SKILL.md](../agents/grok-bot/skills/project-lead/SKILL.md) |
-| `top-level-output-loop` | Use when producing any user-facing deliverable or consequential change (report, plan, code, proposal, contract edit): define done, draft on the cheapest adequate model, get a cross-model rubric rev... | [agents/grok-bot/skills/top-level-output-loop/SKILL.md](../agents/grok-bot/skills/top-level-output-loop/SKILL.md) |
 
 <!-- agent-index:end -->

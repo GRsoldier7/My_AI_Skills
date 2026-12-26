@@ -3,13 +3,13 @@ name: api-first-heavy-work
 description: "Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: run that heavy work directly on the agent's own OpenCode or Claude provider, never a GPT/codex key or the retired scripts/llm.sh, and log real token usage."
 metadata:
   version: "2.0.0"
-  domain-category: grok-bot-team
+  domain-category: core
   last-reviewed: "2026-12-15"
 ---
 
 # Provider-first heavy work
 
-The canonical agent-os home is `/data/OpenBot/Shared/agent-os/`; `imported/` trees are archives, so do not run or depend on them.
+The canonical agent-os home is `agent-os/` (the team repo root); `imported/` trees are archives, so do not run or depend on them.
 
 1. **Check the provider.** Heavy work runs on your own OpenCode or Claude provider model. Never use a GPT/codex key or model for team work. If your own provider is GPT/codex, stop and tell the owner, since changing a bot's provider or model is the owner's call.
 2. **Shrink the material** with `rg`, `jq` and `tail` before reading it in. Never pull whole logs or host surveys into context.

@@ -72,6 +72,14 @@
     "design": {
       "purpose": "Website and interface design: direction, layout, type, color, motion, review (skills/business/design)",
       "core_cap": 5
+    },
+    "home": {
+      "purpose": "Home care and home projects: photos, fault finding, plans, quotes, upkeep, recalls",
+      "core_cap": 5
+    },
+    "health": {
+      "purpose": "Health information, not medical advice: claim checks, home measurements, labels, recalls, travel, care and billing",
+      "core_cap": 5
     }
   },
   "core": {
@@ -415,7 +423,9 @@
     "technical-writing",
     "bot-security-check",
     "federal-spending-lookup",
-    "website-launch-check"
+    "website-launch-check",
+    "idea-triage-fit-score",
+    "top-level-output-loop"
   ],
   "third_party": {
     "skills/core/skill-creator": {
@@ -797,6 +807,11 @@
       "origin": "custom",
       "imported": "2026-12-17",
       "notes": "Lightly edited copy of emilkowalski/skills, skills/ui-research (MIT). Pinned commit, licence and changes are in the skill's CREDITS.md."
+    },
+    "skills/core/vault-second-brain-operations": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the OpenBot team: read and write the shared second-brain vault through its gateway. The gateway URL is a placeholder; the team's bot map is kept private."
     },
     "skills/homelab-ops/proxmox-guest-care": {
       "origin": "custom",
