@@ -1490,7 +1490,7 @@
       "platforms": [],
       "origin": "box-mirror",
       "license": "none",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "manual_only": false,
       "summary": "Use when the task is to draft, analyze, research, write code, refactor, review architecture, build, or fix something: run that heavy work directly on the agent's own OpenCode or Claude provider, ne..."
     },
