@@ -406,6 +406,7 @@
     "outcome-effect-closeout",
     "output-quality-no-slop",
     "project-lead",
+    "proxmox-guest-care",
     "renewals-and-alerts-tracker",
     "schema-markup-jsonld",
     "scroll-film-web-craft",
@@ -413,6 +414,7 @@
     "site-design-craft",
     "skill-and-prompt-evals",
     "skill-scout",
+    "synology-nas-care",
     "technical-seo-baseline",
     "ui-research",
     "weekly-open-loops-review",
@@ -454,7 +456,7 @@
     },
     "skills/core/unlazy": {
       "upstream": "https://github.com/Leonxlnx/unlazy",
-      "commit": "16671491f6679ad9378f52604d3bc2415b4120c7",
+      "commit": "3abcc662f80b8b16cb98aad7a8aaeec50b978ad4",
       "upstream_path": ".",
       "license": "MIT",
       "license_file": "LICENSE",
@@ -553,7 +555,7 @@
     },
     "skills/business/design/unslop": {
       "upstream": "https://github.com/heydamir/unslop",
-      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "commit": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
       "upstream_path": "skills/unslop",
       "license": "CC-BY-4.0",
       "license_file": "LICENSE",
@@ -858,6 +860,16 @@
       "origin": "custom",
       "imported": "2026-12-26",
       "notes": "Written by the bot team from its own work. Read in full before this pull request; no outside source."
+    },
+    "skills/homelab-ops/proxmox-guest-care": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the team from the Proxmox VE and Proxmox Backup Server documentation. Sources read, with dates and licence notes, are in the skill's CREDITS.md and references/sources.md."
+    },
+    "skills/homelab-ops/synology-nas-care": {
+      "origin": "custom",
+      "imported": "2026-12-18",
+      "notes": "Written for the team from Synology's DSM 7 help and knowledge base pages. Sources read, with dates and licence notes, are in the skill's CREDITS.md and references/sources.md."
     }
   }
 }
