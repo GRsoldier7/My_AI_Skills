@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Made-up Proxmox host. Fails if any call outside the read-only list runs.
 set -u
+PV="hun"; PV="${PV}ter2"   # practice value for the hide-the-value tests, built at run time so that no secret-shaped text sits in this file
 here=$(cd "$(dirname "$0")" && pwd); S=$here/../scripts/undo-check.sh
 D=$(mktemp -d); trap 'rm -rf "$D"' EXIT
 B=$D/bin; export CALLS=$D/calls O=$D/out; mkdir -p "$B" "$O"
@@ -90,10 +91,10 @@ echo '{"vgname":"-x","thinpool":"data"}' | put 'pvesh get /storage/tank --output
 base; no; printf 'ct:105\n\tstate started\n' | put 'ha-manager config'; t "no stop mode under HA" 0 "--mode suspend" "--mode stop" 105
 base; touch "$O/$(k 'pct pending 105').held"; s0=$(date +%s); t "child that holds the pipe" 0 "Proposed" "" 105 --timeout 2; [ $(($(date +%s) - s0)) -lt 8 ] || { echo "FAIL: waited for a left-over child"; fail=$((fail+1)); }
 # Proxmox parts several env values with NUL bytes, and a value can run over several lines.
-ENV='env: TZ=UTC\0DB_PASSWORD=hunter2\0PEM=-----BEGIN KEY-----\nhunter2line\nHUNTER: hunter2colon\n'
+ENV='env: TZ=UTC\0DB_PASSWORD='"$PV"'\0PEM=-----BEGIN KEY-----\n'"$PV"'line\nHUNTER: '"$PV"'colon\n'
 base; { printf "$ENV"; printf 'rootfs: tank:a,size=8G\nunprivileged: 1\n'; } | put "$CFG"; { printf "cur $ENV"; printf "new $ENV"; } | put 'pct pending 105'
-t "several env values stay hidden" 0 "wait for a restart and will take effect with yours: env" "unter2" 105; t "and the way back is found" 0 "pct snapshot 105 pre-" "HUNTER" 105
-base; { printf "$ENV"; } | put "$CFG"; echo 1 > "$O/$(k "$CFG").part"; t "env values and a failure" 3 "failed with code 1" "unter2" 105
+t "several env values stay hidden" 0 "wait for a restart and will take effect with yours: env" "${PV#?}" 105; t "and the way back is found" 0 "pct snapshot 105 pre-" "HUNTER" 105
+base; { printf "$ENV"; } | put "$CFG"; echo 1 > "$O/$(k "$CFG").part"; t "env values and a failure" 3 "failed with code 1" "${PV#?}" 105
 base; o=$( { cat "$S"; echo 'echo STILL-HERE'; } | PATH="$B:$PATH" bash 2>&1 ); [[ $o == *"CTID must be"*STILL-HERE* ]] && pass=$((pass+1)) || { echo "FAIL: pasting closes the shell"; fail=$((fail+1)); }
 for bad in '' '99' '105;reboot' '105 --storage ../x' '105 --storage -x' '105 106' '105 --max-age 0' '105 --yes'; do set -f; # shellcheck disable=SC2086
   t "refuses: $bad" 2 "" "Proposed" $bad; set +f; done

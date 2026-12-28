@@ -221,7 +221,7 @@ class Trouble(Base):
         self.assertIn("refused", err)
 
     def test_wrong_input_is_exit_2(self):
-        for argv in (["ftp://example.com"], ["https://"], ["https://me:secret@example.com"], ["https://exa mple.com:x"],
+        for argv in (["ftp://example.com"], ["https://"], ["https://me:" + "sec" + "ret" + "@example.com"], ["https://exa mple.com:x"],
                      ["https://example.com", "--page", "https://other.example/"], ["https://example.com", "--expect", " "]):
             with mock.patch.object(s, "fetch", side_effect=AssertionError("nothing may be fetched")):
                 self.assertEqual(self.command(*argv)[0], 2, argv)

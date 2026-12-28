@@ -80,6 +80,8 @@ python scripts/check-library.py
 
 On Linux, also run `bash scripts/test-install-skills.sh` and `bash scripts/validate-skills.sh --category faith`. Run `python scripts/lint-skills.py --json` for the raw audit. The release check prints its findings count and fails on unexpected failures.
 
+Run `python scripts/secret-shapes.py` before every push. It fails on any text with the shape of a secret, real or made up, and never prints a value. In docs write a placeholder (`<password>`) or a variable (`$API_KEY`); in tests build the practice value at run time from two pieces. There is no allow list. The `Secret scan` workflow runs the same check and gitleaks on every pull request.
+
 The master selector reads the same registry and returns one owner. The generator's legacy `--inject` option refreshes the canonical registry and agent tables. `--dry-run` checks their freshness. For a curated profile, edit its existing text set and review its allowed hosts, referenced resources, and an example task. Outside the repository, keep one private context per project or client.
 
 `--check` fails on:

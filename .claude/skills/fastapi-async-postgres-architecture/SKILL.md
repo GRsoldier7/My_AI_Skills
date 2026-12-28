@@ -67,7 +67,7 @@ from sqlalchemy.orm import DeclarativeBase
 class Base(AsyncAttrs, DeclarativeBase):
     pass
 
-engine = create_async_engine("postgresql+asyncpg://user:pass@localhost/db")
+engine = create_async_engine("postgresql+asyncpg://user:<password>@localhost/db")
 async_session = async_sessionmaker(engine, expire_on_commit=False)
 
 async def get_session() -> AsyncSession:

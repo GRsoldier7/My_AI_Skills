@@ -63,7 +63,7 @@ from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker, Asyn
 @pytest.fixture(scope="session")
 async def async_engine():
     engine = create_async_engine(
-        "postgresql+asyncpg://test:test@localhost:5432/test_db",
+        "postgresql+asyncpg://test:<password>@localhost:5432/test_db",
         echo=False,
     )
     yield engine

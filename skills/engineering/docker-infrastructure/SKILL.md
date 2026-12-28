@@ -72,7 +72,7 @@ services:
     ports:
       - "8080:8080"
     environment:
-      - DATABASE_URL=postgresql://user:pass@db:5432/mydb
+      - DATABASE_URL=postgresql://user:${DB_PASSWORD}@db:5432/mydb
     env_file:
       - .env
     volumes:
