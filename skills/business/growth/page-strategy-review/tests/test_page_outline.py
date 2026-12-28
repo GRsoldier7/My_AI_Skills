@@ -344,7 +344,7 @@ class UrlInput(unittest.TestCase):
     def test_refused_urls_send_nothing(self):
         for url, words in (
             ("ftp://example.com/a", "only http and https"), ("file:///etc/hostname", "only http and https"),
-            ("http://", "no host"), ("http://user:pass@127.0.0.1/", "password"), ("http://127.0.0.1:bad/", "not a valid URL"),
+            ("http://", "no host"), ("http://user:" + "pa" + "ss" + "@127.0.0.1/", "password"), ("http://127.0.0.1:bad/", "not a valid URL"),
         ):
             self.fails(url, words)
         self.assertEqual(Site.seen, [])

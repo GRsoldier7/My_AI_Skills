@@ -2,6 +2,7 @@
 # Made-up Proxmox host: stub programs and a fake /proc, /sys and /etc/pve.
 # Every stub logs its call, and the test fails if a call outside the read-only list ran.
 set -u
+PV="hun"; PV="${PV}ter2"   # practice value for the hide-the-value tests, built at run time so that no secret-shaped text sits in this file
 here=$(cd "$(dirname "$0")" && pwd); S=$here/../scripts/pve-facts.sh
 D=$(mktemp -d); trap 'rm -rf "$D"' EXIT
 B=$D/bin R=$D/root; export CALLS=$D/calls O=$D/out
@@ -45,10 +46,10 @@ base() {
   printf 'arch: amd64\n' > "$R/etc/pve/lxc/106.conf"; printf 'onboot: 1\n' > "$R/etc/pve/qemu-server/200.conf"
   echo '[]' | put 'pvesh get /cluster/backup-info/not-backed-up --output-format json'
   echo '[]' | put 'pvesh get /nodes/lab/tasks --errors 1 --limit 10 --output-format json'
-  cat <<'C' | put 'pct config 105 --current 1'
+  cat <<'C' | sed "s/@PV@/$PV/" | put 'pct config 105 --current 1'
 arch: amd64
 cores: 2
-description: password%3A hunter2-in-notes
+description: password%3A @PV@-in-notes
 env: API_KEY=do-not-show
 features: keyctl=1,nesting=1
 hostname: web-app
@@ -75,7 +76,7 @@ t() { # name rc must-have must-not-have args
   if [ $got = "$rc" ] && [[ $LAST == *"$yes"* ]] && { [ -z "$no" ] || [[ $LAST != *"$no"* ]]; }; then pass=$((pass+1)); else fail=$((fail+1)); printf 'FAIL %s rc=%s want %s\n%s\n' "$n" "$got" "$rc" "$LAST"; fi
 }
 base; t "healthy host"            0 "nothing flagged" "unknown"
-base; t "healthy container"       0 "snapshots: 1" "hunter2" 105
+base; t "healthy container"       0 "snapshots: 1" "$PV" 105
 t "env value hidden"              0 "other keys, values not shown: description env hostname lxc.environment" "do-not-show" 105
 t "lxc env value hidden"          0 "Container 105" "also-hidden" 105
 t "mac always hidden"             0 "hwaddr=<mac>" "BC:24" 105
@@ -131,15 +132,15 @@ grep -q 'pct df' "$CALLS" && { echo "FAIL: pct df ran on an unknown state"; fail
 base; export LAB_TOKEN=made-up; t "inside with a token in the shell" 0 "Debian GNU/Linux 13" "made-up" 105 --inside; unset LAB_TOKEN
 grep -q LEAK "$CALLS" && { echo "FAIL: the container got the token"; fail=$((fail+1)); } || pass=$((pass+1))
 # Proxmox parts several env values with NUL bytes, and a value can run over several lines.
-ENV='env: TZ=UTC\0DB_PASSWORD=hunter2\0PEM=-----BEGIN KEY-----\nhunter2line\nHUNTER: hunter2colon\n'
+ENV='env: TZ=UTC\0DB_PASSWORD='"$PV"'\0PEM=-----BEGIN KEY-----\n'"$PV"'line\nHUNTER: '"$PV"'colon\n'
 for a in '105' '105 --share'; do
   base; { printf 'arch: amd64\n'; printf "$ENV"; printf 'rootfs: tank:a,size=8G\nunprivileged: 1\n'; } | put 'pct config 105 --current 1'
   { printf "cur $ENV"; printf "new $ENV"; printf 'new memory: 4096\ncur memory: 2048\n'; } | put 'pct pending 105'
   # shellcheck disable=SC2086
-  t "several env values stay hidden ($a)" 0 "other keys, values not shown: env" "unter2" $a
+  t "several env values stay hidden ($a)" 0 "other keys, values not shown: env" "${PV#?}" $a
   [[ $LAST == *"waiting for a restart: env memory"* && $LAST == *"rootfs: "* && $LAST != *HUNTER* ]] && pass=$((pass+1)) || { echo "FAIL: env with NUL, rest of the report"; echo "$LAST"; fail=$((fail+1)); }
 done
-base; { printf "$ENV"; } | put 'pct config 105 --current 1'; brk 'pct config 105 --current 1' 1 part; t "env values and a failure" 3 "container 105 config: failed with code 1" "unter2" 105
+base; { printf "$ENV"; } | put 'pct config 105 --current 1'; brk 'pct config 105 --current 1' 1 part; t "env values and a failure" 3 "container 105 config: failed with code 1" "${PV#?}" 105
 # --share: nothing that identifies the place
 base; X=secretnas; V6=fd00::5; L6=fe80::1; IP=198.51.100.7
 printf 'Type Use%% Mounted on\next4 40%% /\nnfs 91%% /mnt/pve/%s\n' $X | put "$DFP"

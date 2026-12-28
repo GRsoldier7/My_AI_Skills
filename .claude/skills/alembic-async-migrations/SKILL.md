@@ -156,7 +156,7 @@ else:
 [alembic]
 script_location = alembic
 # async connection string -- note the +asyncpg driver
-sqlalchemy.url = postgresql+asyncpg://user:pass@localhost:5432/mydb
+sqlalchemy.url = postgresql+asyncpg://user:<password>@localhost:5432/mydb
 
 # use file_template to enforce chronological ordering
 file_template = %%(year)d_%%(month).2d_%%(day).2d_%%(hour).2d%%(minute).2d-%%(slug)s-%%(rev)s
@@ -631,7 +631,7 @@ def alembic_config():
     config = Config("alembic.ini")
     config.set_main_option(
         "sqlalchemy.url",
-        "postgresql+asyncpg://test:test@localhost:5432/test_migrations",
+        "postgresql+asyncpg://test:<password>@localhost:5432/test_migrations",
     )
     return config
 
@@ -699,16 +699,16 @@ jobs:
       - run: pip install -e ".[test]"
       - run: alembic upgrade head
         env:
-          DATABASE_URL: postgresql+asyncpg://test:test@localhost:5432/test_migrations
+          DATABASE_URL: postgresql+asyncpg://test:<password>@localhost:5432/test_migrations
       - run: alembic downgrade base
         env:
-          DATABASE_URL: postgresql+asyncpg://test:test@localhost:5432/test_migrations
+          DATABASE_URL: postgresql+asyncpg://test:<password>@localhost:5432/test_migrations
       - run: alembic upgrade head  # re-apply proves reversibility
         env:
-          DATABASE_URL: postgresql+asyncpg://test:test@localhost:5432/test_migrations
+          DATABASE_URL: postgresql+asyncpg://test:<password>@localhost:5432/test_migrations
       - run: alembic check  # verify models match DB
         env:
-          DATABASE_URL: postgresql+asyncpg://test:test@localhost:5432/test_migrations
+          DATABASE_URL: postgresql+asyncpg://test:<password>@localhost:5432/test_migrations
 ```
 
 ## Common Mistakes

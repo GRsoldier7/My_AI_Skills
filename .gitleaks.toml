@@ -1,0 +1,6 @@
+title = "default rules, nothing switched off"
+[extend]
+useDefault = true
+[[allowlists]]
+description = "a variable name such as $OPENAI_API_KEY is not a value"
+regexes = ['''^"?\$?\{?[A-Z]+_[A-Z_]+\}?:?"?$''']

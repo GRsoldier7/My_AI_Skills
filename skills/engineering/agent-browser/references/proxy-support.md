@@ -43,7 +43,7 @@ For proxies requiring authentication:
 
 ```bash
 # Include credentials in URL
-export HTTP_PROXY="http://username:password@proxy.example.com:8080"
+export HTTP_PROXY="http://username:<password>@proxy.example.com:8080"
 agent-browser open https://example.com
 ```
 
@@ -55,7 +55,7 @@ export ALL_PROXY="socks5://proxy.example.com:1080"
 agent-browser open https://example.com
 
 # SOCKS5 with auth
-export ALL_PROXY="socks5://user:pass@proxy.example.com:1080"
+export ALL_PROXY="socks5://user:<password>@proxy.example.com:1080"
 agent-browser open https://example.com
 ```
 
@@ -166,7 +166,7 @@ agent-browser get text body
 curl -x http://proxy.example.com:8080 https://httpbin.org/ip
 
 # Check if proxy requires auth
-export HTTP_PROXY="http://user:pass@proxy.example.com:8080"
+export HTTP_PROXY="http://user:<password>@proxy.example.com:8080"
 ```
 
 ### SSL/TLS Errors Through Proxy

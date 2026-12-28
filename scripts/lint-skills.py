@@ -330,7 +330,7 @@ def lint_stale_tokens(skill_path: Path, lines: list[str], cfg: dict) -> list[Fin
     findings: list[Finding] = []
     skill_name = skill_path.parent.name
     for entry in cfg.get("stale_tokens", []):
-        tok = entry["token"]
+        tok = entry.get("term") or entry["token"]  # "term" is the current key; "token" still read for older configs
         for i, line in enumerate(lines, 1):
             if tok in line:
                 findings.append(Finding(
@@ -373,7 +373,7 @@ def lint_deprecated_apis(skill_path: Path, lines: list[str], cfg: dict) -> list[
     findings: list[Finding] = []
     skill_name = skill_path.parent.name
     for entry in cfg.get("deprecated_apis", []):
-        tok = entry["token"]
+        tok = entry.get("term") or entry["token"]  # "term" is the current key; "token" still read for older configs
         for i, line in enumerate(lines, 1):
             if tok in line:
                 findings.append(Finding(
@@ -394,7 +394,7 @@ def lint_windows_paths(skill_path: Path, fm_text: str, fm_end_line: int, cfg: di
     findings: list[Finding] = []
     skill_name = skill_path.parent.name
     for entry in cfg.get("windows_only_paths", []):
-        tok = entry["token"]
+        tok = entry.get("term") or entry["token"]  # "term" is the current key; "token" still read for older configs
         for i, line in enumerate(fm_text.splitlines(), 1):
             if tok in line:
                 findings.append(Finding(

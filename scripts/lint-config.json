@@ -54,31 +54,31 @@
   "max_age_days": 90,
   "stale_tokens": [
     {
-      "token": "claude-opus-4-6",
+      "term": "claude-opus-4-6",
       "severity": "FAIL",
       "reason": "Stale model name. Current model is claude-opus-5-5.",
       "fix": "s/claude-opus-4-6/claude-opus-5-5/g"
     },
     {
-      "token": "claude-3-5-sonnet",
+      "term": "claude-3-5-sonnet",
       "severity": "WARN",
       "reason": "Older Sonnet model — confirm intentional.",
       "fix": "Verify the model is intentional; current Sonnet is claude-sonnet-5-5 (also active: claude-sonnet-5, claude-sonnet-4-6)."
     },
     {
-      "token": "claude-3-opus",
+      "term": "claude-3-opus",
       "severity": "WARN",
       "reason": "Legacy Opus model — confirm intentional.",
       "fix": "Update to claude-opus-5-5 unless legacy reference (also active: claude-opus-5, claude-opus-4-8)."
     },
     {
-      "token": "Cowork",
+      "term": "Cowork",
       "severity": "WARN",
       "reason": "'Cowork' was renamed — confirm correct branding.",
       "fix": "Replace with the current product name if applicable."
     },
     {
-      "token": "(coming soon)",
+      "term": "(coming soon)",
       "severity": "WARN",
       "reason": "Stale 'coming soon' promise text.",
       "fix": "Either ship the feature or remove the promise."
@@ -86,29 +86,29 @@
   ],
   "windows_only_paths": [
     {
-      "token": "Scripts/activate",
+      "term": "Scripts/activate",
       "reason": "Windows-only venv path. Linux uses bin/activate.",
       "fix": "Replace with `bin/activate` or document both."
     },
     {
-      "token": "%USERPROFILE%",
+      "term": "%USERPROFILE%",
       "reason": "Windows-only env var.",
       "fix": "Use $HOME or document both."
     },
     {
-      "token": "Z:/",
+      "term": "Z:/",
       "reason": "Windows-only drive letter.",
       "fix": "Use a POSIX path."
     },
     {
-      "token": "C:\\",
+      "term": "C:\\",
       "reason": "Windows-only drive letter.",
       "fix": "Use a POSIX path."
     }
   ],
   "deprecated_apis": [
     {
-      "token": "datetime.utcnow()",
+      "term": "datetime.utcnow()",
       "severity": "WARN",
       "reason": "Deprecated in Python 3.12+. Use datetime.now(timezone.utc).",
       "fix": "s/datetime\\.utcnow()/datetime.now(timezone.utc)/g"

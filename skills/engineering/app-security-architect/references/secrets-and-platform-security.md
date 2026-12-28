@@ -22,8 +22,8 @@ class Settings(BaseSettings):
     DATABASE_URL: str           # injected by Cloud Run as env var from Secret Manager
     GOOGLE_CLOUD_PROJECT: str
     ENVIRONMENT: str = "production"
-    # Never: DATABASE_URL = "postgresql://user:password@host/db"
-    # Never: API_KEY = "sk-abc123..."
+    # Never: DATABASE_URL = "postgresql://user:<password>@host/db"
+    # Never: API_KEY = "<hardcoded-key>"
 
     class Config:
         env_file = ".env"       # local dev only — .env MUST be in .gitignore
