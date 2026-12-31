@@ -1,6 +1,6 @@
 # Humanizer
 
-Version 5.0.0 from [blader/humanizer](https://github.com/blader/humanizer) (MIT, Siqi Chen), with a correspondence section added on 2026-12-14: the skill also runs before any email, text or message goes out. See `LICENSE` next to this file. The old copy in this folder was version 2.1.1.
+Version 5.0.0 from [blader/humanizer](https://github.com/blader/humanizer) (MIT, Siqi Chen), with a correspondence section added on 2026-12-14: the skill also runs before any email, text or message goes out. See `LICENSE` next to this file. The old copy in this folder was version 2.1.1. On 2026-12-31 the before-and-after examples moved to `references/examples.md`; every rule stays in `SKILL.md`, so copy the whole folder, not only `SKILL.md`.
 
 
 A Claude Code skill that removes signs of AI-generated writing from text, making it sound more natural and human.
@@ -14,13 +14,13 @@ mkdir -p ~/.claude/skills
 git clone https://github.com/blader/humanizer.git ~/.claude/skills/humanizer
 ```
 
-### Manual install/update (only the skill file)
+### Manual install/update
 
-If you already have this repo cloned (or you downloaded `SKILL.md`), copy the skill file into Claude Code’s skills directory:
+If you already have this repo cloned (or you downloaded this folder), copy the skill files into Claude Code’s skills directory:
 
 ```bash
 mkdir -p ~/.claude/skills/humanizer
-cp SKILL.md ~/.claude/skills/humanizer/
+cp -r SKILL.md references LICENSE ~/.claude/skills/humanizer/
 ```
 
 ## Usage
