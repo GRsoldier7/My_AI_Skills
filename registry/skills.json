@@ -1698,7 +1698,7 @@
       "platforms": [],
       "origin": "vendored",
       "license": "MIT",
-      "version": "5.0.0+openbot.1",
+      "version": "5.0.0+openbot.2",
       "manual_only": false,
       "summary": "Rewrite AI-sounding text so it reads like the writer without changing what it says."
     },
