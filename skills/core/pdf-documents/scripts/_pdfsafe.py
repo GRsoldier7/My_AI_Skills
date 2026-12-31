@@ -229,6 +229,9 @@ def own_pages(writer):
         raw = page.raw_get("/Contents") if "/Contents" in page else None
         if raw is None:
             continue
+        if page.get_contents() is None:   # an empty (null) entry, which blank pages can share
+            del page["/Contents"]
+            continue
         refs = {getattr(r, "idnum", None) for r in
                 [raw, *(raw.get_object() if isinstance(raw.get_object(), list) else [])]} - {None}
         if refs & seen:
