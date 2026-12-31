@@ -19,3 +19,7 @@
 - Comments need an author name.
 - Added: `office_check.py`, `_safe.py`, tests.
 - Left out: page drawing and recalculation (both need LibreOffice), automatic package installs.
+
+## Dec 31, 2026
+
+- `requirements.txt` asks for pypdf 7.2.0 (was 6.21.4). Reason: GitHub advisory GHSA-vxwm-8m4v-3m2w, published Dec 22, 2026: a crafted PDF can make older pypdf use a great deal of memory. The original made the same step at commit a9942c1. No script changed.

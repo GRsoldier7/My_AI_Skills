@@ -18,3 +18,9 @@
 - A choice field accepts `Yes` and `/Yes`. Errors are one plain line.
 - Letter is the default page size.
 - Left out: the AGPL text recognition script, the natural-language PDF editor, and automatic package installs.
+
+## Dec 31, 2026
+
+- `requirements.txt` asks for pypdf 7.2.0 (was 6.21.4). Reason: GitHub advisory GHSA-vxwm-8m4v-3m2w, published Dec 22, 2026: a crafted PDF can make older pypdf use a great deal of memory. The original made the same step at commit a9942c1.
+- Blank pages that share one empty content entry no longer stop a stamp with an error (the watermark uses the same helper; the test covers the stamp).
+- Added: `tests/test_shared_content.py`, after the original's new tests for pages that share content.
