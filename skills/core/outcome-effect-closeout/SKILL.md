@@ -7,9 +7,9 @@ description: >-
   `effect` field to the history line, close with the Shipped/Verified/Effect
   line, and write the vault entry (or log vault none) after.
 metadata:
-  version: "1.1.1"
+  version: "1.2.0"
   domain-category: core
-  last-reviewed: "2026-12-15"
+  last-reviewed: "2026-12-30"
 ---
 # Outcome-effect closeout
 
@@ -92,45 +92,13 @@ One question answered "no" costs a line of report. A wrong "yes" costs the task.
 - Allowed actions, nothing else: `list_files`, `read_file`, `get_file_metadata`, `upload_file`. Any other action needs Aaron's yes per action.
 - Never delete a vault file without Aaron's yes per file. No credentials in the vault.
 
-### A. Monthly log entry (append to an existing key)
+### What to write, where and how
 
-This is the only case where `doNotOverwrite` is `false`, because the key already exists.
-
-1. Read the current part file and note its etag via `list_files` or `get_file_metadata`. Do not trust a stale pointer in docs; list the log folder and use the current part file.
-2. Build the new content: existing text plus your entry at the end. Never change earlier text.
-3. Re-read the etag immediately before upload. If it changed, abort, re-read, and rebuild.
-4. `upload_file` with `doNotOverwrite: false`.
-5. Read back and confirm your entry is present.
-
-Do not rewrite files over about 18 KB. If the part would exceed that, start the next part as a new key (see B), first line `Continuation of [[<previous-part>]]`.
-
-### B. New notes and new part files (new keys)
-
-Use `upload_file` with `doNotOverwrite: true`, so an existing key is never clobbered. Put deliverables in the existing project folder. Frontmatter and the four-question value test follow `Notes-Standard.md`, read it first. Corrections are new linked superseding notes, never in-place rewrites.
-
-### Foundry exception
-
-Overwrite only its own `98_Agents/Bot-Health-<date>.md` to set `status: superseded` and `updated:`, nothing else.
-
-### Entry format
-
-```
-## YYYY-MM-DD HH:MM CT - <Agent> - <topic> [<kind>]
-- Date: YYYY-MM-DD HH:MM CT
-- Agent: <Agent>
-- Topic: <topic>
-- What: <one sentence>
-- Outcome: <result>
-- Confidence: <verified|likely|unverified>
-- Supersedes: <note path or none>
-- Cost: <USD or tokens>
-- Links: <[[wikilinks]] or repo paths>
-- Next: <action or none>
-```
+Follow the shared skill `vault-second-brain-operations`: its seven rules, the one log header, the living notes and the bot map. This skill does not repeat them. In short: most tasks earn no note, a log entry is appended and never rewritten, and a recurring report updates its one living note.
 
 ### Record it
 
-Set the `vault` field on every `history.jsonl` line to exactly `read`, `wrote`, `read+wrote`, or `none`, because `log-run.sh` rejects any other value. Never leave it out. For trivial or no-op tasks, write nothing to the vault, log `none`, and put the reason in `task`. The nightly health check flags a bot with substantive tasks and no vault reads or writes as drifting.
+Set the `vault` field on every `history.jsonl` line to exactly `read`, `wrote`, `read+wrote`, or `none`, because `log-run.sh` rejects any other value. Never leave it out. For trivial or no-op tasks, write nothing to the vault, log what you did (`read` or `none`), and put the reason in `task`. Reading is enough: the nightly health check puts a bot on "watch" only after 7 days of substantive tasks with no read and no write, and one read clears it.
 
 ### Credit
 
