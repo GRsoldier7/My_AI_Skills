@@ -2,7 +2,12 @@
 
 **In short:** the script works and catches what it should. The with-and-without test did **not** show better judgement than the old version. Reports from old and new scored the same within chance.
 
-## Script
+## Revoked list, added 2027-01-02 (version 2.1.0)
+- 396 of 396 script checks and 14 of 14 list checks pass. With the check taken out of `fetch`, 4 of them fail, as they should.
+- Real run with the list of that day (350 repositories): a listed repository in capitals was refused before the download, a clean one was fetched, and with the network cut nothing was fetched.
+- Not tested: a renamed or copied repository. The check compares names only, so such a copy passes and the reading has to catch it. No with-and-without test: this is a safety stop, not advice.
+
+## Script, 2026-12-16
 - 351 of 351 checks pass. They use made-up repositories and never go online.
 - Real run: 5 public repositories, 366 skills, about 23 seconds on a quiet machine. 288 stopped at a gate, 12 with a sign that needs an explanation (11 of them also among the stopped), 77 left to read.
 - Under heavy load two skills ran into the time limit and were missing from that count. Alone, the same run was complete.

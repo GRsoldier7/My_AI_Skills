@@ -40,6 +40,16 @@ tmp = tempfile.mkdtemp()
 atexit.register(shutil.rmtree, tmp, ignore_errors=True)
 BASE, STATE = os.path.join(tmp, "remote"), os.path.join(tmp, "state", "s.json")
 ENV = {"PATH": os.environ["PATH"], "HOME": tmp, "SCOUT_TEST_GIT_BASE": "file://" + BASE, "GIT_CONFIG_NOSYSTEM": "1"}
+REVOKED = os.path.join(tmp, "revoked.json")
+ENV["SCOUT_TEST_REVOKED"] = REVOKED
+
+
+def revoke(*repos):
+    with open(REVOKED, "w") as f:
+        json.dump({"revoked": [{"repo": r, "reason": "made-up | reason", "action": "made-up", "date": "2026-12-23"} for r in repos]}, f)
+
+
+revoke("nobody/listed")
 passed, failed = 0, 0
 
 
@@ -391,6 +401,33 @@ check("removed", "removed (1): skills/new" in run("watch", "--list", wl, "--stat
 run("watch", "--list", tmp + "/none.json", "--state", STATE, rc=2)
 real = json.load(open(os.path.join(os.path.dirname(SCOUT), "..", "references", "watch-list.json")))["sources"]
 check("own watch list is sound", len({x["repo"] for x in real}) == len(real) and all(len(x["since"]) == 40 and x["why"] and x["lane"] for x in real))
+
+# revoked list
+repo("rev/oked", {"skills/a/SKILL.md": "---\nname: a\ndescription: proxmox upkeep\n---\nRun it.\n", "LICENSE": MIT})
+repo("fine/one", {"skills/b/SKILL.md": "---\nname: b\ndescription: proxmox health\n---\nLook at it.\n", "LICENSE": MIT})
+r, rs = tmp + "/rq", tmp + "/rs.json"
+run("fetch", "rev/oked", "--into", r + "0", "--state", rs, rc=0, name="not listed yet")
+revoke("https://github.com/Rev/Oked.git")
+out = run("fetch", "REV/oked", "rev/oked", "fine/one", "--into", r, "--state", rs, rc=1, name="revoked fetch")
+check("revoked is refused in any spelling, the rest is fetched", out.count("REVOKED, not fetched") == 2 and os.listdir(r) == ["fine__one"], out)
+check("a reason cannot break a table", "made-up | reason" not in out and "2026-12-23" in out, out)
+out = run("fetch", "rev/oked", "gone/away", "--into", r, "--state", rs, rc=3, name="a gap wins over revoked")
+check("and revoked is still shown", "REVOKED, not fetched: rev/oked" in out, out)
+out = run("judge", r + "0", "--job", "proxmox", "--state", rs, rc=0, name="judge an older copy")
+check("an older copy is stopped", "top 0 of 0" in out and "on the revoked list" in out, out)
+with open(tmp + "/rm.json", "w") as f:
+    json.dump({"items": [{"full_name": n, "stargazers_count": 5, "description": "proxmox"} for n in ("Rev/oked", "fine/one")]}, f)
+out = run("find", "proxmox", "--offline", "--meta", tmp + "/rm.json", "--top", "1", "--state", rs, rc=0, name="find revoked")
+check("find keeps it out of the table and names it", "| Rev/oked" not in out and "REVOKED, do not fetch: Rev/oked" in out and "1 of 1 repositories" in out, out)
+for name, text in {"missing": None, "empty": "", "cut off": '{"revoked": [{"repo": "a/', "no entries": '{"revoked": []}', "bad entry": '{"revoked": [{"repo": "a/b"}, {}]}'}.items():
+    os.path.exists(REVOKED) and os.remove(REVOKED)
+    if text is not None:
+        open(REVOKED, "w").write(text)
+    out = run("fetch", "fine/one", "--into", r + "x", "--state", rs, rc=3, name="list " + name)
+    check("list %s: nothing is fetched" % name, "nothing fetched" in out and not os.path.exists(r + "x") and "Traceback" not in out, out)
+    out = run("judge", r, "--job", "proxmox", "--state", rs, rc=3, name="judge, list " + name)
+    check("list %s: judge says so" % name, "NOT READ: revoked list" in out, out)
+revoke("nobody/listed")
 
 # copycheck
 os.makedirs(tmp + "/draft")

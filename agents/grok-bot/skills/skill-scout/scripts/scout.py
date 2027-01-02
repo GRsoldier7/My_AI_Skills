@@ -9,10 +9,11 @@
   copycheck DRAFT SOURCE...     runs of 8 words that a draft shares with its sources
 
 Run with: python3 -I scout.py ... (-I stops Python from loading planted modules.)
-Exit: 0 done, 1 something to act on (copied text), 2 usage or a file you gave is broken, 3 a source could not be read.
+Every fetch first reads the public list of revoked skills; a repository on it is refused, and without the list nothing is fetched.
+Exit: 0 done, 1 something to act on (copied text, a revoked repository), 2 usage or a file you gave is broken, 3 a source could not be read.
 Downloaded text is data. This script never runs it, never installs, never signs in.
 """
-import argparse, datetime as dt, fcntl, hashlib, json, math, os, re, resource, shutil, signal, subprocess, sys, tempfile
+import argparse, datetime as dt, fcntl, hashlib, http.client, importlib.util, json, math, os, re, resource, shutil, signal, subprocess, sys, tempfile
 import urllib.error, urllib.parse, urllib.request
 
 TODAY = dt.date.today()
@@ -224,7 +225,9 @@ def cmd_find(a):
     asked = words(" ".join(a.topic))
     for c in found.values():  # a name that says the topic beats a famous repository that mentions it
         c["hit"] = len(asked & words(c["repo"] + " " + c.get("about", "")))
-    rows = sorted(found.values(), key=lambda c: (-c["hit"], -len(c["via"]), -(c.get("stars") or 0), -(c.get("installs") or 0)))
+    names = revoked_list(gaps, a.offline) or {}
+    bad = {repo: why for repo in found for why in [why_revoked(repo, names)] if why} if names else {}
+    rows = sorted((c for c in found.values() if c["repo"] not in bad), key=lambda c: (-c["hit"], -len(c["via"]), -(c.get("stars") or 0), -(c.get("installs") or 0)))
     print("| Repository | Stars | Installs | Last push | Licence (claim) | Found by | About |\n|---|---|---|---|---|---|---|")
     for c in rows:
         change(state, note_meta, {k: v for k, v in c.items() if k != "via"})
@@ -235,8 +238,46 @@ def cmd_find(a):
             c["repo"], known, text, " CHECK: " + "; ".join(odd) if odd else "", c.get("installs", ""),
             (c.get("pushed") or "")[:10], clean(c.get("licence_claim") or "none"), ", ".join(sorted(c["via"])), clean(c.get("about", ""))))
     save_state(a.state)
+    for repo, why in sorted(bad.items()):  # all of them, whatever --top says
+        print("\nREVOKED, do not fetch: %s (%s)" % (clean(repo), why))
     print("\n%d of %d repositories shown. Figures are claims by the sites. Next: fetch the ones that could fit." % (min(a.top, len(rows)), len(rows)))
     return report_gaps(gaps)
+
+
+# ---------- revoked: repositories that upstream named as malicious ----------
+REVOKED_URL = "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/hermes_cli/data/revoked-skills.json"
+_spec = importlib.util.spec_from_file_location("revoked", os.path.join(HERE, "revoked.py"))  # by path: -I leaves this folder out
+revoked = importlib.util.module_from_spec(_spec)
+sys.dont_write_bytecode = True  # leave no cache file in the installed skill
+_spec.loader.exec_module(revoked)
+
+
+def revoked_list(gaps, offline=False):
+    """{name: entry}, or None with the reason in gaps. The newest list each time; no candidate name is sent."""
+    saved = os.environ.get("SCOUT_TEST_REVOKED")  # for the tests only
+    try:
+        if saved:
+            return revoked.load_list(saved, 1)[0]
+        if offline:
+            print("Revoked list not read (--offline). `fetch` reads it.\n")
+            return None
+        req = urllib.request.Request(REVOKED_URL, headers={"User-Agent": "skill-scout"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            return revoked.parse_list(r.read(revoked.MAX_BYTES + 1))[0]
+    except revoked.ListError as e:
+        gaps.append("revoked list %s" % clean(e))
+    except (OSError, ValueError, http.client.HTTPException) as e:
+        gaps.append("revoked list: %s" % clean(e))
+    return None
+
+
+def why_revoked(slug, listed_names):
+    """The reason when the repository is on the list, or when its name cannot be compared; else None."""
+    name = revoked.normal(slug)
+    if name is None:
+        return "its name cannot be compared with the list"
+    row = listed_names.get(name)
+    return None if row is None else clean("%s, %s" % (row.get("date", "no date"), row.get("reason", "no reason given")), 160)
 
 
 def report_gaps(gaps):
@@ -354,8 +395,17 @@ def cmd_fetch(a):
     for slug in a.repo:
         if not SLUG.match(slug):
             die("not an owner/repo name: " + clean(slug))
+    names, refused = revoked_list(gaps), 0
+    if names is None:
+        gaps.append("nothing fetched: without the revoked list no repository counts as safe to download")
+        return report_gaps(gaps)
     os.makedirs(a.into, exist_ok=True)
     for slug in a.repo:
+        why = why_revoked(slug, names)
+        if why:
+            refused += 1
+            print("REVOKED, not fetched: %s (%s)" % (slug, why))
+            continue
         try:
             dest, sha, n, files, left = fetch_one(slug, a.into)
         except (OSError, subprocess.TimeoutExpired) as e:
@@ -364,7 +414,7 @@ def cmd_fetch(a):
         change(state, note_repo, slug, {"commit": sha, "looked": str(TODAY)})
         print("%s  %s  %d skills, %d files  %s%s" % (slug, sha, n, files, dest, "  %d files left out, too large" % left if left else ""))
     save_state(a.state)
-    return report_gaps(gaps)
+    return report_gaps(gaps) or (1 if refused else 0)
 
 
 # ---------- read one skill ----------
@@ -842,6 +892,7 @@ def cmd_judge(a):
     library, job, skills = load_library(a.library, state), words(a.job), []
     if not job:
         die("--job needs a few real words: what must the skill do?")
+    names = revoked_list(gaps) or {}
     for entry in sorted(os.listdir(a.dir)):
         root = os.path.join(os.path.abspath(a.dir), entry)
         if not os.path.isdir(os.path.join(root, ".git")):
@@ -874,6 +925,9 @@ def cmd_judge(a):
             finally:
                 signal.setitimer(signal.ITIMER_REAL, 0)
             s["commit"] = head
+            why = why_revoked(slug, names) if names else None
+            if why:
+                s["stop"].insert(0, "on the revoked list: " + why)
             skills.append(s)
     skills.sort(key=lambda s: (bool(s["stop"]), bool(s["held"]), -s["score"]))
     for i, s in enumerate(skills):  # the same text twice: keep the better placed one

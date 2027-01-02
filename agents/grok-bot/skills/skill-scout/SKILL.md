@@ -2,9 +2,9 @@
 name: skill-scout
 description: "Use when a bot or task has a skill gap, before drafting a skill from scratch, when asked to find, pull or compare the best public agent skills or skill repositories, when asked whether a popular skill is any good, or for the weekly scout run. Searches several sources, pins the version, reads licences from the files, looks for hidden instructions and overlap with installed skills, orders the reading, then proves value with a with-and-without test. Ends in a proposal, never in an install. To scan one given skill for danger use skill-inspector."
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   domain-category: skill-library
-  last-reviewed: "2026-12-16"
+  last-reviewed: "2027-01-02"
 ---
 # Skill Scout
 
@@ -32,7 +32,7 @@ $S find "topic one" "topic two" --private-words <list> $STATE [--meta saved-conn
 
 It asks skills.sh and GitHub. GitHub gives few answers without a key. If it refuses, use the GitHub connector (`search_repositories`, then `search_code` for `filename:SKILL.md`), save the answer and pass it with `--meta`. Also ask for the maker of the product: an official skill exists more often than you expect. Nothing private goes into a search: the script refuses addresses, machine names and the words on the list, you watch for the rest.
 
-Try two or three wordings. Under 100 stars, be more suspicious, but do read: the best content can sit in a repository with one star. A kept-up, licensed skill that fits beats a famous one that does not.
+A skills.sh hit is only a lead: it counts once `fetch` has the GitHub repository. Try two or three wordings. Under 100 stars, be more suspicious, but do read: the best content can sit in a repository with one star. A kept-up, licensed skill that fits beats a famous one that does not.
 
 ## 4. Fetch and judge
 
@@ -41,7 +41,9 @@ $S fetch owner/repo owner/repo --into <new empty folder> $STATE
 $S judge <that folder> --job "words of the job" --library <installed skills> --library <shared skills> [--meta saved-connector-answer.json] $STATE
 ```
 
-Three lists come back: what to read and in what order, what is held because of a suspicious sign, what is out and why. Stars show "unknown" until `find` or `--meta` brought them. What each gate and number means, and how it can be fooled: [references/gates-and-score.md](references/gates-and-score.md).
+`fetch` first reads the public list of revoked skills (repositories named as malicious). A repository on it is refused, and when the list cannot be read nothing is fetched. Do not work around either one with a plain `git clone`. If a revoked skill ever ran here, tell the owner at once: the computer may be compromised, and removing the skill does not fix that.
+
+Three lists come back from `judge`: what to read and in what order, what is held because of a suspicious sign, what is out and why. Stars show "unknown" until `find` or `--meta` brought them. What each gate and number means, and how it can be fooled: [references/gates-and-score.md](references/gates-and-score.md).
 
 ## 5. Read
 
@@ -122,7 +124,7 @@ Not checked: [list]
 - Drafts only: no install, push, publish or change to another bot.
 - No licence file means no use of the text, whatever the README says. An idea is free, words are not.
 - Never state a licence, a star count or a test result that you did not see. Mark the rest `[VERIFY]`.
-- A source that could not be read is named in the report, not skipped in silence (exit code 3).
+- A source that could not be read is named in the report, not skipped in silence (exit code 3). Exit code 1 from `fetch` means that a revoked repository was refused; name it too.
 - Every proposal and every adapted skill follows `output-quality-no-slop`: answer first, no filler, no em dashes, no emoji.
 - `find-skills` installs for a person at a keyboard. This skill does not replace it.
 

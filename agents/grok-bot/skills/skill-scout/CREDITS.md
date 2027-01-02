@@ -12,3 +12,4 @@ Method and script are our own. Ideas came from these sources; no text or code wa
 | [EverMind-AI/SkillCorpus](https://github.com/EverMind-AI/SkillCorpus) | f9099647cf7e236230f4d2949b9016bccf9bdc89 | Apache-2.0 | find copies of the same skill |
 | [zhuyansen/agent-skills-hub](https://github.com/zhuyansen/agent-skills-hub) | 2df58d5a1eb43d0c7a34d8ae30c1da02f7c11a6e | MIT | star growth says more than the star count |
 | [joogy06/agent-foundry](https://github.com/joogy06/agent-foundry), skill-intake | b825407ff39eeb42881f063300e356f8612d6d42 | MIT | remember the verdict for each version |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), `hermes_cli/data/revoked-skills.json` | read fresh from main at each run | MIT | the list of revoked repositories; it is not copied into this skill |
