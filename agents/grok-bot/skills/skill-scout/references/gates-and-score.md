@@ -11,6 +11,7 @@
 
 | Gate | Rule |
 |---|---|
+| Revoked | The repository is on the public list of revoked skills (`hermes_cli/data/revoked-skills.json` in NousResearch/hermes-agent). `fetch` refuses it before the download, `find` keeps it out of the table, `judge` stops a copy fetched earlier. No readable list, or fewer than 350 entries: `fetch` stops; a person looks why, and changes `KNOWN_SIZE` in `scripts/revoked.py` only when upstream removed entries. |
 | Licence | Read from the file nearest to the skill, going up to the top folder. Allowed: MIT, Apache-2.0, BSD-2, BSD-3, CC-BY-4.0. Out: no file, copyleft, "non-commercial", "no derivatives", use limits. A README or a `license:` line in the header is a claim: it can never allow a skill, but a header that names anything outside the allowed list (plus ISC, 0BSD, CC0 and Unlicense) stops it. Two licence files side by side: the stricter one counts, so "MIT or GPL, your choice" stops here; read it. |
 | Other wording | The known text must be there word for word with nothing added. A changed or longer text is stopped and the extra words are shown. Often harmless, such as a note on credits; a person reads it. A copyright line passes only when it is a plain name and year; a condition inside it stops the skill. |
 | No description | The agent could never find it. |
